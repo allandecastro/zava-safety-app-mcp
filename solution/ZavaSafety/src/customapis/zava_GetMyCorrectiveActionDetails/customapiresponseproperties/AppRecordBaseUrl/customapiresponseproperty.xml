@@ -1,0 +1,11 @@
+<customapiresponseproperty uniquename="AppRecordBaseUrl">
+  <description default="Value of the environment variable zava_AppRecordBaseUrl, else its default value, else empty.">
+    <label description="Value of the environment variable zava_AppRecordBaseUrl, else its default value, else empty." languagecode="1033" />
+  </description>
+  <displayname default="AppRecordBaseUrl">
+    <label description="AppRecordBaseUrl" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <name>AppRecordBaseUrl</name>
+  <type>10</type>
+</customapiresponseproperty>

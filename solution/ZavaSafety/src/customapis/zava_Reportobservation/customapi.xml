@@ -1,0 +1,21 @@
+<customapi uniquename="zava_Reportobservation">
+  <allowedcustomprocessingsteptype>1</allowedcustomprocessingsteptype>
+  <bindingtype>0</bindingtype>
+  <description default="Writes data. Creates one Zava safety observation for the signed-in user, status New. Only call it after the user has confirmed the report (the Report observation card has its own Submit button; do not call it again after the card was used). HideName hides the reporter's name from the report.">
+    <label description="Writes data. Creates one Zava safety observation for the signed-in user, status New. Only call it after the user has confirmed the report (the Report observation card has its own Submit button; do not call it again after the card was used). HideName hides the reporter's name from the report." languagecode="1033" />
+  </description>
+  <displayname default="Report observation">
+    <label description="Report observation" languagecode="1033" />
+  </displayname>
+  <fxexpressionid>
+    <uniquename>zava_Reportobservation</uniquename>
+  </fxexpressionid>
+  <iscustomizable>1</iscustomizable>
+  <isfunction>0</isfunction>
+  <isprivate>0</isprivate>
+  <name>Report observation</name>
+  <plugintypeid>
+    <plugintypeexportkey>462b3e8f-beb4-4981-9b87-a60c2162a9f7</plugintypeexportkey>
+  </plugintypeid>
+  <workflowsdkstepenabled>0</workflowsdkstepenabled>
+</customapi>

@@ -1,0 +1,120 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{6d03b84a-b4cc-4e3d-9199-001f413d1193}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>0</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab id="bec3ec51-4f7f-492d-89ac-ebfdc0b958bc" name="tab_general" expanded="true" visible="true">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section id="bd11c2b2-dd17-48e6-b94e-0018b1614989" name="sec_cell" showlabel="true" visible="true" columns="11">
+                  <labels>
+                    <label description="Matrix cell" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="aeced641-7b3f-4cae-bd8a-f660cddc0af9" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Name" languagecode="1033" />
+                        </labels>
+                        <control id="073e17b9-29c8-4fdf-b687-498fba2d31c1" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="zava_name" disabled="false" isrequired="true" />
+                      </cell>
+                      <cell id="cb96d433-eabe-4c35-a7db-df021be1d398" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Risk level" languagecode="1033" />
+                        </labels>
+                        <control id="586d9f3b-3876-4a5a-a0fe-995d6edbeb37" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="zava_risklevel" disabled="false" isrequired="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="3828396d-d645-4712-a894-9bd84f750af0" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Severity" languagecode="1033" />
+                        </labels>
+                        <control id="e6ed08af-c699-4f99-80a5-678acc38e079" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="zava_severity" disabled="false" isrequired="false" />
+                      </cell>
+                      <cell id="8a60d16f-4882-4839-b0cb-61b59d5cfd15" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Likelihood" languagecode="1033" />
+                        </labels>
+                        <control id="d5a177b1-e10d-4ce6-a3b4-e28206e7779b" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="zava_likelihood" disabled="false" isrequired="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="26a8e059-6161-4a3b-9c29-2515cc9a1b84" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Due days" languagecode="1033" />
+                        </labels>
+                        <control id="e88e9082-a99b-4373-aedc-aa7ab29089df" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="zava_duedays" disabled="false" isrequired="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{b2f5da2b-6e3c-47a9-a520-e8b746f208ef}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{475a018e-60c0-48b0-8a9c-aaaa8f47d527}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{b031b7cc-9eaf-48df-bde3-0ba7c2b61c40}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{8753ab19-2082-4e83-98d5-f2646732be2c}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{9a491330-420f-454c-b942-0b8ee01b42b0}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{2154ef43-c38a-44de-9653-76a59dddd8e5}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{559a59db-d80c-414f-8086-72d2727bcc39}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{dfd812ae-9141-43ad-ad97-ea56f1116a64}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions FallbackForm="true" Order="0">
+        <Everyone />
+      </DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Risk matrix cell" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="One cell of the 5 by 5 risk matrix: severity and likelihood give the risk level and the maximum days to act." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

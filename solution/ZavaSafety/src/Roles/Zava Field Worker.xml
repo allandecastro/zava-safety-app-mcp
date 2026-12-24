@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Role id="{ed2dd213-9dfd-f111-a2cd-000d3a470827}" name="Zava Field Worker" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <IsCustomizable>1</IsCustomizable>
+  <IsAutoAssigned>0</IsAutoAssigned>
+  <Description>Reports safety observations. Create and read own observations; read sites, areas and risk scales.</Description>
+  <RolePrivileges>
+    <RolePrivilege name="prvAppendTozava_area" level="Global" />
+    <RolePrivilege name="prvAppendTozava_site" level="Global" />
+    <RolePrivilege name="prvAppendzava_observation" level="Basic" />
+    <RolePrivilege name="prvCreateSharePointData" level="Global" />
+    <RolePrivilege name="prvCreatezava_observation" level="Basic" />
+    <RolePrivilege name="prvReadCustomAPI" level="Global" />
+    <RolePrivilege name="prvReadEnvironmentVariableDefinition" level="Global" />
+    <RolePrivilege name="prvReadSharePointData" level="Global" />
+    <RolePrivilege name="prvReadSharePointDocument" level="Global" />
+    <RolePrivilege name="prvReadzava_area" level="Global" />
+    <RolePrivilege name="prvReadzava_observation" level="Basic" />
+    <RolePrivilege name="prvReadzava_riskscale" level="Global" />
+    <RolePrivilege name="prvReadzava_site" level="Global" />
+    <RolePrivilege name="prvWriteSharePointData" level="Global" />
+  </RolePrivileges>
+</Role>

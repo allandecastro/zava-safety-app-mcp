@@ -1,0 +1,11 @@
+<customapiresponseproperty uniquename="EquipmentJson">
+  <description default="EquipmentJson">
+    <label description="EquipmentJson" languagecode="1033" />
+  </description>
+  <displayname default="EquipmentJson">
+    <label description="EquipmentJson" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <name>EquipmentJson</name>
+  <type>10</type>
+</customapiresponseproperty>

@@ -1,0 +1,21 @@
+<customapi uniquename="zava_PrepareTriageProposal">
+  <allowedcustomprocessingsteptype>1</allowedcustomprocessingsteptype>
+  <bindingtype>0</bindingtype>
+  <description default="Read only. Returns the risk level, due date, HSE lead, similar cases and a likely duplicate for a safety observation.">
+    <label description="Read only. Returns the risk level, due date, HSE lead, similar cases and a likely duplicate for a safety observation." languagecode="1033" />
+  </description>
+  <displayname default="PrepareTriageProposal">
+    <label description="PrepareTriageProposal" languagecode="1033" />
+  </displayname>
+  <fxexpressionid>
+    <uniquename>zava_PrepareTriageProposal</uniquename>
+  </fxexpressionid>
+  <iscustomizable>1</iscustomizable>
+  <isfunction>0</isfunction>
+  <isprivate>0</isprivate>
+  <name>PrepareTriageProposal</name>
+  <plugintypeid>
+    <plugintypeexportkey>462b3e8f-beb4-4981-9b87-a60c2162a9f7</plugintypeexportkey>
+  </plugintypeid>
+  <workflowsdkstepenabled>0</workflowsdkstepenabled>
+</customapi>

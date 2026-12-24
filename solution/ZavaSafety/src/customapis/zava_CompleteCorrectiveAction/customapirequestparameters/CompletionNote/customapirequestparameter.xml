@@ -1,0 +1,12 @@
+<customapirequestparameter uniquename="CompletionNote">
+  <description default="What was done to close the action. Required, at most 2000 characters; leading and trailing spaces are removed.">
+    <label description="What was done to close the action. Required, at most 2000 characters; leading and trailing spaces are removed." languagecode="1033" />
+  </description>
+  <displayname default="CompletionNote">
+    <label description="CompletionNote" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <isoptional>0</isoptional>
+  <name>CompletionNote</name>
+  <type>10</type>
+</customapirequestparameter>

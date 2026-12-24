@@ -1,0 +1,17 @@
+<CustomTheme
+    basePaletteColor="#0E6B5C"
+    lockPrimary="false"
+    logoWebResource="zava_/icons/zava-safety-header-logo.svg"
+    logoTooltip="Zava Safety"
+>
+  <AppHeaderColors
+    background="#0E6B5C"
+    foreground="#FFFFFF"
+    backgroundHover="#0C5F52"
+    foregroundHover="#FFFFFF"
+    backgroundPressed="#0A4F44"
+    foregroundPressed="#FFFFFF"
+    backgroundSelected="#08433A"
+    foregroundSelected="#FFFFFF"
+  />
+</CustomTheme>

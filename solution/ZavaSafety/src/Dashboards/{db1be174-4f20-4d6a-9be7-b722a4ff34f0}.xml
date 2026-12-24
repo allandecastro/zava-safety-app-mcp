@@ -1,0 +1,165 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Dashboard xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <LocalizedNames>
+    <LocalizedName description="Safety overview" languagecode="1033" />
+  </LocalizedNames>
+  <Descriptions>
+    <Description description="Standard overview for HSE coordinators and site managers: observations by risk level, by site and by week, open corrective actions by site (with overdue) and by risk level, overdue corrective actions, new observations to triage and High and Critical observations. The charts and the tile layout are set by scripts/dashboard.py after the app build." languagecode="1033" />
+  </Descriptions>
+  <FormId>{db1be174-4f20-4d6a-9be7-b722a4ff34f0}</FormId>
+  <IsCustomizable>1</IsCustomizable>
+  <IsDefault>0</IsDefault>
+  <FormXml>
+    <forms type="dashboard">
+      <form>
+        <tabs>
+          <tab id="{96aaff78-39db-498d-a68d-5279f86a9e86}" name="General" showlabel="true" expanded="true" verticallayout="true">
+            <labels>
+              <label description="" languagecode="1033" />
+            </labels>
+            <columns>
+              <column width="100%">
+                <sections>
+                  <section id="{215debfc-bdd3-4629-95af-8a83a72bba32}" name="Section 1" showlabel="false" columns="2">
+                    <labels>
+                      <label description="" languagecode="1033" />
+                    </labels>
+                    <rows>
+                      <row>
+                        <cell id="{9a3c0a0f-0489-4bd9-bc42-dda7e9281316}" colspan="1" rowspan="12" showlabel="true">
+                          <labels>
+                            <label description="Observations by risk level" languagecode="1033" />
+                          </labels>
+                          <control id="{0621ac3b-acc1-4275-a0b1-6ef565677227}" classid="{E7A81278-8635-4D9E-8D4D-59480B391C5B}">
+                            <parameters>
+                              <TargetEntityType>zava_observation</TargetEntityType>
+                              <ViewId>a4fc9f3b-22ad-4e07-a402-9329fd33c170</ViewId>
+                              <IsUserView>false</IsUserView>
+                              <VisualizationId>8eb8c738-d4fe-f111-a2cd-000d3a470827</VisualizationId>
+                              <IsUserChart>false</IsUserChart>
+                              <ChartGridMode>Chart</ChartGridMode>
+                            </parameters>
+                          </control>
+                        </cell>
+                        <cell id="{00a2d869-97bb-4989-9fcd-61ba0cb470b5}" colspan="1" rowspan="12" showlabel="true">
+                          <labels>
+                            <label description="Observations by site" languagecode="1033" />
+                          </labels>
+                          <control id="{0ea26423-4fec-45d3-b504-0d4b182882e1}" classid="{E7A81278-8635-4D9E-8D4D-59480B391C5B}">
+                            <parameters>
+                              <TargetEntityType>zava_observation</TargetEntityType>
+                              <ViewId>a4fc9f3b-22ad-4e07-a402-9329fd33c170</ViewId>
+                              <IsUserView>false</IsUserView>
+                              <VisualizationId>cd26023b-d4fe-f111-a2cf-70a8a557972a</VisualizationId>
+                              <IsUserChart>false</IsUserChart>
+                              <ChartGridMode>Chart</ChartGridMode>
+                            </parameters>
+                          </control>
+                        </cell>
+                      </row>
+                      <row>
+                        <cell id="{4bbf52b9-d083-4448-a3c4-499464d8509d}" colspan="1" rowspan="12" showlabel="true">
+                          <labels>
+                            <label description="Observations by week (complete weeks)" languagecode="1033" />
+                          </labels>
+                          <control id="{806ca361-1e6b-45e2-afac-4d68f7f8ff62}" classid="{E7A81278-8635-4D9E-8D4D-59480B391C5B}">
+                            <parameters>
+                              <TargetEntityType>zava_observation</TargetEntityType>
+                              <ViewId>a4fc9f3b-22ad-4e07-a402-9329fd33c170</ViewId>
+                              <IsUserView>false</IsUserView>
+                              <VisualizationId>d026023b-d4fe-f111-a2cf-70a8a557972a</VisualizationId>
+                              <IsUserChart>false</IsUserChart>
+                              <ChartGridMode>Chart</ChartGridMode>
+                            </parameters>
+                          </control>
+                        </cell>
+                        <cell id="{075a3c8a-aa3b-48c4-86cd-3ff0a4bacc01}" colspan="1" rowspan="12" showlabel="true">
+                          <labels>
+                            <label description="Open corrective actions by site" languagecode="1033" />
+                          </labels>
+                          <control id="{122f68fa-b685-4295-9936-634fe328b8c3}" classid="{E7A81278-8635-4D9E-8D4D-59480B391C5B}">
+                            <parameters>
+                              <TargetEntityType>zava_correctiveaction</TargetEntityType>
+                              <ViewId>d7095337-408f-5555-9d55-57096a9d7623</ViewId>
+                              <IsUserView>false</IsUserView>
+                              <VisualizationId>5a1fae37-d4fe-f111-a2cf-7ced8d0d65e3</VisualizationId>
+                              <IsUserChart>false</IsUserChart>
+                              <ChartGridMode>Chart</ChartGridMode>
+                            </parameters>
+                          </control>
+                        </cell>
+                      </row>
+                      <row>
+                        <cell id="{567898a8-468a-48a5-b9f5-f3b9130bd7ef}" colspan="1" rowspan="12" showlabel="true">
+                          <labels>
+                            <label description="Open corrective actions by risk level" languagecode="1033" />
+                          </labels>
+                          <control id="{cf756687-22a1-4ee1-960b-387e64a45b8a}" classid="{E7A81278-8635-4D9E-8D4D-59480B391C5B}">
+                            <parameters>
+                              <TargetEntityType>zava_correctiveaction</TargetEntityType>
+                              <ViewId>d7095337-408f-5555-9d55-57096a9d7623</ViewId>
+                              <IsUserView>false</IsUserView>
+                              <VisualizationId>aa5832dd-4ef3-530a-b60e-b59e13fa6f34</VisualizationId>
+                              <IsUserChart>false</IsUserChart>
+                              <ChartGridMode>Chart</ChartGridMode>
+                            </parameters>
+                          </control>
+                        </cell>
+                        <cell id="{8b8039db-abbe-4ba0-9c48-405045508c31}" colspan="1" rowspan="12" showlabel="true">
+                          <labels>
+                            <label description="Overdue corrective actions" languagecode="1033" />
+                          </labels>
+                          <control id="{0818128a-1a63-4752-96cb-abfd447689e6}" classid="{E7A81278-8635-4D9E-8D4D-59480B391C5B}">
+                            <parameters>
+                              <TargetEntityType>zava_correctiveaction</TargetEntityType>
+                              <ViewId>9f33500f-8c83-54e3-ae6e-416f9b02cd04</ViewId>
+                              <IsUserView>false</IsUserView>
+                              <ChartGridMode>Grid</ChartGridMode>
+                              <RecordsPerPage>10</RecordsPerPage>
+                            </parameters>
+                          </control>
+                        </cell>
+                      </row>
+                      <row>
+                        <cell id="{30d94734-7894-4c49-844d-6ed5863ce03d}" colspan="1" rowspan="12" showlabel="true">
+                          <labels>
+                            <label description="New observations to triage" languagecode="1033" />
+                          </labels>
+                          <control id="{7c0bbdd5-c91b-4d5f-8ba5-c2a8799793f8}" classid="{E7A81278-8635-4D9E-8D4D-59480B391C5B}">
+                            <parameters>
+                              <TargetEntityType>zava_observation</TargetEntityType>
+                              <ViewId>a940009a-092d-5805-86ef-6c84b3e418df</ViewId>
+                              <IsUserView>false</IsUserView>
+                              <ChartGridMode>Grid</ChartGridMode>
+                              <RecordsPerPage>10</RecordsPerPage>
+                            </parameters>
+                          </control>
+                        </cell>
+                        <cell id="{19d9875d-40c9-4a8e-995e-979244d2a093}" colspan="1" rowspan="12" showlabel="true">
+                          <labels>
+                            <label description="High and critical observations" languagecode="1033" />
+                          </labels>
+                          <control id="{cce0986f-6a83-4f91-8836-504157bb97f4}" classid="{E7A81278-8635-4D9E-8D4D-59480B391C5B}">
+                            <parameters>
+                              <TargetEntityType>zava_observation</TargetEntityType>
+                              <ViewId>d0ec8762-c4e2-5820-aed9-36f5b933bf96</ViewId>
+                              <IsUserView>false</IsUserView>
+                              <ChartGridMode>Grid</ChartGridMode>
+                              <RecordsPerPage>10</RecordsPerPage>
+                            </parameters>
+                          </control>
+                        </cell>
+                      </row>
+                    </rows>
+                  </section>
+                </sections>
+              </column>
+            </columns>
+          </tab>
+        </tabs>
+      </form>
+    </forms>
+  </FormXml>
+  <IntroducedVersion>1.0</IntroducedVersion>
+  <IsTabletEnabled>0</IsTabletEnabled>
+</Dashboard>

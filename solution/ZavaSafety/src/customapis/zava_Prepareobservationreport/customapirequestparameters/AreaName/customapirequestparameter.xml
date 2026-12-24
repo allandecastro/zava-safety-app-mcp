@@ -1,0 +1,12 @@
+<customapirequestparameter uniquename="AreaName">
+  <description default="AreaName">
+    <label description="AreaName" languagecode="1033" />
+  </description>
+  <displayname default="AreaName">
+    <label description="AreaName" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <isoptional>0</isoptional>
+  <name>AreaName</name>
+  <type>10</type>
+</customapirequestparameter>

@@ -1,0 +1,95 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<visualization xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedqueryvisualizationid>{8EB8C738-D4FE-F111-A2CD-000D3A470827}</savedqueryvisualizationid>
+  <datadescription>
+    <datadefinition>
+      <fetchcollection>
+        <fetch mapping="logical" aggregate="true">
+          <entity name="zava_observation">
+            <attribute alias="grp_state" name="statecode" groupby="true" />
+            <filter type="and">
+              <condition attribute="statecode" operator="eq" value="0" />
+            </filter>
+            <link-entity name="zava_observation" from="zava_observationid" to="zava_observationid" link-type="outer" alias="r_low">
+              <attribute alias="agg_low" name="zava_observationid" aggregate="countcolumn" />
+              <filter>
+                <condition attribute="zava_risklevel" operator="eq" value="100000000" />
+              </filter>
+            </link-entity>
+            <link-entity name="zava_observation" from="zava_observationid" to="zava_observationid" link-type="outer" alias="r_medium">
+              <attribute alias="agg_medium" name="zava_observationid" aggregate="countcolumn" />
+              <filter>
+                <condition attribute="zava_risklevel" operator="eq" value="100000001" />
+              </filter>
+            </link-entity>
+            <link-entity name="zava_observation" from="zava_observationid" to="zava_observationid" link-type="outer" alias="r_high">
+              <attribute alias="agg_high" name="zava_observationid" aggregate="countcolumn" />
+              <filter>
+                <condition attribute="zava_risklevel" operator="eq" value="100000002" />
+              </filter>
+            </link-entity>
+            <link-entity name="zava_observation" from="zava_observationid" to="zava_observationid" link-type="outer" alias="r_critical">
+              <attribute alias="agg_critical" name="zava_observationid" aggregate="countcolumn" />
+              <filter>
+                <condition attribute="zava_risklevel" operator="eq" value="100000003" />
+              </filter>
+            </link-entity>
+          </entity>
+        </fetch>
+      </fetchcollection>
+      <categorycollection>
+        <category alias="grp_state">
+          <measurecollection>
+            <measure alias="agg_low" />
+          </measurecollection>
+          <measurecollection>
+            <measure alias="agg_medium" />
+          </measurecollection>
+          <measurecollection>
+            <measure alias="agg_high" />
+          </measurecollection>
+          <measurecollection>
+            <measure alias="agg_critical" />
+          </measurecollection>
+        </category>
+      </categorycollection>
+    </datadefinition>
+  </datadescription>
+  <presentationdescription>
+    <Chart Palette="None" PaletteCustomColors="#107C10; #EAA300; #DA3B01; #C50F1F" CustomColorOverride="true">
+      <Series>
+        <Series ChartType="Column" IsValueShownAsLabel="True" LabelFormat="#,0" LabelForeColor="#424242" Color="#107C10" LegendText="Low" IsVisibleInLegend="True" />
+        <Series ChartType="Column" IsValueShownAsLabel="True" LabelFormat="#,0" LabelForeColor="#424242" Color="#EAA300" LegendText="Medium" IsVisibleInLegend="True" />
+        <Series ChartType="Column" IsValueShownAsLabel="True" LabelFormat="#,0" LabelForeColor="#424242" Color="#DA3B01" LegendText="High" IsVisibleInLegend="True" />
+        <Series ChartType="Column" IsValueShownAsLabel="True" LabelFormat="#,0" LabelForeColor="#424242" Color="#C50F1F" LegendText="Critical" IsVisibleInLegend="True" />
+      </Series>
+      <ChartAreas>
+        <ChartArea BackColor="White">
+          <AxisY LineColor="#E0E0E0" Title="Observations" TitleForeColor="#424242">
+            <MajorGrid Enabled="True" LineColor="#E0E0E0" />
+            <MajorTickMark Enabled="False" />
+            <LabelStyle ForeColor="#424242" Format="#,0" />
+          </AxisY>
+          <AxisX LineColor="#E0E0E0" Title="Risk level" TitleForeColor="#424242">
+            <MajorGrid Enabled="False" />
+            <MajorTickMark Enabled="False" />
+            <LabelStyle Enabled="False" />
+          </AxisX>
+        </ChartArea>
+      </ChartAreas>
+      <Legends>
+        <Legend Enabled="True" />
+      </Legends>
+    </Chart>
+  </presentationdescription>
+  <isdefault>0</isdefault>
+  <LocalizedNames>
+    <LocalizedName description="Observations by risk level" languagecode="1033" />
+  </LocalizedNames>
+  <Descriptions>
+    <Description description="Active observations per risk level, Low to Critical (observations not yet triaged have no level and are not counted)." languagecode="1033" />
+  </Descriptions>
+  <IsCustomizable>1</IsCustomizable>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <CanBeDeleted>1</CanBeDeleted>
+</visualization>

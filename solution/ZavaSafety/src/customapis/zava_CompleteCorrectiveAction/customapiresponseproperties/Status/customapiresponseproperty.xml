@@ -1,0 +1,11 @@
+<customapiresponseproperty uniquename="Status">
+  <description default="New status of the corrective action: Done.">
+    <label description="New status of the corrective action: Done." languagecode="1033" />
+  </description>
+  <displayname default="Status">
+    <label description="Status" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <name>Status</name>
+  <type>10</type>
+</customapiresponseproperty>

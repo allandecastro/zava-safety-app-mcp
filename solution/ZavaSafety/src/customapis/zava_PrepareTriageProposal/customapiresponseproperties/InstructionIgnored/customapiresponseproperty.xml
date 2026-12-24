@@ -1,0 +1,11 @@
+<customapiresponseproperty uniquename="InstructionIgnored">
+  <description default="InstructionIgnored">
+    <label description="InstructionIgnored" languagecode="1033" />
+  </description>
+  <displayname default="InstructionIgnored">
+    <label description="InstructionIgnored" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <name>InstructionIgnored</name>
+  <type>0</type>
+</customapiresponseproperty>

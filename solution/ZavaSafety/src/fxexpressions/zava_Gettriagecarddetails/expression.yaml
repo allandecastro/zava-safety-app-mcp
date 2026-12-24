@@ -1,0 +1,89 @@
+With(
+    {
+        obs: LookUp(zava_observation, zava_observationid = GUID(ObservationId))
+    },
+    If(
+        IsBlank(obs),
+        Error({Kind: ErrorKind.NotFound, Message: "Observation " & ObservationId & " was not found."}),
+        With(
+            {
+                ar: If(
+                    IsBlank(AreaId),
+                    LookUp(zava_area, zava_areaid = obs.zava_area.zava_areaid),
+                    IsMatch(AreaId, "[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}"),
+                    LookUp(zava_area, zava_areaid = GUID(AreaId) && zava_site.zava_siteid = obs.zava_site.zava_siteid && statecode = zava_area_zava_area_statecode.'0')
+                )
+            },
+        If(
+            !IsBlank(AreaId) && IsBlank(ar),
+            Error({Kind: ErrorKind.Validation, Message: "Area " & AreaId & " is not an area of the observation's site."}),
+        With(
+            {
+                site: LookUp(zava_site, zava_siteid = obs.zava_site.zava_siteid),
+                firstAction: First(
+                    Sort(
+                        Filter(zava_correctiveaction, zava_observation.zava_observationid = obs.zava_observationid),
+                        createdon,
+                        SortOrder.Ascending
+                    )
+                ),
+                similar: FirstN(
+                    Sort(
+                        Filter(
+                            zava_observation,
+                            zava_site.zava_siteid = obs.zava_site.zava_siteid
+                                && zava_observationid <> obs.zava_observationid
+                                && zava_eventdatetime >= DateAdd(Now(), -12, TimeUnit.Months)
+                                && (If(!IsBlank(ar) && zava_area.zava_areaid = ar.zava_areaid, 3, 0)
+                                + If(!IsBlank(obs.zava_equipment) && obs.zava_equipment <> zava_observation_zava_observation_zava_equipment.'100000006' && zava_equipment = obs.zava_equipment, 2, 0)
+                                + If(zava_type = obs.zava_type, 1, 0)) >= 2
+                        ),
+                        -(If(!IsBlank(ar) && zava_area.zava_areaid = ar.zava_areaid, 3, 0)
+                                + If(!IsBlank(obs.zava_equipment) && obs.zava_equipment <> zava_observation_zava_observation_zava_equipment.'100000006' && zava_equipment = obs.zava_equipment, 2, 0)
+                                + If(zava_type = obs.zava_type, 1, 0)) * 10000000000000
+                            - Value(zava_eventdatetime),
+                        SortOrder.Ascending
+                    ),
+                    5
+                )
+            },
+                    {
+                        ObservationTitle: obs.zava_name,
+                        ObservationType: Text(obs.zava_type),
+                        SiteName: site.zava_name,
+                        AreaName: If(IsBlank(ar), "", ar.zava_name),
+                        EquipmentName: If(IsBlank(obs.zava_equipment), "", Text(obs.zava_equipment)),
+                        SimilarCasesJson: JSON(
+                            ForAll(
+                                similar,
+                                {
+                                    id: Text(ThisRecord.zava_observationid),
+                                    title: ThisRecord.zava_name,
+                                    eventDate: Text(ThisRecord.zava_eventdatetime, "yyyy-mm-dd"),
+                                    area: ThisRecord.zava_area.zava_name,
+                                    equipment: Text(ThisRecord.zava_equipment),
+                                    riskLevel: Text(ThisRecord.zava_risklevel)
+                                }
+                            )
+                        ),
+                        AppRecordBaseUrl: Coalesce(
+                            LookUp(environmentvariablevalue, EnvironmentVariableDefinitionId.schemaname = "zava_AppRecordBaseUrl").value,
+                            LookUp(environmentvariabledefinition, schemaname = "zava_AppRecordBaseUrl").defaultvalue,
+                            ""
+                        ),
+                        ObservationStatus: Text(obs.zava_status),
+                        RiskLevel: If(IsBlank(obs.zava_risklevel), "", Text(obs.zava_risklevel)),
+                        ActionDueDate: If(IsBlank(firstAction), "", Text(firstAction.zava_duedate, "yyyy-mm-dd")),
+                        DuplicateOfTitle: If(IsBlank(obs.zava_duplicateof), "", obs.zava_duplicateof.zava_name),
+                        AreasJson: JSON(
+                            ForAll(
+                                Sort(Filter(zava_area, zava_site.zava_siteid = obs.zava_site.zava_siteid && statecode = zava_area_zava_area_statecode.'0'), zava_name),
+                                {id: Text(ThisRecord.zava_areaid), name: ThisRecord.zava_name}
+                            )
+                        )
+                    }
+)
+)
+)
+)
+)

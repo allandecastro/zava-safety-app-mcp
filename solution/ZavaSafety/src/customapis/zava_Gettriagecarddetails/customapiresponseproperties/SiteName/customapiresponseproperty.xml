@@ -1,0 +1,11 @@
+<customapiresponseproperty uniquename="SiteName">
+  <description default="SiteName">
+    <label description="SiteName" languagecode="1033" />
+  </description>
+  <displayname default="SiteName">
+    <label description="SiteName" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <name>SiteName</name>
+  <type>10</type>
+</customapiresponseproperty>

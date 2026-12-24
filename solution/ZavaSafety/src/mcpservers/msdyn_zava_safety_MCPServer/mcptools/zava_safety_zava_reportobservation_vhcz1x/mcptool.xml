@@ -1,0 +1,17 @@
+<mcptool name="zava_safety_zava_reportobservation_vhcz1x">
+  <annotations>{"readOnlyHint":false,"destructiveHint":false,"idempotentHint":false,"openWorldHint":false}</annotations>
+  <backendtooltype>0</backendtooltype>
+  <customapiid>
+    <uniquename>zava_Reportobservation</uniquename>
+  </customapiid>
+  <description>Writes data. Widget only: the Report observation card calls it with the report exactly as the user saw and submitted it. Creates one Zava safety observation for the signed-in user, status New. HideName hides the reporter's name from the report (the observation goes to the site team).</description>
+  <httpmethod>1</httpmethod>
+  <inputschema>{"type":"object","properties":{"Title":{"type":"string","description":"Title"},"Description":{"type":"string","description":"Description"},"SiteId":{"type":"string","description":"SiteId"},"AreaId":{"type":"string","description":"AreaId"},"ObservationType":{"type":"string","description":"ObservationType"},"Equipment":{"type":"string","description":"Equipment"},"EventDateTime":{"type":"string","format":"date-time","description":"EventDateTime"},"HideName":{"type":"boolean","description":"HideName"}},"required":["Title","Description","SiteId","AreaId","ObservationType","Equipment","EventDateTime","HideName"]}</inputschema>
+  <iscustom>0</iscustom>
+  <iscustomizable>1</iscustomizable>
+  <Meta>{"customapi/uniquename":"zava_Reportobservation","customapi/id":"2b1b08dc-fefe-f111-a2cd-000d3a470827","powerfx/fxexpressionid":"291b08dc-fefe-f111-a2cd-000d3a470827","ui":{"visibility":["app"]}}</Meta>
+  <outputschema>{"type":"object","properties":{"ObservationId":{"type":"string","description":"ObservationId"},"Reference":{"type":"string","description":"Reference"},"NameHidden":{"type":"boolean","description":"NameHidden"}}}</outputschema>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+  <title>Report observation</title>
+</mcptool>

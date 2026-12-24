@@ -1,0 +1,17 @@
+<mcptool name="zava_safety_zava_completecorrectiveaction_vw7zwb">
+  <annotations>{"readOnlyHint":false,"destructiveHint":true,"idempotentHint":false,"openWorldHint":false}</annotations>
+  <backendtooltype>0</backendtooltype>
+  <customapiid>
+    <uniquename>zava_CompleteCorrectiveAction</uniquename>
+  </customapiid>
+  <description>Marks an Open corrective action Done, with a completion note and the completion date and time (UTC). Only its owner or a site supervisor of its site can complete it. Refused when the id is invalid, the action is not found, not readable or not Open, or the note is empty or over 2000 characters.</description>
+  <httpmethod>1</httpmethod>
+  <inputschema>{"type":"object","properties":{"CompletionNote":{"type":"string","description":"What was done to close the action. Required, at most 2000 characters; leading and trailing spaces are removed."},"CorrectiveActionId":{"type":"string","description":"Id (GUID) of the zava_correctiveaction to complete. It must have the status Open."}},"required":["CompletionNote","CorrectiveActionId"]}</inputschema>
+  <iscustom>0</iscustom>
+  <iscustomizable>1</iscustomizable>
+  <Meta>{"customapi/uniquename":"zava_CompleteCorrectiveAction","customapi/id":"b66e0d43-2281-4a8e-8f03-30cd0b87d9f7","ui":{"visibility":["app"]}}</Meta>
+  <outputschema>{"type":"object","properties":{"CompletedOn":{"type":"string","format":"date-time","description":"Date and time (UTC) the action was completed, as written on it."},"Status":{"type":"string","description":"New status of the corrective action: Done."},"ObservationClosed":{"type":"boolean","description":"True when this was the last open corrective action of the observation, which is now Closed (rule OBS-005)."}}}</outputschema>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+  <title>Complete corrective action</title>
+</mcptool>

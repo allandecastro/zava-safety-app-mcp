@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SdkMessageProcessingStep Name="Zava.Safety.Plugins.zava_correctiveaction.Plugins.CorrectiveActionRulesPlugin - PreOpSync: dv-b7e970e98024" SdkMessageProcessingStepId="{590a7d2b-474c-432f-917b-ad4d539adc02}" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <SdkMessageId>9ebdbb1b-ea3e-db11-86a7-000a3a5473e8</SdkMessageId>
+  <PluginTypeExportKey>5BD4EAA2410C62758AD0386FAC8949734D52C96A2AB0E18B1C92F312E87D7D1E</PluginTypeExportKey>
+  <PrimaryEntity>zava_correctiveaction</PrimaryEntity>
+  <AsyncAutoDelete>0</AsyncAutoDelete>
+  <Description>OBS-005: refuse a corrective action created on a Closed observation.
+[vela:stepkey=dv-b7e970e98024]</Description>
+  <FilteringAttributes>zava_observation</FilteringAttributes>
+  <ImpersonatingUserIdName></ImpersonatingUserIdName>
+  <InvocationSource>1</InvocationSource>
+  <Mode>0</Mode>
+  <Rank>3</Rank>
+  <EventHandlerTypeCode>4602</EventHandlerTypeCode>
+  <Stage>20</Stage>
+  <IsCustomizable>1</IsCustomizable>
+  <IsHidden>0</IsHidden>
+  <SupportedDeployment>0</SupportedDeployment>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <SdkMessageProcessingStepImages />
+</SdkMessageProcessingStep>

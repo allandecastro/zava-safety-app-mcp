@@ -1,0 +1,327 @@
+{
+  "properties": {
+    "connectionReferences": {
+      "shared_commondataserviceforapps": {
+        "runtimeSource": "embedded",
+        "connection": {
+          "connectionReferenceLogicalName": "zava_dataverse"
+        },
+        "api": {
+          "name": "shared_commondataserviceforapps"
+        }
+      },
+      "shared_teams": {
+        "runtimeSource": "embedded",
+        "connection": {
+          "connectionReferenceLogicalName": "zava_teams"
+        },
+        "api": {
+          "name": "shared_teams"
+        }
+      }
+    },
+    "definition": {
+      "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+      "contentVersion": "1.0.0.0",
+      "parameters": {
+        "$authentication": {
+          "defaultValue": {},
+          "type": "SecureObject"
+        },
+        "$connections": {
+          "defaultValue": {},
+          "type": "Object"
+        },
+        "zava_AppRecordBaseUrl (zava_AppRecordBaseUrl)": {
+          "defaultValue": "",
+          "type": "String",
+          "metadata": {
+            "schemaName": "zava_AppRecordBaseUrl"
+          }
+        }
+      },
+      "triggers": {
+        "Every_day_at_07_00": {
+          "recurrence": {
+            "frequency": "Day",
+            "interval": 1,
+            "timeZone": "Romance Standard Time",
+            "schedule": {
+              "hours": [
+                "7"
+              ],
+              "minutes": [
+                "0"
+              ]
+            }
+          },
+          "type": "Recurrence"
+        }
+      },
+      "actions": {
+        "Today_in_site_time_zone": {
+          "runAfter": {},
+          "type": "Compose",
+          "inputs": "@convertTimeZone(utcNow(), 'UTC', 'Romance Standard Time', 'yyyy-MM-dd')"
+        },
+        "List_open_actions_due_soon": {
+          "runAfter": {
+            "Today_in_site_time_zone": [
+              "Succeeded"
+            ]
+          },
+          "type": "OpenApiConnection",
+          "inputs": {
+            "parameters": {
+              "entityName": "zava_correctiveactions",
+              "$select": "zava_correctiveactionid,zava_name,zava_duedate,_owninguser_value,_zava_observation_value",
+              "$filter": "zava_status eq 100000000 and zava_duedate ge @{outputs('Today_in_site_time_zone')} and zava_duedate le @{addDays(outputs('Today_in_site_time_zone'), 2, 'yyyy-MM-dd')}",
+              "$orderby": "zava_duedate asc"
+            },
+            "host": {
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps",
+              "connectionName": "shared_commondataserviceforapps",
+              "operationId": "ListRecords"
+            }
+          }
+        },
+        "For_each_action_due_soon": {
+          "foreach": "@outputs('List_open_actions_due_soon')?['body/value']",
+          "actions": {
+            "Get_action_owner": {
+              "type": "OpenApiConnection",
+              "inputs": {
+                "parameters": {
+                  "entityName": "systemusers",
+                  "recordId": "@items('For_each_action_due_soon')?['_owninguser_value']",
+                  "$select": "fullname,internalemailaddress"
+                },
+                "host": {
+                  "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps",
+                  "connectionName": "shared_commondataserviceforapps",
+                  "operationId": "GetItem"
+                }
+              }
+            },
+            "Reread_action_due_soon": {
+              "runAfter": {
+                "Get_action_owner": [
+                  "Succeeded"
+                ]
+              },
+              "type": "OpenApiConnection",
+              "inputs": {
+                "parameters": {
+                  "entityName": "zava_correctiveactions",
+                  "recordId": "@items('For_each_action_due_soon')?['zava_correctiveactionid']",
+                  "$select": "zava_name,zava_status,zava_duedate"
+                },
+                "host": {
+                  "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps",
+                  "connectionName": "shared_commondataserviceforapps",
+                  "operationId": "GetItem"
+                }
+              }
+            },
+            "If_action_due_soon_is_still_open": {
+              "actions": {
+                "Post_reminder_to_owner": {
+                  "type": "OpenApiConnection",
+                  "inputs": {
+                    "parameters": {
+                      "poster": "Flow bot",
+                      "location": "Chat with Flow bot",
+                      "body/recipient": "@outputs('Get_action_owner')?['body/internalemailaddress']",
+                      "body/messageBody": "<p><strong>Reminder: corrective action due soon</strong></p><p>Action: @{replace(replace(coalesce(outputs('Reread_action_due_soon')?['body/zava_name'], ''), '&', '&amp;'), '<', '&lt;')}<br/>Due date: @{formatDateTime(outputs('Reread_action_due_soon')?['body/zava_duedate'], 'yyyy-MM-dd')}</p><p><a href=\"@{parameters('zava_AppRecordBaseUrl (zava_AppRecordBaseUrl)')}&amp;pagetype=entityrecord&amp;etn=zava_correctiveaction&amp;id=@{items('For_each_action_due_soon')?['zava_correctiveactionid']}\">Open the action</a></p>"
+                    },
+                    "host": {
+                      "apiId": "/providers/Microsoft.PowerApps/apis/shared_teams",
+                      "connectionName": "shared_teams",
+                      "operationId": "PostMessageToConversation"
+                    }
+                  }
+                }
+              },
+              "runAfter": {
+                "Reread_action_due_soon": [
+                  "Succeeded"
+                ]
+              },
+              "else": {
+                "actions": {}
+              },
+              "expression": {
+                "equals": [
+                  "@outputs('Reread_action_due_soon')?['body/zava_status']",
+                  100000000
+                ]
+              },
+              "type": "If"
+            }
+          },
+          "runAfter": {
+            "List_open_actions_due_soon": [
+              "Succeeded"
+            ]
+          },
+          "type": "Foreach",
+          "runtimeConfiguration": {
+            "concurrency": {
+              "repetitions": 1
+            }
+          }
+        },
+        "List_overdue_open_actions": {
+          "runAfter": {
+            "Today_in_site_time_zone": [
+              "Succeeded"
+            ]
+          },
+          "type": "OpenApiConnection",
+          "inputs": {
+            "parameters": {
+              "entityName": "zava_correctiveactions",
+              "$select": "zava_correctiveactionid,zava_name,zava_duedate,_owninguser_value,_zava_observation_value",
+              "$filter": "zava_status eq 100000000 and zava_duedate lt @{outputs('Today_in_site_time_zone')}",
+              "$orderby": "zava_duedate asc"
+            },
+            "host": {
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps",
+              "connectionName": "shared_commondataserviceforapps",
+              "operationId": "ListRecords"
+            }
+          }
+        },
+        "For_each_overdue_action": {
+          "foreach": "@outputs('List_overdue_open_actions')?['body/value']",
+          "actions": {
+            "Get_related_observation": {
+              "type": "OpenApiConnection",
+              "inputs": {
+                "parameters": {
+                  "entityName": "zava_observations",
+                  "recordId": "@items('For_each_overdue_action')?['_zava_observation_value']",
+                  "$select": "zava_name,_zava_site_value"
+                },
+                "host": {
+                  "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps",
+                  "connectionName": "shared_commondataserviceforapps",
+                  "operationId": "GetItem"
+                }
+              }
+            },
+            "Get_observation_site": {
+              "runAfter": {
+                "Get_related_observation": [
+                  "Succeeded"
+                ]
+              },
+              "type": "OpenApiConnection",
+              "inputs": {
+                "parameters": {
+                  "entityName": "zava_sites",
+                  "recordId": "@outputs('Get_related_observation')?['body/_zava_site_value']",
+                  "$select": "zava_name,_zava_sitemanager_value"
+                },
+                "host": {
+                  "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps",
+                  "connectionName": "shared_commondataserviceforapps",
+                  "operationId": "GetItem"
+                }
+              }
+            },
+            "Get_escalation_manager": {
+              "runAfter": {
+                "Get_observation_site": [
+                  "Succeeded"
+                ]
+              },
+              "type": "OpenApiConnection",
+              "inputs": {
+                "parameters": {
+                  "entityName": "systemusers",
+                  "recordId": "@outputs('Get_observation_site')?['body/_zava_sitemanager_value']",
+                  "$select": "fullname,internalemailaddress"
+                },
+                "host": {
+                  "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps",
+                  "connectionName": "shared_commondataserviceforapps",
+                  "operationId": "GetItem"
+                }
+              }
+            },
+            "Reread_overdue_action": {
+              "runAfter": {
+                "Get_escalation_manager": [
+                  "Succeeded"
+                ]
+              },
+              "type": "OpenApiConnection",
+              "inputs": {
+                "parameters": {
+                  "entityName": "zava_correctiveactions",
+                  "recordId": "@items('For_each_overdue_action')?['zava_correctiveactionid']",
+                  "$select": "zava_name,zava_status,zava_duedate"
+                },
+                "host": {
+                  "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps",
+                  "connectionName": "shared_commondataserviceforapps",
+                  "operationId": "GetItem"
+                }
+              }
+            },
+            "If_overdue_action_is_still_open": {
+              "actions": {
+                "Post_escalation_to_site_manager": {
+                  "type": "OpenApiConnection",
+                  "inputs": {
+                    "parameters": {
+                      "poster": "Flow bot",
+                      "location": "Chat with Flow bot",
+                      "body/recipient": "@outputs('Get_escalation_manager')?['body/internalemailaddress']",
+                      "body/messageBody": "<p><strong>Escalation: corrective action overdue</strong></p><p>Action: @{replace(replace(coalesce(outputs('Reread_overdue_action')?['body/zava_name'], ''), '&', '&amp;'), '<', '&lt;')}<br/>Due date: @{formatDateTime(outputs('Reread_overdue_action')?['body/zava_duedate'], 'yyyy-MM-dd')}<br/>Observation: @{replace(replace(coalesce(outputs('Get_related_observation')?['body/zava_name'], ''), '&', '&amp;'), '<', '&lt;')}<br/>Site: @{replace(replace(coalesce(outputs('Get_observation_site')?['body/zava_name'], ''), '&', '&amp;'), '<', '&lt;')}</p><p><a href=\"@{parameters('zava_AppRecordBaseUrl (zava_AppRecordBaseUrl)')}&amp;pagetype=entityrecord&amp;etn=zava_correctiveaction&amp;id=@{items('For_each_overdue_action')?['zava_correctiveactionid']}\">Open the action</a></p>"
+                    },
+                    "host": {
+                      "apiId": "/providers/Microsoft.PowerApps/apis/shared_teams",
+                      "connectionName": "shared_teams",
+                      "operationId": "PostMessageToConversation"
+                    }
+                  }
+                }
+              },
+              "runAfter": {
+                "Reread_overdue_action": [
+                  "Succeeded"
+                ]
+              },
+              "else": {
+                "actions": {}
+              },
+              "expression": {
+                "equals": [
+                  "@outputs('Reread_overdue_action')?['body/zava_status']",
+                  100000000
+                ]
+              },
+              "type": "If"
+            }
+          },
+          "runAfter": {
+            "List_overdue_open_actions": [
+              "Succeeded"
+            ]
+          },
+          "type": "Foreach",
+          "runtimeConfiguration": {
+            "concurrency": {
+              "repetitions": 1
+            }
+          }
+        }
+      },
+      "outputs": {}
+    },
+    "templateName": null
+  },
+  "schemaVersion": "1.0.0.0"
+}

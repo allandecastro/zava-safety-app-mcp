@@ -1,0 +1,14 @@
+{
+  "riskscales": [
+    {"name": "Severity 1", "scale": "Severity", "value": 1, "definition": "Negligible. No injury or a minor scratch treated on site with first aid. No lost time, no damage beyond cleaning."},
+    {"name": "Severity 2", "scale": "Severity", "value": 2, "definition": "Minor. Injury that needs first aid or a short medical check, back to work the same day. Small damage to equipment or product."},
+    {"name": "Severity 3", "scale": "Severity", "value": 3, "definition": "Moderate. Injury causing lost time of a few days, or a reportable environmental release that stays on site. Equipment out of service for a shift."},
+    {"name": "Severity 4", "scale": "Severity", "value": 4, "definition": "Major. Serious injury with long absence or lasting effect (fracture, amputation of a finger, serious burn). Significant damage or a release leaving the site."},
+    {"name": "Severity 5", "scale": "Severity", "value": 5, "definition": "Catastrophic. Fatality, permanent disability or several people seriously injured. Major fire, explosion or long shutdown of the site."},
+    {"name": "Likelihood 1", "scale": "Likelihood", "value": 1, "definition": "Rare. Could happen only in exceptional circumstances; not seen in this industry in the last 10 years."},
+    {"name": "Likelihood 2", "scale": "Likelihood", "value": 2, "definition": "Unlikely. Could happen but not expected; seen elsewhere in the industry, not at Zava."},
+    {"name": "Likelihood 3", "scale": "Likelihood", "value": 3, "definition": "Possible. Might happen at some time; has happened at a Zava site in the last few years."},
+    {"name": "Likelihood 4", "scale": "Likelihood", "value": 4, "definition": "Likely. Will probably happen in most circumstances; similar events reported at this site in the last 12 months."},
+    {"name": "Likelihood 5", "scale": "Likelihood", "value": 5, "definition": "Almost certain. Expected to happen soon or happens regularly; the hazard is present every day without control."}
+  ]
+}

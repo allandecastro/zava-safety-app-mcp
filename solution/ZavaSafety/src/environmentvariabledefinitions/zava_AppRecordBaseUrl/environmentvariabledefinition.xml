@@ -1,0 +1,14 @@
+<environmentvariabledefinition schemaname="zava_AppRecordBaseUrl">
+  <defaultvalue>https://yourorg.crm.dynamics.com/main.aspx?appid=a247f30f-0fec-448b-9fc6-71af651c9e20</defaultvalue>
+  <description default="Base URL of the Zava Safety model-driven app, used by the Copilot widgets for 'Open in app' (the widget adds &amp;pagetype=entityrecord&amp;etn=&lt;table&gt;&amp;id=&lt;id&gt;).">
+    <label description="Base URL of the Zava Safety model-driven app, used by the Copilot widgets for 'Open in app' (the widget adds &amp;pagetype=entityrecord&amp;etn=&lt;table&gt;&amp;id=&lt;id&gt;)." languagecode="1033" />
+  </description>
+  <displayname default="App record base URL">
+    <label description="App record base URL" languagecode="1033" />
+  </displayname>
+  <introducedversion>1.0.0.0</introducedversion>
+  <iscustomizable>1</iscustomizable>
+  <isrequired>0</isrequired>
+  <secretstore>0</secretstore>
+  <type>100000000</type>
+</environmentvariabledefinition>

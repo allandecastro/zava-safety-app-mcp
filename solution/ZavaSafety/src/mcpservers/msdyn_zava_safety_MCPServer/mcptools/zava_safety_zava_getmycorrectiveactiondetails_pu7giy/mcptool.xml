@@ -1,0 +1,17 @@
+<mcptool name="zava_safety_zava_getmycorrectiveactiondetails_pu7giy">
+  <annotations>{"readOnlyHint":false,"destructiveHint":false,"idempotentHint":true,"openWorldHint":false}</annotations>
+  <backendtooltype>0</backendtooltype>
+  <customapiid>
+    <uniquename>zava_GetMyCorrectiveActionDetails</uniquename>
+  </customapiid>
+  <description>Lists the user's Open corrective actions (site supervisor: their sites'; others: their own) as JSON, at most 50, overdue first: {id, title, description, observationId, observationTitle, siteName, dueDate, overdue, riskLevel}; the app record base URL; the counts; a Message when no access.</description>
+  <httpmethod>1</httpmethod>
+  <inputschema>{"type":"object","properties":{}}</inputschema>
+  <iscustom>0</iscustom>
+  <iscustomizable>1</iscustomizable>
+  <Meta>{"customapi/uniquename":"zava_GetMyCorrectiveActionDetails","customapi/id":"d16419c1-4a4d-4a60-bdca-6d71b2f4180b","ui":{"visibility":["app"]}}</Meta>
+  <outputschema>{"type":"object","properties":{"Message":{"type":"string","description":"Empty, or why the list is empty: the user has no access to corrective actions."},"ActionsJson":{"type":"string","description":"JSON array of the actions: dueDate yyyy-MM-dd or empty, overdue boolean, riskLevel label or empty."},"OpenCount":{"type":"integer","description":"Number of Open corrective actions of the calling user (all, not only those listed)."},"OverdueCount":{"type":"integer","description":"Number of those Open corrective actions whose due date is before today (UTC)."},"AppRecordBaseUrl":{"type":"string","description":"Value of the environment variable zava_AppRecordBaseUrl, else its default value, else empty."},"NextDueDate":{"type":"string","description":"Earliest due date of those Open actions, as yyyy-MM-dd, or empty when none has a due date."}}}</outputschema>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+  <title>Get my corrective action details</title>
+</mcptool>

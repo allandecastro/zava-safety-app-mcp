@@ -1,0 +1,18 @@
+<customapi uniquename="zava_CompleteCorrectiveAction">
+  <allowedcustomprocessingsteptype>0</allowedcustomprocessingsteptype>
+  <bindingtype>0</bindingtype>
+  <description default="Marks an Open corrective action Done, with a completion note and the completion date and time (UTC). Only its owner or a site supervisor of its site can complete it. Refused when the id is invalid, the action is not found, not readable or not Open, or the note is empty or over 2000 characters.">
+    <label description="Marks an Open corrective action Done, with a completion note and the completion date and time (UTC). Only its owner or a site supervisor of its site can complete it. Refused when the id is invalid, the action is not found, not readable or not Open, or the note is empty or over 2000 characters." languagecode="1033" />
+  </description>
+  <displayname default="Complete corrective action">
+    <label description="Complete corrective action" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <isfunction>0</isfunction>
+  <isprivate>0</isprivate>
+  <name>zava_CompleteCorrectiveAction</name>
+  <plugintypeid>
+    <plugintypeexportkey>A493F5B7C7E21D8143FACE73A37F877001AC28DC505F1814574E96C80BDA420F</plugintypeexportkey>
+  </plugintypeid>
+  <workflowsdkstepenabled>0</workflowsdkstepenabled>
+</customapi>

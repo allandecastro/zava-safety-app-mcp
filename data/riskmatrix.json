@@ -1,0 +1,180 @@
+{
+  "_comment": "Classic 5 by 5 matrix on score = severity x likelihood: 1-4 Low (60 days), 5-9 Medium (30), 10-16 High (7), 20-25 Critical (1).",
+  "riskmatrix": [
+    {
+      "name": "S1 L1",
+      "severity": 1,
+      "likelihood": 1,
+      "risk_level": "Low",
+      "due_days": 60
+    },
+    {
+      "name": "S1 L2",
+      "severity": 1,
+      "likelihood": 2,
+      "risk_level": "Low",
+      "due_days": 60
+    },
+    {
+      "name": "S1 L3",
+      "severity": 1,
+      "likelihood": 3,
+      "risk_level": "Low",
+      "due_days": 60
+    },
+    {
+      "name": "S1 L4",
+      "severity": 1,
+      "likelihood": 4,
+      "risk_level": "Low",
+      "due_days": 60
+    },
+    {
+      "name": "S1 L5",
+      "severity": 1,
+      "likelihood": 5,
+      "risk_level": "Medium",
+      "due_days": 30
+    },
+    {
+      "name": "S2 L1",
+      "severity": 2,
+      "likelihood": 1,
+      "risk_level": "Low",
+      "due_days": 60
+    },
+    {
+      "name": "S2 L2",
+      "severity": 2,
+      "likelihood": 2,
+      "risk_level": "Low",
+      "due_days": 60
+    },
+    {
+      "name": "S2 L3",
+      "severity": 2,
+      "likelihood": 3,
+      "risk_level": "Medium",
+      "due_days": 30
+    },
+    {
+      "name": "S2 L4",
+      "severity": 2,
+      "likelihood": 4,
+      "risk_level": "Medium",
+      "due_days": 30
+    },
+    {
+      "name": "S2 L5",
+      "severity": 2,
+      "likelihood": 5,
+      "risk_level": "High",
+      "due_days": 7
+    },
+    {
+      "name": "S3 L1",
+      "severity": 3,
+      "likelihood": 1,
+      "risk_level": "Low",
+      "due_days": 60
+    },
+    {
+      "name": "S3 L2",
+      "severity": 3,
+      "likelihood": 2,
+      "risk_level": "Medium",
+      "due_days": 30
+    },
+    {
+      "name": "S3 L3",
+      "severity": 3,
+      "likelihood": 3,
+      "risk_level": "Medium",
+      "due_days": 30
+    },
+    {
+      "name": "S3 L4",
+      "severity": 3,
+      "likelihood": 4,
+      "risk_level": "High",
+      "due_days": 7
+    },
+    {
+      "name": "S3 L5",
+      "severity": 3,
+      "likelihood": 5,
+      "risk_level": "High",
+      "due_days": 7
+    },
+    {
+      "name": "S4 L1",
+      "severity": 4,
+      "likelihood": 1,
+      "risk_level": "Low",
+      "due_days": 60
+    },
+    {
+      "name": "S4 L2",
+      "severity": 4,
+      "likelihood": 2,
+      "risk_level": "Medium",
+      "due_days": 30
+    },
+    {
+      "name": "S4 L3",
+      "severity": 4,
+      "likelihood": 3,
+      "risk_level": "High",
+      "due_days": 7
+    },
+    {
+      "name": "S4 L4",
+      "severity": 4,
+      "likelihood": 4,
+      "risk_level": "High",
+      "due_days": 7
+    },
+    {
+      "name": "S4 L5",
+      "severity": 4,
+      "likelihood": 5,
+      "risk_level": "Critical",
+      "due_days": 1
+    },
+    {
+      "name": "S5 L1",
+      "severity": 5,
+      "likelihood": 1,
+      "risk_level": "Medium",
+      "due_days": 30
+    },
+    {
+      "name": "S5 L2",
+      "severity": 5,
+      "likelihood": 2,
+      "risk_level": "High",
+      "due_days": 7
+    },
+    {
+      "name": "S5 L3",
+      "severity": 5,
+      "likelihood": 3,
+      "risk_level": "High",
+      "due_days": 7
+    },
+    {
+      "name": "S5 L4",
+      "severity": 5,
+      "likelihood": 4,
+      "risk_level": "Critical",
+      "due_days": 1
+    },
+    {
+      "name": "S5 L5",
+      "severity": 5,
+      "likelihood": 5,
+      "risk_level": "Critical",
+      "due_days": 1
+    }
+  ]
+}

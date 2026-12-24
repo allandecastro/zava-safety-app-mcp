@@ -1,0 +1,18 @@
+<customapi uniquename="zava_GetMyCorrectiveActions">
+  <allowedcustomprocessingsteptype>0</allowedcustomprocessingsteptype>
+  <bindingtype>0</bindingtype>
+  <description default="Counts the calling user's Open corrective actions (a site supervisor: those of their sites; anyone else: those they own): how many are open, how many are overdue (due date before today, UTC), and the next due date not yet overdue. Without access to corrective actions: zero counts and a Message.">
+    <label description="Counts the calling user's Open corrective actions (a site supervisor: those of their sites; anyone else: those they own): how many are open, how many are overdue (due date before today, UTC), and the next due date not yet overdue. Without access to corrective actions: zero counts and a Message." languagecode="1033" />
+  </description>
+  <displayname default="Get my corrective actions">
+    <label description="Get my corrective actions" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <isfunction>0</isfunction>
+  <isprivate>0</isprivate>
+  <name>zava_GetMyCorrectiveActions</name>
+  <plugintypeid>
+    <plugintypeexportkey>370713387763694ADD1932861719FE7C4F7DB006B57102165F9648B49238B3F2</plugintypeexportkey>
+  </plugintypeid>
+  <workflowsdkstepenabled>0</workflowsdkstepenabled>
+</customapi>

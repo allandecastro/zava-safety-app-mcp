@@ -1,0 +1,41 @@
+{
+ "toolInput": {},
+ "toolResult": {
+  "structuredContent": {
+   "OpenCount": 2,
+   "OverdueCount": 1,
+   "NextDueDate": "2026-12-20"
+  }
+ },
+ "tools": {
+  "zava_safety_zava_getmycorrectiveactiondetails_pu7giy": [
+   {
+    "structuredContent": {
+     "ActionsJson": "[{\"id\": \"88888888-0000-4000-8000-000000000001\", \"title\": \"Repair the cracked handrail on stair B\", \"description\": \"Replace the broken section and check the fixings.\", \"observationId\": \"99999999-0000-4000-8000-000000000001\", \"observationTitle\": \"Loose handrail on stair B\", \"siteName\": \"Zava Lyon\", \"dueDate\": \"2026-12-20\", \"overdue\": true, \"riskLevel\": \"High\"}, {\"id\": \"88888888-0000-4000-8000-000000000002\", \"title\": \"Mark a pallet drop zone at the dock\", \"description\": \"\", \"observationId\": \"99999999-0000-4000-8000-000000000002\", \"observationTitle\": \"Pallet left in the walkway near the dock door\", \"siteName\": \"Zava Lyon\", \"dueDate\": \"2027-01-06\", \"overdue\": false, \"riskLevel\": \"Medium\"}]",
+     "AppRecordBaseUrl": "https://example.crm4.dynamics.com/main.aspx?appid=00000000-0000-0000-0000-000000000000",
+     "OpenCount": 2,
+     "OverdueCount": 1,
+     "NextDueDate": "2026-12-20"
+    }
+   },
+   {
+    "structuredContent": {
+     "ActionsJson": "[{\"id\": \"88888888-0000-4000-8000-000000000002\", \"title\": \"Mark a pallet drop zone at the dock\", \"description\": \"\", \"observationId\": \"99999999-0000-4000-8000-000000000002\", \"observationTitle\": \"Pallet left in the walkway near the dock door\", \"siteName\": \"Zava Lyon\", \"dueDate\": \"2027-01-06\", \"overdue\": false, \"riskLevel\": \"Medium\"}]",
+     "AppRecordBaseUrl": "https://example.crm4.dynamics.com/main.aspx?appid=00000000-0000-0000-0000-000000000000",
+     "OpenCount": 1,
+     "OverdueCount": 0,
+     "NextDueDate": "2027-01-06"
+    }
+   }
+  ],
+  "zava_safety_zava_completecorrectiveaction_vw7zwb": [
+   {
+    "structuredContent": {
+     "Status": "Done",
+     "CompletedOn": "2026-12-24T11:40:00Z",
+     "ObservationClosed": true
+    }
+   }
+  ]
+ }
+}

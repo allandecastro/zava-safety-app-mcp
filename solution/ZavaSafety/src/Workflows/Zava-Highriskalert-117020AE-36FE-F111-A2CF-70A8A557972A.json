@@ -1,0 +1,347 @@
+{
+  "properties": {
+    "connectionReferences": {
+      "shared_commondataserviceforapps": {
+        "runtimeSource": "embedded",
+        "connection": {
+          "connectionReferenceLogicalName": "zava_dataverse"
+        },
+        "api": {
+          "name": "shared_commondataserviceforapps"
+        }
+      },
+      "shared_teams": {
+        "runtimeSource": "embedded",
+        "connection": {
+          "connectionReferenceLogicalName": "zava_teams"
+        },
+        "api": {
+          "name": "shared_teams"
+        }
+      }
+    },
+    "definition": {
+      "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+      "contentVersion": "1.0.0.0",
+      "parameters": {
+        "$authentication": {
+          "defaultValue": {},
+          "type": "SecureObject"
+        },
+        "$connections": {
+          "defaultValue": {},
+          "type": "Object"
+        },
+        "zava_AppRecordBaseUrl (zava_AppRecordBaseUrl)": {
+          "defaultValue": "",
+          "type": "String",
+          "metadata": {
+            "schemaName": "zava_AppRecordBaseUrl"
+          }
+        }
+      },
+      "triggers": {
+        "When_an_observation_is_modified": {
+          "type": "OpenApiConnectionWebhook",
+          "inputs": {
+            "parameters": {
+              "subscriptionRequest/message": 3,
+              "subscriptionRequest/entityname": "zava_observation",
+              "subscriptionRequest/scope": 4,
+              "subscriptionRequest/filteringattributes": "zava_status,zava_risklevel",
+              "subscriptionRequest/name": "117020ae-36fe-f111-a2cf-70a8a557972a"
+            },
+            "host": {
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps",
+              "connectionName": "shared_commondataserviceforapps",
+              "operationId": "SubscribeWebhookTrigger"
+            }
+          }
+        }
+      },
+      "actions": {
+        "If_triaged_with_high_or_critical_risk": {
+          "actions": {
+            "Get_site": {
+              "type": "OpenApiConnection",
+              "inputs": {
+                "parameters": {
+                  "entityName": "zava_sites",
+                  "recordId": "@triggerOutputs()?['body/_zava_site_value']",
+                  "$select": "zava_name,_zava_sitemanager_value"
+                },
+                "host": {
+                  "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps",
+                  "connectionName": "shared_commondataserviceforapps",
+                  "operationId": "GetItem"
+                }
+              }
+            },
+            "Get_site_manager": {
+              "runAfter": {
+                "Get_site": [
+                  "Succeeded"
+                ]
+              },
+              "type": "OpenApiConnection",
+              "inputs": {
+                "parameters": {
+                  "entityName": "systemusers",
+                  "recordId": "@outputs('Get_site')?['body/_zava_sitemanager_value']",
+                  "$select": "fullname,internalemailaddress"
+                },
+                "host": {
+                  "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps",
+                  "connectionName": "shared_commondataserviceforapps",
+                  "operationId": "GetItem"
+                }
+              }
+            },
+            "If_area_is_set": {
+              "actions": {
+                "Get_area": {
+                  "type": "OpenApiConnection",
+                  "inputs": {
+                    "parameters": {
+                      "entityName": "zava_areas",
+                      "recordId": "@triggerOutputs()?['body/_zava_area_value']",
+                      "$select": "zava_name"
+                    },
+                    "host": {
+                      "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps",
+                      "connectionName": "shared_commondataserviceforapps",
+                      "operationId": "GetItem"
+                    }
+                  }
+                }
+              },
+              "runAfter": {
+                "Get_site_manager": [
+                  "Succeeded"
+                ]
+              },
+              "else": {
+                "actions": {}
+              },
+              "expression": {
+                "not": {
+                  "equals": [
+                    "@empty(triggerOutputs()?['body/_zava_area_value'])",
+                    true
+                  ]
+                }
+              },
+              "type": "If"
+            },
+            "Post_alert_to_site_manager": {
+              "runAfter": {
+                "Compose_card": [
+                  "Succeeded"
+                ]
+              },
+              "type": "OpenApiConnection",
+              "inputs": {
+                "parameters": {
+                  "poster": "Flow bot",
+                  "location": "Chat with Flow bot",
+                  "body/recipient": "@outputs('Get_site_manager')?['body/internalemailaddress']",
+                  "body/messageBody": "@{string(outputs('Compose_card'))}"
+                },
+                "host": {
+                  "apiId": "/providers/Microsoft.PowerApps/apis/shared_teams",
+                  "connectionName": "shared_teams",
+                  "operationId": "PostCardToConversation"
+                }
+              }
+            },
+            "Get_observation": {
+              "runAfter": {
+                "If_area_is_set": [
+                  "Succeeded"
+                ]
+              },
+              "type": "OpenApiConnection",
+              "inputs": {
+                "parameters": {
+                  "entityName": "zava_observations",
+                  "recordId": "@triggerOutputs()?['body/zava_observationid']",
+                  "$select": "zava_type,zava_equipment"
+                },
+                "host": {
+                  "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps",
+                  "connectionName": "shared_commondataserviceforapps",
+                  "operationId": "GetItem"
+                }
+              }
+            },
+            "List_corrective_actions": {
+              "runAfter": {
+                "Get_observation": [
+                  "Succeeded"
+                ]
+              },
+              "type": "OpenApiConnection",
+              "inputs": {
+                "parameters": {
+                  "entityName": "zava_correctiveactions",
+                  "$select": "zava_correctiveactionid,zava_name,zava_duedate",
+                  "$filter": "_zava_observation_value eq @{triggerOutputs()?['body/zava_observationid']}",
+                  "$orderby": "createdon desc",
+                  "$top": 1
+                },
+                "host": {
+                  "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps",
+                  "connectionName": "shared_commondataserviceforapps",
+                  "operationId": "ListRecords"
+                }
+              }
+            },
+            "Compose_card": {
+              "runAfter": {
+                "List_corrective_actions": [
+                  "Succeeded"
+                ]
+              },
+              "type": "Compose",
+              "inputs": {
+                "type": "AdaptiveCard",
+                "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+                "version": "1.5",
+                "msteams": {
+                  "width": "Full"
+                },
+                "body": [
+                  {
+                    "type": "Container",
+                    "style": "emphasis",
+                    "bleed": true,
+                    "items": [
+                      {
+                        "type": "ColumnSet",
+                        "columns": [
+                          {
+                            "type": "Column",
+                            "width": "stretch",
+                            "verticalContentAlignment": "Center",
+                            "items": [
+                              {
+                                "type": "TextBlock",
+                                "text": "Safety observation triaged",
+                                "size": "Small",
+                                "weight": "Bolder",
+                                "wrap": true
+                              }
+                            ]
+                          },
+                          {
+                            "type": "Column",
+                            "width": "auto",
+                            "verticalContentAlignment": "Center",
+                            "items": [
+                              {
+                                "type": "TextBlock",
+                                "text": "@{if(equals(triggerOutputs()?['body/zava_risklevel'], 100000003), 'Critical risk', 'High risk')}",
+                                "weight": "Bolder",
+                                "horizontalAlignment": "Right",
+                                "color": "@{if(equals(triggerOutputs()?['body/zava_risklevel'], 100000003), 'Attention', 'Warning')}"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "@{coalesce(triggerOutputs()?['body/zava_name'], '')}",
+                    "size": "Large",
+                    "weight": "Bolder",
+                    "wrap": true,
+                    "spacing": "Medium"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "@{coalesce(outputs('Get_site')?['body/zava_name'], '')}@{if(empty(triggerOutputs()?['body/_zava_area_value']), '', concat(' · ', coalesce(outputs('Get_area')?['body/zava_name'], '')))}",
+                    "isSubtle": true,
+                    "wrap": true,
+                    "spacing": "Small"
+                  },
+                  {
+                    "type": "FactSet",
+                    "separator": true,
+                    "spacing": "Medium",
+                    "facts": [
+                      {
+                        "title": "Type",
+                        "value": "@{coalesce(outputs('Get_observation')?['body/zava_type@OData.Community.Display.V1.FormattedValue'], 'Not specified')}"
+                      },
+                      {
+                        "title": "Equipment",
+                        "value": "@{coalesce(outputs('Get_observation')?['body/zava_equipment@OData.Community.Display.V1.FormattedValue'], 'Not specified')}"
+                      },
+                      {
+                        "title": "Corrective action",
+                        "value": "@{if(empty(outputs('List_corrective_actions')?['body/value']), 'Not set', coalesce(first(outputs('List_corrective_actions')?['body/value'])?['zava_name'], ''))}"
+                      },
+                      {
+                        "title": "Due",
+                        "value": "@{if(empty(outputs('List_corrective_actions')?['body/value']), 'Not set', formatDateTime(coalesce(first(outputs('List_corrective_actions')?['body/value'])?['zava_duedate'], '1900-01-01'), 'MMM d, yyyy'))}"
+                      }
+                    ]
+                  }
+                ],
+                "actions": [
+                  {
+                    "type": "Action.OpenUrl",
+                    "title": "Open the observation",
+                    "style": "positive",
+                    "url": "@{parameters('zava_AppRecordBaseUrl (zava_AppRecordBaseUrl)')}&pagetype=entityrecord&etn=zava_observation&id=@{triggerOutputs()?['body/zava_observationid']}"
+                  },
+                  {
+                    "type": "Action.OpenUrl",
+                    "title": "Open the corrective action",
+                    "url": "@{if(empty(outputs('List_corrective_actions')?['body/value']), concat(parameters('zava_AppRecordBaseUrl (zava_AppRecordBaseUrl)'), '&pagetype=entityrecord&etn=zava_observation&id=', triggerOutputs()?['body/zava_observationid']), concat(parameters('zava_AppRecordBaseUrl (zava_AppRecordBaseUrl)'), '&pagetype=entityrecord&etn=zava_correctiveaction&id=', first(outputs('List_corrective_actions')?['body/value'])?['zava_correctiveactionid']))}"
+                  }
+                ]
+              }
+            }
+          },
+          "runAfter": {},
+          "else": {
+            "actions": {}
+          },
+          "expression": {
+            "and": [
+              {
+                "equals": [
+                  "@triggerOutputs()?['body/zava_status']",
+                  100000001
+                ]
+              },
+              {
+                "or": [
+                  {
+                    "equals": [
+                      "@triggerOutputs()?['body/zava_risklevel']",
+                      100000002
+                    ]
+                  },
+                  {
+                    "equals": [
+                      "@triggerOutputs()?['body/zava_risklevel']",
+                      100000003
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "type": "If"
+        }
+      },
+      "outputs": {}
+    },
+    "templateName": null
+  },
+  "schemaVersion": "1.0.0.0"
+}

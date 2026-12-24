@@ -1,0 +1,98 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{31d54d08-6ca7-4435-8c38-15a69a6fb5d3}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>0</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab id="58e3e4f2-ba41-4dd5-be18-3c90b652458d" name="tab_general" expanded="true" visible="true">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section id="98d89caf-2c19-47b1-af50-e1c5deb6cc52" name="sec_area" showlabel="true" visible="true" columns="11">
+                  <labels>
+                    <label description="Area" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="d8d435d0-94b1-4044-9bd5-b3a806c48013" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Name" languagecode="1033" />
+                        </labels>
+                        <control id="9ff1e10f-ce17-46c2-bcf4-eb7654b597eb" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="zava_name" disabled="false" isrequired="true" />
+                      </cell>
+                      <cell id="4d76df4d-7687-4969-bb99-cbbb26ac31a0" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Site" languagecode="1033" />
+                        </labels>
+                        <control id="92252cf7-da5b-4adb-bb89-2e2b6a8fe33f" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="zava_site" disabled="false" isrequired="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{e53260ed-207c-46ad-b13f-39d082d099da}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{87d90d62-28e9-442a-91d1-aa3211962ee8}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{42876e75-675e-4c10-b8b5-757b373dff77}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{433742ae-f4d5-42d4-b648-48a3ba70adf7}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{e567d189-2695-42de-b79f-67896be145e9}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{01bb0698-9da8-487c-822a-37029bbbdd1c}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{c0003177-1fe0-430f-900e-e19e87a5035e}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{17f86761-0e91-4434-b7bc-7007ea27357f}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions FallbackForm="true" Order="0">
+        <Everyone />
+      </DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Area" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="An area inside a Zava site, used to place observations." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

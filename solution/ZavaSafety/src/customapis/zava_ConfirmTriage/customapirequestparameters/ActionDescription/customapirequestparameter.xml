@@ -1,0 +1,12 @@
+<customapirequestparameter uniquename="ActionDescription">
+  <description default="Description of the corrective action to create.">
+    <label description="Description of the corrective action to create." languagecode="1033" />
+  </description>
+  <displayname default="ActionDescription">
+    <label description="ActionDescription" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <isoptional>1</isoptional>
+  <name>ActionDescription</name>
+  <type>10</type>
+</customapirequestparameter>

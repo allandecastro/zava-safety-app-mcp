@@ -1,0 +1,11 @@
+<customapiresponseproperty uniquename="Description">
+  <description default="Description">
+    <label description="Description" languagecode="1033" />
+  </description>
+  <displayname default="Description">
+    <label description="Description" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <name>Description</name>
+  <type>10</type>
+</customapiresponseproperty>

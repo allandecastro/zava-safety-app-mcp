@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<skillrolemapping skillrolemappingid="214ec6cf-3bff-f111-a2cd-000d3a470827" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <canedit>0</canedit>
+  <iscustomizable>1</iscustomizable>
+  <name>Report a safety observation - Zava Site Supervisor</name>
+  <roleid>
+    <roleid>21fa9519-9dfd-f111-a2cf-7ced8d0d65e3</roleid>
+  </roleid>
+  <skillid>
+    <uniquename>cr752_reportasafetyobservation-b65423af</uniquename>
+  </skillid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</skillrolemapping>

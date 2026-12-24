@@ -1,0 +1,11 @@
+<customapiresponseproperty uniquename="RiskLevel">
+  <description default="RiskLevel">
+    <label description="RiskLevel" languagecode="1033" />
+  </description>
+  <displayname default="RiskLevel">
+    <label description="RiskLevel" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <name>RiskLevel</name>
+  <type>10</type>
+</customapiresponseproperty>

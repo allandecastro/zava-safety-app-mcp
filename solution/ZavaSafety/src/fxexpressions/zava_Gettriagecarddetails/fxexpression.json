@@ -1,0 +1,12 @@
+{
+  "fxexpression": {
+    "@uniquename": "zava_Gettriagecarddetails",
+    "category": "0",
+    "context": "{\"Tables\":[\"zava_observation\",\"zava_area\",\"zava_site\",\"zava_correctiveaction\",\"environmentvariablevalue\",\"environmentvariabledefinition\"],\"CustomApis\":[],\"ConnectionReferences\":[],\"TabularConnectionReferences\":[],\"ActionConnectorConnectionReferences\":[]}",
+    "iscustomizable": "1",
+    "name": "Get triage card details",
+    "parameters": "{\"InputParameter\": [{\"name\": \"ObservationId\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"AreaId\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}], \"OutputParameter\": [{\"name\": \"ObservationTitle\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"ObservationType\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"SiteName\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"AreaName\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"EquipmentName\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"SimilarCasesJson\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"AreasJson\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"AppRecordBaseUrl\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"ObservationStatus\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"RiskLevel\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"ActionDueDate\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"DuplicateOfTitle\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}]}",
+    "statecode": "0",
+    "statuscode": "1"
+  }
+}

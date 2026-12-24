@@ -1,0 +1,12 @@
+<customapirequestparameter uniquename="DuplicateOfId">
+  <description default="Id (GUID) of the observation this one duplicates. When set, no corrective action is created.">
+    <label description="Id (GUID) of the observation this one duplicates. When set, no corrective action is created." languagecode="1033" />
+  </description>
+  <displayname default="DuplicateOfId">
+    <label description="DuplicateOfId" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <isoptional>1</isoptional>
+  <name>DuplicateOfId</name>
+  <type>10</type>
+</customapirequestparameter>

@@ -1,0 +1,32 @@
+<appaction uniquename="zava_observation_form_closegoodpractice">
+  <appmoduleid>
+    <uniquename>zava_safety</uniquename>
+  </appmoduleid>
+  <buttontooltiptitle default="Close">
+    <label description="Close" languagecode="1033" />
+  </buttontooltiptitle>
+  <context>1</context>
+  <contextentity>
+    <logicalname>zava_observation</logicalname>
+  </contextentity>
+  <contextvalue>zava_observation</contextvalue>
+  <fonticon>$clientsvg:Archive</fonticon>
+  <hidden>0</hidden>
+  <iscustomizable>1</iscustomizable>
+  <isdisabled>0</isdisabled>
+  <isgrouptitlehidden>0</isgrouptitlehidden>
+  <location>0</location>
+  <name>Close</name>
+  <onclickeventjavascriptfunctionname>Zava.Copilot.closeObservation</onclickeventjavascriptfunctionname>
+  <onclickeventjavascriptparameters>[{"type":5,"value":null}]</onclickeventjavascriptparameters>
+  <onclickeventjavascriptwebresourceid>
+    <webresourceid>5ca94973-2aff-f111-a2cd-000d3a470827</webresourceid>
+  </onclickeventjavascriptwebresourceid>
+  <onclickeventtype>2</onclickeventtype>
+  <origin>0</origin>
+  <sequence>7.0000000000</sequence>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+  <type>0</type>
+  <visibilitytype>0</visibilitytype>
+</appaction>

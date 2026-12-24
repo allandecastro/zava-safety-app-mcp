@@ -1,0 +1,106 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{e572aa08-4c7a-4c1e-a8ae-03c9daf33eb5}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>0</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab id="868ee6de-24c1-4d09-a54a-f6c1a8f8aae8" name="tab_qc" expanded="true" visible="true">
+          <labels>
+            <label description="Observation" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section id="b6481ccb-764c-49f6-aec5-f5d7b9cc919e" name="sec_qc" showlabel="true" visible="true" columns="1">
+                  <labels>
+                    <label description="Observation" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="e5fc47ff-bb27-4ae5-9965-7077075df68f" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Name" languagecode="1033" />
+                        </labels>
+                        <control id="f7a3a2d8-34a2-491e-8e4d-5c5ecee8fd47" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="zava_name" disabled="false" isrequired="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="98e74791-e343-41fa-bd72-f7e80f206890" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Type" languagecode="1033" />
+                        </labels>
+                        <control id="0cd19a99-c4f7-46ea-af0b-8090b5550769" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="zava_type" disabled="false" isrequired="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="11692f4a-fd59-4a8f-8755-58be9b23f8ec" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Site" languagecode="1033" />
+                        </labels>
+                        <control id="b8bedbf7-115a-4fcd-9ee9-2ef97bfabff7" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="zava_site" disabled="false" isrequired="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="10ec175e-b70e-476e-ba26-730b68202a3a" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Area" languagecode="1033" />
+                        </labels>
+                        <control id="71b10d08-bedd-4a8f-b454-7212ce0d4940" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="zava_area" disabled="false" isrequired="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="3adab3c3-9d90-44aa-8d5e-574e25702dfc" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Equipment" languagecode="1033" />
+                        </labels>
+                        <control id="6e1230b5-db98-43d2-a505-4d5e958d2c11" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="zava_equipment" disabled="false" isrequired="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="4fea38f4-3fc3-4056-bfea-4f078f2f2e3b" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Event date and time" languagecode="1033" />
+                        </labels>
+                        <control id="e6e56640-b1eb-4792-aba9-11fc285af127" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="zava_eventdatetime" disabled="false" isrequired="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="1a73c22f-8cbc-4092-ad33-6ca447fc500e" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Description" languagecode="1033" />
+                        </labels>
+                        <control id="fe3b0764-4d2a-47f4-9561-e26cc6661680" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="zava_description" disabled="false" isrequired="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="3ccbc4e9-84f8-4e8d-8bd5-7fa69239f0b7" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Reported anonymously" languagecode="1033" />
+                        </labels>
+                        <control id="1b5aad31-7263-4ec0-ab70-9bacd0ae3521" classid="{67FAC785-CD58-4F9F-ABB3-4B7DDC6ED5ED}" datafieldname="zava_anonymous" disabled="false" isrequired="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <DisplayConditions FallbackForm="true">
+        <Everyone />
+      </DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Report an observation" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="Quick report of a safety observation or near miss." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

@@ -1,0 +1,12 @@
+<customapirequestparameter uniquename="Likelihood">
+  <description default="Likelihood, 1 to 5. Ignored when DuplicateOfId is set.">
+    <label description="Likelihood, 1 to 5. Ignored when DuplicateOfId is set." languagecode="1033" />
+  </description>
+  <displayname default="Likelihood">
+    <label description="Likelihood" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <isoptional>0</isoptional>
+  <name>Likelihood</name>
+  <type>7</type>
+</customapirequestparameter>

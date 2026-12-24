@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<msdyn_function msdyn_functionid="81b01377-2afe-f111-a2cf-70a8a557972a" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <customapi>
+    <uniquename>zava_PrepareTriageProposal</uniquename>
+  </customapi>
+  <iscustomizable>1</iscustomizable>
+  <language>100000000</language>
+  <name>PrepareTriageProposal</name>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</msdyn_function>

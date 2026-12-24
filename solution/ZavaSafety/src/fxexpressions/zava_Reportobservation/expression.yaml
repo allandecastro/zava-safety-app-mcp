@@ -1,0 +1,49 @@
+With(
+    {
+        site: If(IsBlank(SiteId), Blank(), LookUp(zava_site, zava_siteid = GUID(SiteId))),
+        area: If(IsBlank(AreaId), Blank(), LookUp(zava_area, zava_areaid = GUID(AreaId)))
+    },
+    If(
+        IsBlank(Trim(Title)), Error({Kind: ErrorKind.Validation, Message: "A title is required."}),
+        IsBlank(Trim(Description)), Error({Kind: ErrorKind.Validation, Message: "A description is required."}),
+        IsBlank(site), Error({Kind: ErrorKind.Validation, Message: "The site was not found."}),
+        !(ObservationType = "Unsafe act" || ObservationType = "Unsafe condition" || ObservationType = "Near miss" || ObservationType = "Good practice"),
+            Error({Kind: ErrorKind.Validation, Message: "A type is required: Unsafe act, Unsafe condition, Near miss or Good practice."}),
+        IsBlank(EventDateTime), Error({Kind: ErrorKind.Validation, Message: "The date and time of the event are required."}),
+        !IsBlank(AreaId) && (IsBlank(area) || area.zava_site.zava_siteid <> site.zava_siteid),
+            Error({Kind: ErrorKind.Validation, Message: "The area does not belong to the site."}),
+        With(
+            {
+                created: Collect(
+                    zava_observation,
+                    {
+                        zava_name: Trim(Title),
+                        zava_description: Trim(Description),
+                        zava_site: site,
+                        zava_area: area,
+                        zava_type: Switch(ObservationType,
+                            "Unsafe act", zava_observation_zava_observation_zava_type.'100000000',
+                            "Unsafe condition", zava_observation_zava_observation_zava_type.'100000001',
+                            "Near miss", zava_observation_zava_observation_zava_type.'100000002',
+                            "Good practice", zava_observation_zava_observation_zava_type.'100000003'),
+                        zava_equipment: Switch(Equipment,
+                            "Forklift", zava_observation_zava_observation_zava_equipment.'100000000',
+                            "Conveyor", zava_observation_zava_observation_zava_equipment.'100000001',
+                            "Press", zava_observation_zava_observation_zava_equipment.'100000002',
+                            "Crane", zava_observation_zava_observation_zava_equipment.'100000003',
+                            "Ladder", zava_observation_zava_observation_zava_equipment.'100000004',
+                            "Chemical storage", zava_observation_zava_observation_zava_equipment.'100000005',
+                            "Other", zava_observation_zava_observation_zava_equipment.'100000006'),
+                        zava_eventdatetime: EventDateTime,
+                        zava_anonymous: If(HideName, zava_observation_zava_observation_zava_anonymous.'1', zava_observation_zava_observation_zava_anonymous.'0')
+                    }
+                )
+            },
+            {
+                ObservationId: Text(created.zava_observationid),
+                Reference: Trim(Title) & " (" & site.zava_name & ", " & Text(EventDateTime, "yyyy-mm-dd") & ")",
+                NameHidden: HideName
+            }
+        )
+    )
+)

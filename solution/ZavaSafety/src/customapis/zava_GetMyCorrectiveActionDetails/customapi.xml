@@ -1,0 +1,18 @@
+<customapi uniquename="zava_GetMyCorrectiveActionDetails">
+  <allowedcustomprocessingsteptype>0</allowedcustomprocessingsteptype>
+  <bindingtype>0</bindingtype>
+  <description default="Lists the user's Open corrective actions (site supervisor: their sites'; others: their own) as JSON, at most 50, overdue first: {id, title, description, observationId, observationTitle, siteName, dueDate, overdue, riskLevel}; the app record base URL; the counts; a Message when no access.">
+    <label description="Lists the user's Open corrective actions (site supervisor: their sites'; others: their own) as JSON, at most 50, overdue first: {id, title, description, observationId, observationTitle, siteName, dueDate, overdue, riskLevel}; the app record base URL; the counts; a Message when no access." languagecode="1033" />
+  </description>
+  <displayname default="Get my corrective action details">
+    <label description="Get my corrective action details" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <isfunction>0</isfunction>
+  <isprivate>0</isprivate>
+  <name>zava_GetMyCorrectiveActionDetails</name>
+  <plugintypeid>
+    <plugintypeexportkey>EB22D7530F941BE2C9BD567F554B0DE86B9F80819E8399B30C1917C7B693D57B</plugintypeexportkey>
+  </plugintypeid>
+  <workflowsdkstepenabled>0</workflowsdkstepenabled>
+</customapi>

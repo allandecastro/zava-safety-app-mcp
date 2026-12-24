@@ -1,0 +1,13 @@
+## .NET / Visual Studio
+bin/
+obj/
+*.user
+*.suo
+.vs/
+artifacts/
+
+## Signing - never commit a code-signing certificate
+*.pfx
+
+## Vela run material, never committed
+/.vela-runs/

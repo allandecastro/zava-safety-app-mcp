@@ -1,0 +1,12 @@
+<customapirequestparameter uniquename="Equipment">
+  <description default="Equipment">
+    <label description="Equipment" languagecode="1033" />
+  </description>
+  <displayname default="Equipment">
+    <label description="Equipment" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <isoptional>0</isoptional>
+  <name>Equipment</name>
+  <type>10</type>
+</customapirequestparameter>

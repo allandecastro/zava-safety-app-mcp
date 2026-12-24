@@ -1,0 +1,10 @@
+<mcpserver name="msdyn_zava_safety_MCPServer">
+  <description>MCP Server for app Zava Safety</description>
+  <displayname>Zava Safety MCP Server</displayname>
+  <iscustom>0</iscustom>
+  <iscustomizable>1</iscustomizable>
+  <isremote>0</isremote>
+  <serverurl>https://agent365.svc.cloud.microsoft/mcp/environments/00000000-0000-0000-0000-000000000000/servers/msdyn_zava_safety_MCPServer</serverurl>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</mcpserver>

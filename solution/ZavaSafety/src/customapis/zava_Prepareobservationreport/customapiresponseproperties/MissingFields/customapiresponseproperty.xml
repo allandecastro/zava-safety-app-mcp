@@ -1,0 +1,11 @@
+<customapiresponseproperty uniquename="MissingFields">
+  <description default="MissingFields">
+    <label description="MissingFields" languagecode="1033" />
+  </description>
+  <displayname default="MissingFields">
+    <label description="MissingFields" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <name>MissingFields</name>
+  <type>10</type>
+</customapiresponseproperty>

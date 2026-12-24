@@ -1,0 +1,11 @@
+<customapiresponseproperty uniquename="AreasJson">
+  <description default="AreasJson">
+    <label description="AreasJson" languagecode="1033" />
+  </description>
+  <displayname default="AreasJson">
+    <label description="AreasJson" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <name>AreasJson</name>
+  <type>10</type>
+</customapiresponseproperty>

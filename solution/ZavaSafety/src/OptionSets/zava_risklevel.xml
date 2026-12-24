@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<optionset Name="zava_risklevel" localizedName="Risk level" description="Zava risk level from the risk matrix." xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <OptionSetType>picklist</OptionSetType>
+  <IsGlobal>1</IsGlobal>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <IsCustomizable>1</IsCustomizable>
+  <displaynames>
+    <displayname description="Risk level" languagecode="1033" />
+  </displaynames>
+  <Descriptions>
+    <Description description="Zava risk level from the risk matrix." languagecode="1033" />
+  </Descriptions>
+  <options>
+    <option value="100000000" ExternalValue="" Color="#CDEBD9" IsHidden="0">
+      <labels>
+        <label description="Low" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="100000001" ExternalValue="" Color="#FFF0C2" IsHidden="0">
+      <labels>
+        <label description="Medium" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="100000002" ExternalValue="" Color="#FFD8B5" IsHidden="0">
+      <labels>
+        <label description="High" languagecode="1033" />
+      </labels>
+    </option>
+    <option value="100000003" ExternalValue="" Color="#F7C3C3" IsHidden="0">
+      <labels>
+        <label description="Critical" languagecode="1033" />
+      </labels>
+    </option>
+  </options>
+</optionset>

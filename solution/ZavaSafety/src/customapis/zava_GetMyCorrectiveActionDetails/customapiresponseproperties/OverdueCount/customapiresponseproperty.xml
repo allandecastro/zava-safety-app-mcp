@@ -1,0 +1,11 @@
+<customapiresponseproperty uniquename="OverdueCount">
+  <description default="Number of those Open corrective actions whose due date is before today (UTC).">
+    <label description="Number of those Open corrective actions whose due date is before today (UTC)." languagecode="1033" />
+  </description>
+  <displayname default="OverdueCount">
+    <label description="OverdueCount" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <name>OverdueCount</name>
+  <type>7</type>
+</customapiresponseproperty>

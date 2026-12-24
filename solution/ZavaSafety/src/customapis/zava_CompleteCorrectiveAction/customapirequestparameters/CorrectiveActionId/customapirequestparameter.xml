@@ -1,0 +1,12 @@
+<customapirequestparameter uniquename="CorrectiveActionId">
+  <description default="Id (GUID) of the zava_correctiveaction to complete. It must have the status Open.">
+    <label description="Id (GUID) of the zava_correctiveaction to complete. It must have the status Open." languagecode="1033" />
+  </description>
+  <displayname default="CorrectiveActionId">
+    <label description="CorrectiveActionId" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <isoptional>0</isoptional>
+  <name>CorrectiveActionId</name>
+  <type>10</type>
+</customapirequestparameter>

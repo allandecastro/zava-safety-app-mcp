@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SdkMessageProcessingStep Name="Zava.Safety.Plugins.zava_observation.Plugins.AnonymousObservationPlugin - PreOpSync: dv-0b2b6e9776b2" SdkMessageProcessingStepId="{b2630b01-081c-44af-a295-6f2532f33fe6}" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <SdkMessageId>20bebb1b-ea3e-db11-86a7-000a3a5473e8</SdkMessageId>
+  <PluginTypeExportKey>FE4DE0D959F295ABE3C675FE1DB0A9E99893EFA0295F4C8BC6E4B3392AD6B10D</PluginTypeExportKey>
+  <PrimaryEntity>zava_observation</PrimaryEntity>
+  <AsyncAutoDelete>0</AsyncAutoDelete>
+  <Description>OBS-005: refuse to set an observation to Closed while it has Open corrective actions.
+[vela:stepkey=dv-0b2b6e9776b2]</Description>
+  <FilteringAttributes>zava_status</FilteringAttributes>
+  <ImpersonatingUserIdName></ImpersonatingUserIdName>
+  <InvocationSource>1</InvocationSource>
+  <Mode>0</Mode>
+  <Rank>3</Rank>
+  <EventHandlerTypeCode>4602</EventHandlerTypeCode>
+  <Stage>20</Stage>
+  <IsCustomizable>1</IsCustomizable>
+  <IsHidden>0</IsHidden>
+  <SupportedDeployment>0</SupportedDeployment>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <SdkMessageProcessingStepImages>
+    <SdkMessageProcessingStepImage Name="PreImage">
+      <SdkMessageProcessingStepImageId>{49f31ed3-2e7a-4e09-9a8b-37ece1155efb}</SdkMessageProcessingStepImageId>
+      <Attributes>zava_status</Attributes>
+      <EntityAlias>PreImage</EntityAlias>
+      <ImageType>0</ImageType>
+      <MessagePropertyName>Target</MessagePropertyName>
+      <IsCustomizable>1</IsCustomizable>
+    </SdkMessageProcessingStepImage>
+  </SdkMessageProcessingStepImages>
+</SdkMessageProcessingStep>

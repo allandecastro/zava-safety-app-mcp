@@ -1,0 +1,19 @@
+{
+  "name": "zava-safety-widgets",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Zava Safety Copilot widgets (MCP Apps): triage card, Report observation, My corrective actions, each built into one self-contained HTML file.",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@fluentui/react-components": "9.x",
+    "@fluentui/react-icons": "2.0.348",
+    "@modelcontextprotocol/ext-apps": "1.7.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.x"
+  }
+}

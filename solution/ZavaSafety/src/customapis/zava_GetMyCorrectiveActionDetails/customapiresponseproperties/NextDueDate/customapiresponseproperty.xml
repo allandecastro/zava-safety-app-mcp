@@ -1,0 +1,11 @@
+<customapiresponseproperty uniquename="NextDueDate">
+  <description default="Earliest due date of those Open actions that is today or later (UTC), as yyyy-MM-dd; else empty.">
+    <label description="Earliest due date of those Open actions that is today or later (UTC), as yyyy-MM-dd; else empty." languagecode="1033" />
+  </description>
+  <displayname default="NextDueDate">
+    <label description="NextDueDate" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <name>NextDueDate</name>
+  <type>10</type>
+</customapiresponseproperty>

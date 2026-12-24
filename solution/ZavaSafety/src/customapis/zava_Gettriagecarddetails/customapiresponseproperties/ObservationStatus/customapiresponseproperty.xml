@@ -1,0 +1,11 @@
+<customapiresponseproperty uniquename="ObservationStatus">
+  <description default="ObservationStatus">
+    <label description="ObservationStatus" languagecode="1033" />
+  </description>
+  <displayname default="ObservationStatus">
+    <label description="ObservationStatus" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <name>ObservationStatus</name>
+  <type>10</type>
+</customapiresponseproperty>

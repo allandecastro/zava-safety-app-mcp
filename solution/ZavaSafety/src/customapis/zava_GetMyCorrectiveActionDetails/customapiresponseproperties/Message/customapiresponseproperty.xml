@@ -1,0 +1,11 @@
+<customapiresponseproperty uniquename="Message">
+  <description default="Empty, or why the list is empty: the user has no access to corrective actions.">
+    <label description="Empty, or why the list is empty: the user has no access to corrective actions." languagecode="1033" />
+  </description>
+  <displayname default="Message">
+    <label description="Message" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <name>Message</name>
+  <type>10</type>
+</customapiresponseproperty>

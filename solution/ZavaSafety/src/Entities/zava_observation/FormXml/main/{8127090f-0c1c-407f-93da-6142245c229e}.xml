@@ -1,0 +1,428 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{8127090f-0c1c-407f-93da-6142245c229e}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>0</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form headerdensity="HighWithControls">
+      <tabs>
+        <tab id="d88d72f8-0cc2-491a-a450-4037c176d999" name="tab_general" expanded="true" visible="true">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section id="5a873408-b7cc-47ec-a3a0-607cd93c0beb" name="sec_event" showlabel="true" visible="true" columns="11">
+                  <labels>
+                    <label description="Event" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="dc2ebb5b-8733-4a1e-842e-8ed2b94feff5" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Name" languagecode="1033" />
+                        </labels>
+                        <control id="df5955e6-e84b-48d9-94c9-0bb96baafeab" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="zava_name" disabled="false" isrequired="true" />
+                      </cell>
+                      <cell id="aafd40aa-a442-486c-ac42-de95502631f1" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Type" languagecode="1033" />
+                        </labels>
+                        <control id="6f23cb73-10c1-4eda-b4b5-ba929e983d1c" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="zava_type" disabled="false" isrequired="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="0bb43415-6298-4704-91f6-32b93d1429d7" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Site" languagecode="1033" />
+                        </labels>
+                        <control id="8a38357b-4c15-4dca-af86-073bd7ebd766" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="zava_site" disabled="false" isrequired="false" />
+                      </cell>
+                      <cell id="028ec08e-d737-44a6-837b-38af1b1bf2b3" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Area" languagecode="1033" />
+                        </labels>
+                        <control id="beaab9aa-0ce8-4931-bc56-927ca7a7c56a" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="zava_area" disabled="false" isrequired="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="af915e79-e486-4aeb-959c-aebac64956d1" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Equipment" languagecode="1033" />
+                        </labels>
+                        <control id="9332d769-840c-4acd-9634-a490ca42191d" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="zava_equipment" disabled="false" isrequired="false" />
+                      </cell>
+                      <cell id="f6ffdb3e-9b41-4d6c-9970-a2317761daa1" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Event date and time" languagecode="1033" />
+                        </labels>
+                        <control id="88a68075-4de2-4930-a450-dfb039fbd69a" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="zava_eventdatetime" disabled="false" isrequired="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="b9d53789-1bf0-467f-ba87-915d79ed2740" showlabel="true" visible="true" colspan="2" rowspan="1">
+                        <labels>
+                          <label description="Description" languagecode="1033" />
+                        </labels>
+                        <control id="5b411c31-6db2-4dab-8347-8c34abbcd857" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="zava_description" disabled="false" isrequired="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="dd360ee6-c142-415d-b388-ca08474d2dc5" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Reported anonymously" languagecode="1033" />
+                        </labels>
+                        <control id="f3fb0a60-0f2c-44f5-96da-ff0baf249831" classid="{F9A8A302-114E-466A-B582-6771B2AE0D92}" datafieldname="zava_anonymous" disabled="false" isrequired="false" uniqueid="{d4a0407d-1c52-4692-bbe6-f8a875a5bad2}" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab id="17ed6e7e-3d0d-43b8-82ec-a8d406d71612" name="tab_triage" expanded="true" visible="true">
+          <labels>
+            <label description="Triage" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section id="b4255ceb-b2e2-42f7-ad72-c86c16776c70" name="sec_triage" showlabel="true" visible="true" columns="11">
+                  <labels>
+                    <label description="Triage" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="95bc42e8-86e6-40b3-9b31-601aed50dfab" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Status" languagecode="1033" />
+                        </labels>
+                        <control id="5b2b150e-3f9a-46c4-88f7-125a82ebdd4f" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="zava_status" disabled="true" isrequired="false" />
+                      </cell>
+                      <cell id="60395b9a-ae5b-4e84-bdea-489a44f1f9fa" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Risk level" languagecode="1033" />
+                        </labels>
+                        <control id="7c9a913a-cf16-4f6d-bb2e-5d18610a921a" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="zava_risklevel" disabled="false" isrequired="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="e0692717-e662-4340-9378-7b8675a2f065" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Severity" languagecode="1033" />
+                        </labels>
+                        <control id="91d17e70-b5e1-4b2b-9e70-a93f70cfbd11" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="zava_severity" disabled="false" isrequired="false" />
+                      </cell>
+                      <cell id="8e269918-66c7-4c90-abc7-2fbfebcf6dea" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Likelihood" languagecode="1033" />
+                        </labels>
+                        <control id="f1cd64bf-4195-4fab-818d-1d1120e66933" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="zava_likelihood" disabled="false" isrequired="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="d5bcf6dc-604e-4585-9cda-1307a9b20a42" showlabel="true" visible="true" colspan="2" rowspan="1">
+                        <labels>
+                          <label description="Justification" languagecode="1033" />
+                        </labels>
+                        <control id="649b52a9-c8bd-4a40-8b3a-93a38f12ad00" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="zava_justification" disabled="false" isrequired="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="39063dab-726f-40c9-971a-d89be688e4e4" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Duplicate of" languagecode="1033" />
+                        </labels>
+                        <control id="2bc4cc13-d3f4-4bde-8e95-7f72481ccabe" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="zava_duplicateof" disabled="false" isrequired="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab id="844882f3-2101-4ad1-ac5c-248c302935ff" name="tab_actions" expanded="true" visible="true">
+          <labels>
+            <label description="Corrective actions" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section id="099008df-c2d1-4d04-8f91-02f50a47111f" name="sec_actions_info" showlabel="false" visible="true" columns="1">
+                  <labels>
+                    <label description="Corrective actions" languagecode="1033" />
+                  </labels>
+                  <rows />
+                </section>
+                <section id="67496a27-4523-4eb3-9a9f-721199ce0bc2" name="section_grid_zava_observation_correctiveaction" showlabel="true" visible="true" columns="1">
+                  <labels>
+                    <label description="Corrective actions" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="14608ba8-5d08-410f-a4c9-17b304c38e12" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Corrective actions" languagecode="1033" />
+                        </labels>
+                        <control id="f9be744c-9bbc-4aa4-92b7-bad25c3da7c2" classid="{F9A8A302-114E-466A-B582-6771B2AE0D92}" disabled="false" isrequired="false" uniqueid="{0d8a04b4-6675-4452-81a7-5bf087df985c}">
+                          <parameters>
+                            <TargetEntityType>zava_correctiveaction</TargetEntityType>
+                            <ViewId>d7095337-408f-5555-9d55-57096a9d7623</ViewId>
+                            <IsUserView>false</IsUserView>
+                            <RelationshipName>zava_observation_correctiveaction</RelationshipName>
+                            <ChartGridMode>Grid</ChartGridMode>
+                            <RecordsPerPage>10</RecordsPerPage>
+                          </parameters>
+                        </control>
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{292f013d-0969-4252-a7bb-965ff85e7c6e}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{5ab0a944-d3c0-43ec-aa9f-4e0646a2877a}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{e814fbe4-ecde-4aea-85ea-bf44c1d2b8be}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{a3b5a004-5a71-4c4e-a3e0-281283b23412}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{9bdcabdb-7873-416a-a4e4-7b504fe0db92}" locklevel="0" colspan="1" rowspan="1">
+              <labels>
+                <label description="Owner" languagecode="1033" />
+              </labels>
+              <control id="header_ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" disabled="false" />
+            </cell>
+            <cell id="{357513d0-6bc1-4164-8b11-26b15570368c}" locklevel="0" colspan="1" rowspan="1">
+              <labels>
+                <label description="Created On" languagecode="1033" />
+              </labels>
+              <control id="header_createdon" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="createdon" disabled="false" />
+            </cell>
+            <cell id="{afc04060-4ee7-4d15-84df-0c11e788bf32}" locklevel="0" colspan="1" rowspan="1">
+              <labels>
+                <label description="Status" languagecode="1033" />
+              </labels>
+              <control id="header_zava_status" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="zava_status" disabled="true" />
+            </cell>
+            <cell id="{e53a79d2-02e5-4559-853f-265124dab8c0}" locklevel="0" colspan="1" rowspan="1">
+              <labels>
+                <label description="Risk level" languagecode="1033" />
+              </labels>
+              <control id="header_zava_risklevel" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="zava_risklevel" disabled="false" />
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{75117c95-9386-43cf-8fdd-056fe60d99d1}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{f4852470-616f-4f5d-a75e-7db6370e7496}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{b71d07b0-471d-4c9e-9dfd-6835fe4f0850}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{72059723-4ed3-49b8-8376-a58962fbc5fa}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <formLibraries>
+        <Library name="zava_/js/copilot.js" libraryUniqueId="{8470c60d-295e-44c5-b667-579d96586724}" />
+      </formLibraries>
+      <events>
+        <event name="onload" application="false" active="false">
+          <Handlers>
+            <Handler functionName="Zava.Copilot.onObservationLoad" libraryName="zava_/js/copilot.js" handlerUniqueId="{a850d6af-66af-4f62-af86-29bceed490cf}" enabled="true" parameters="" passExecutionContext="true" />
+          </Handlers>
+        </event>
+      </events>
+      <DisplayConditions FallbackForm="true" Order="0">
+        <Everyone />
+      </DisplayConditions>
+      <controlDescriptions>
+        <controlDescription forControl="{d4a0407d-1c52-4692-bbe6-f8a875a5bad2}">
+          <customControl id="{67FAC785-CD58-4F9F-ABB3-4B7DDC6ED5ED}">
+            <parameters>
+              <datafieldname>zava_anonymous</datafieldname>
+            </parameters>
+          </customControl>
+          <customControl formFactor="0" name="MscrmControls.FieldControls.ToggleControl">
+            <parameters>
+              <value type="TwoOptions">zava_anonymous</value>
+            </parameters>
+          </customControl>
+          <customControl formFactor="2" name="MscrmControls.FieldControls.ToggleControl">
+            <parameters>
+              <value type="TwoOptions">zava_anonymous</value>
+            </parameters>
+          </customControl>
+          <customControl formFactor="1" name="MscrmControls.FieldControls.ToggleControl">
+            <parameters>
+              <value type="TwoOptions">zava_anonymous</value>
+            </parameters>
+          </customControl>
+        </controlDescription>
+        <controlDescription forControl="{0d8a04b4-6675-4452-81a7-5bf087df985c}">
+          <customControl formFactor="0" name="Microsoft.PowerApps.PowerAppsOneGrid">
+            <parameters>
+              <data-set name="Items">
+                <ViewId>{d7095337-408f-5555-9d55-57096a9d7623}</ViewId>
+                <TargetEntityType>zava_correctiveaction</TargetEntityType>
+                <IsUserView>false</IsUserView>
+                <EnableViewPicker />
+                <RelationshipName>zava_observation_correctiveaction</RelationshipName>
+                <FilteredViewIds />
+              </data-set>
+              <EnableEditing type="Enum" static="true">no</EnableEditing>
+              <DisableChildItemsEditing type="Enum" static="true">no</DisableChildItemsEditing>
+              <HeadlessRendering type="Enum" static="true">no</HeadlessRendering>
+              <EnableFiltering type="Enum" static="true">yes</EnableFiltering>
+              <EnableSorting type="Enum" static="true">yes</EnableSorting>
+              <EnableGrouping type="Enum" static="true">no</EnableGrouping>
+              <EnableAggregation type="Enum" static="true">no</EnableAggregation>
+              <EnableColumnMoving type="Enum" static="true">no</EnableColumnMoving>
+              <EnableMultipleSelection type="Enum" static="true">yes</EnableMultipleSelection>
+              <EnableRangeSelection type="Enum" static="true">yes</EnableRangeSelection>
+              <EnableJumpBar type="Enum" static="true">no</EnableJumpBar>
+              <EnablePagination type="Enum" static="true">no</EnablePagination>
+              <EnableDropdownColor type="Enum" static="true">yes</EnableDropdownColor>
+              <EnableStatusIcons type="Enum" static="true">yes</EnableStatusIcons>
+              <EnableTypeIcons type="Enum" static="true">no</EnableTypeIcons>
+              <NavigationTypesAllowed type="Enum" static="true">all</NavigationTypesAllowed>
+              <ReflowBehavior type="Enum" static="true">Reflow</ReflowBehavior>
+              <ShowAvatar type="Enum" static="true">yes</ShowAvatar>
+              <ShowColumnNamesForListView type="Enum" static="true">no</ShowColumnNamesForListView>
+              <EnableBandedRowsForListView type="Enum" static="true">no</EnableBandedRowsForListView>
+              <NumberOfListColumns type="Whole.None" static="true">3</NumberOfListColumns>
+              <ShowFooter type="Enum" static="true">yes</ShowFooter>
+              <ShowColumnHeaders type="Enum" static="true">yes</ShowColumnHeaders>
+              <ContextualLookupColumnFilters type="Enum" static="true">yes</ContextualLookupColumnFilters>
+              <LookupFilterBeginsWith type="Enum" static="true">no</LookupFilterBeginsWith>
+              <UseFirstColumnForLookupEdits type="Enum" static="true">no</UseFirstColumnForLookupEdits>
+              <DateTimeFormat type="Enum" static="true">none</DateTimeFormat>
+              <DateOnlyFormat type="Enum" static="true">none</DateOnlyFormat>
+              <EnableStatusColumn type="Enum" static="true">yes</EnableStatusColumn>
+            </parameters>
+          </customControl>
+          <customControl formFactor="2" name="Microsoft.PowerApps.PowerAppsOneGrid">
+            <parameters>
+              <data-set name="Items">
+                <ViewId>{d7095337-408f-5555-9d55-57096a9d7623}</ViewId>
+                <TargetEntityType>zava_correctiveaction</TargetEntityType>
+                <IsUserView>false</IsUserView>
+                <EnableViewPicker />
+                <RelationshipName>zava_observation_correctiveaction</RelationshipName>
+                <FilteredViewIds />
+              </data-set>
+              <EnableEditing type="Enum" static="true">no</EnableEditing>
+              <DisableChildItemsEditing type="Enum" static="true">no</DisableChildItemsEditing>
+              <HeadlessRendering type="Enum" static="true">no</HeadlessRendering>
+              <EnableFiltering type="Enum" static="true">yes</EnableFiltering>
+              <EnableSorting type="Enum" static="true">yes</EnableSorting>
+              <EnableGrouping type="Enum" static="true">no</EnableGrouping>
+              <EnableAggregation type="Enum" static="true">no</EnableAggregation>
+              <EnableColumnMoving type="Enum" static="true">no</EnableColumnMoving>
+              <EnableMultipleSelection type="Enum" static="true">yes</EnableMultipleSelection>
+              <EnableRangeSelection type="Enum" static="true">yes</EnableRangeSelection>
+              <EnableJumpBar type="Enum" static="true">no</EnableJumpBar>
+              <EnablePagination type="Enum" static="true">no</EnablePagination>
+              <EnableDropdownColor type="Enum" static="true">yes</EnableDropdownColor>
+              <EnableStatusIcons type="Enum" static="true">yes</EnableStatusIcons>
+              <EnableTypeIcons type="Enum" static="true">no</EnableTypeIcons>
+              <NavigationTypesAllowed type="Enum" static="true">all</NavigationTypesAllowed>
+              <ReflowBehavior type="Enum" static="true">Reflow</ReflowBehavior>
+              <ShowAvatar type="Enum" static="true">yes</ShowAvatar>
+              <ShowColumnNamesForListView type="Enum" static="true">no</ShowColumnNamesForListView>
+              <EnableBandedRowsForListView type="Enum" static="true">no</EnableBandedRowsForListView>
+              <NumberOfListColumns type="Whole.None" static="true">3</NumberOfListColumns>
+              <ShowFooter type="Enum" static="true">yes</ShowFooter>
+              <ShowColumnHeaders type="Enum" static="true">yes</ShowColumnHeaders>
+              <ContextualLookupColumnFilters type="Enum" static="true">yes</ContextualLookupColumnFilters>
+              <LookupFilterBeginsWith type="Enum" static="true">no</LookupFilterBeginsWith>
+              <UseFirstColumnForLookupEdits type="Enum" static="true">no</UseFirstColumnForLookupEdits>
+              <DateTimeFormat type="Enum" static="true">none</DateTimeFormat>
+              <DateOnlyFormat type="Enum" static="true">none</DateOnlyFormat>
+              <EnableStatusColumn type="Enum" static="true">yes</EnableStatusColumn>
+            </parameters>
+          </customControl>
+          <customControl formFactor="1" name="Microsoft.PowerApps.PowerAppsOneGrid">
+            <parameters>
+              <data-set name="Items">
+                <ViewId>{d7095337-408f-5555-9d55-57096a9d7623}</ViewId>
+                <TargetEntityType>zava_correctiveaction</TargetEntityType>
+                <IsUserView>false</IsUserView>
+                <EnableViewPicker />
+                <RelationshipName>zava_observation_correctiveaction</RelationshipName>
+                <FilteredViewIds />
+              </data-set>
+              <EnableEditing type="Enum" static="true">no</EnableEditing>
+              <DisableChildItemsEditing type="Enum" static="true">no</DisableChildItemsEditing>
+              <HeadlessRendering type="Enum" static="true">no</HeadlessRendering>
+              <EnableFiltering type="Enum" static="true">yes</EnableFiltering>
+              <EnableSorting type="Enum" static="true">yes</EnableSorting>
+              <EnableGrouping type="Enum" static="true">no</EnableGrouping>
+              <EnableAggregation type="Enum" static="true">no</EnableAggregation>
+              <EnableColumnMoving type="Enum" static="true">no</EnableColumnMoving>
+              <EnableMultipleSelection type="Enum" static="true">yes</EnableMultipleSelection>
+              <EnableRangeSelection type="Enum" static="true">yes</EnableRangeSelection>
+              <EnableJumpBar type="Enum" static="true">no</EnableJumpBar>
+              <EnablePagination type="Enum" static="true">no</EnablePagination>
+              <EnableDropdownColor type="Enum" static="true">yes</EnableDropdownColor>
+              <EnableStatusIcons type="Enum" static="true">yes</EnableStatusIcons>
+              <EnableTypeIcons type="Enum" static="true">no</EnableTypeIcons>
+              <NavigationTypesAllowed type="Enum" static="true">all</NavigationTypesAllowed>
+              <ReflowBehavior type="Enum" static="true">Reflow</ReflowBehavior>
+              <ShowAvatar type="Enum" static="true">yes</ShowAvatar>
+              <ShowColumnNamesForListView type="Enum" static="true">no</ShowColumnNamesForListView>
+              <EnableBandedRowsForListView type="Enum" static="true">no</EnableBandedRowsForListView>
+              <NumberOfListColumns type="Whole.None" static="true">3</NumberOfListColumns>
+              <ShowFooter type="Enum" static="true">yes</ShowFooter>
+              <ShowColumnHeaders type="Enum" static="true">yes</ShowColumnHeaders>
+              <ContextualLookupColumnFilters type="Enum" static="true">yes</ContextualLookupColumnFilters>
+              <LookupFilterBeginsWith type="Enum" static="true">no</LookupFilterBeginsWith>
+              <UseFirstColumnForLookupEdits type="Enum" static="true">no</UseFirstColumnForLookupEdits>
+              <DateTimeFormat type="Enum" static="true">none</DateTimeFormat>
+              <DateOnlyFormat type="Enum" static="true">none</DateOnlyFormat>
+              <EnableStatusColumn type="Enum" static="true">yes</EnableStatusColumn>
+            </parameters>
+          </customControl>
+        </controlDescription>
+      </controlDescriptions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Observation" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="The safety observation: what happened where, then its triage and corrective actions." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

@@ -1,0 +1,11 @@
+<customapiresponseproperty uniquename="NameHidden">
+  <description default="NameHidden">
+    <label description="NameHidden" languagecode="1033" />
+  </description>
+  <displayname default="NameHidden">
+    <label description="NameHidden" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <name>NameHidden</name>
+  <type>0</type>
+</customapiresponseproperty>

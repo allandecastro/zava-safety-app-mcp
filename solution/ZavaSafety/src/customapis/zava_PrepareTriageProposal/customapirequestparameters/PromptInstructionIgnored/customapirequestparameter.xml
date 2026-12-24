@@ -1,0 +1,12 @@
+<customapirequestparameter uniquename="PromptInstructionIgnored">
+  <description default="PromptInstructionIgnored">
+    <label description="PromptInstructionIgnored" languagecode="1033" />
+  </description>
+  <displayname default="PromptInstructionIgnored">
+    <label description="PromptInstructionIgnored" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <isoptional>0</isoptional>
+  <name>PromptInstructionIgnored</name>
+  <type>0</type>
+</customapirequestparameter>

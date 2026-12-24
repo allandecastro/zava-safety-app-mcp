@@ -1,0 +1,37 @@
+<appaction uniquename="zava_observation_form_triagewithcopilot">
+  <appmoduleid>
+    <uniquename>zava_safety</uniquename>
+  </appmoduleid>
+  <buttonaccessibilitytext default="Triage this observation with Copilot">
+    <label description="Triage this observation with Copilot" languagecode="1033" />
+  </buttonaccessibilitytext>
+  <buttontooltiptitle default="Triage with Copilot">
+    <label description="Triage with Copilot" languagecode="1033" />
+  </buttontooltiptitle>
+  <context>1</context>
+  <contextentity>
+    <logicalname>zava_observation</logicalname>
+  </contextentity>
+  <contextvalue>zava_observation</contextvalue>
+  <hidden>0</hidden>
+  <iconwebresourceid>
+    <webresourceid>334e28d8-33ff-f111-a2cf-70a8a557972a</webresourceid>
+  </iconwebresourceid>
+  <iscustomizable>1</iscustomizable>
+  <isdisabled>0</isdisabled>
+  <isgrouptitlehidden>0</isgrouptitlehidden>
+  <location>0</location>
+  <name>Triage with Copilot</name>
+  <onclickeventjavascriptfunctionname>Zava.Copilot.triageWithCopilot</onclickeventjavascriptfunctionname>
+  <onclickeventjavascriptparameters>[{"type":5,"value":null}]</onclickeventjavascriptparameters>
+  <onclickeventjavascriptwebresourceid>
+    <webresourceid>5ca94973-2aff-f111-a2cd-000d3a470827</webresourceid>
+  </onclickeventjavascriptwebresourceid>
+  <onclickeventtype>2</onclickeventtype>
+  <origin>0</origin>
+  <sequence>5.0000000000</sequence>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+  <type>0</type>
+  <visibilitytype>0</visibilitytype>
+</appaction>

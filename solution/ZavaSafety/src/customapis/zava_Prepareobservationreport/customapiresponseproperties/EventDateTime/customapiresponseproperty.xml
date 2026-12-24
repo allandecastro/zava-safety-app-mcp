@@ -1,0 +1,11 @@
+<customapiresponseproperty uniquename="EventDateTime">
+  <description default="EventDateTime">
+    <label description="EventDateTime" languagecode="1033" />
+  </description>
+  <displayname default="EventDateTime">
+    <label description="EventDateTime" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <name>EventDateTime</name>
+  <type>10</type>
+</customapiresponseproperty>

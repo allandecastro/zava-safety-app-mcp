@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<WebResource xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <WebResourceId>{5ca94973-2aff-f111-a2cd-000d3a470827}</WebResourceId>
+  <Name>zava_/js/copilot.js</Name>
+  <DisplayName>Zava Copilot integration</DisplayName>
+  <Description>Xrm.Copilot command and custom action handlers for the Zava Safety app</Description>
+  <WebResourceType>3</WebResourceType>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <IsEnabledForMobileClient>0</IsEnabledForMobileClient>
+  <IsAvailableForMobileOffline>0</IsAvailableForMobileOffline>
+  <IsCustomizable>1</IsCustomizable>
+  <CanBeDeleted>1</CanBeDeleted>
+  <IsHidden>0</IsHidden>
+  <FileName>/WebResources/zava_jscopilotjs5CA94973-2AFF-F111-A2CD-000D3A470827</FileName>
+</WebResource>

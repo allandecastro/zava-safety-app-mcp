@@ -1,0 +1,12 @@
+<customapirequestparameter uniquename="EventDateTime">
+  <description default="EventDateTime">
+    <label description="EventDateTime" languagecode="1033" />
+  </description>
+  <displayname default="EventDateTime">
+    <label description="EventDateTime" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <isoptional>0</isoptional>
+  <name>EventDateTime</name>
+  <type>1</type>
+</customapirequestparameter>

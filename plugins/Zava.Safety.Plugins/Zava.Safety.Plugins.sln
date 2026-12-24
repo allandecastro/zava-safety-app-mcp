@@ -1,0 +1,33 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Zava.Safety.Shared", "src\Zava.Safety.Shared\Zava.Safety.Shared.csproj", "{86C64B03-A493-9C13-3D9E-EB898952DEF9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Zava.Safety.Plugins", "src\Zava.Safety.Plugins\Zava.Safety.Plugins.csproj", "{08AE6BEC-CDDB-285B-485C-AF29F83EF8F2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Zava.Safety.Plugins.Tests", "tests\Zava.Safety.Plugins.Tests\Zava.Safety.Plugins.Tests.csproj", "{81E21130-5C42-40F3-DB4D-6E539AB8E2DA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{86C64B03-A493-9C13-3D9E-EB898952DEF9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{86C64B03-A493-9C13-3D9E-EB898952DEF9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{86C64B03-A493-9C13-3D9E-EB898952DEF9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{86C64B03-A493-9C13-3D9E-EB898952DEF9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{08AE6BEC-CDDB-285B-485C-AF29F83EF8F2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{08AE6BEC-CDDB-285B-485C-AF29F83EF8F2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{08AE6BEC-CDDB-285B-485C-AF29F83EF8F2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{08AE6BEC-CDDB-285B-485C-AF29F83EF8F2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{81E21130-5C42-40F3-DB4D-6E539AB8E2DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81E21130-5C42-40F3-DB4D-6E539AB8E2DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81E21130-5C42-40F3-DB4D-6E539AB8E2DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81E21130-5C42-40F3-DB4D-6E539AB8E2DA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

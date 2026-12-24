@@ -1,0 +1,12 @@
+<customapirequestparameter uniquename="Equipment">
+  <description default="Equipment label to set with the triage (e.g. Ladder). Required when the observation has none.">
+    <label description="Equipment label to set with the triage (e.g. Ladder). Required when the observation has none." languagecode="1033" />
+  </description>
+  <displayname default="Equipment">
+    <label description="Equipment" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <isoptional>1</isoptional>
+  <name>Equipment</name>
+  <type>10</type>
+</customapirequestparameter>

@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>0</isdefault>
+    <savedqueryid>{d0ec8762-c4e2-5820-aed9-36f5b933bf96}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="zava_name" select="1" icon="1" preview="1">
+        <row name="result" id="zava_observationid">
+          <cell name="zava_name" width="100" />
+          <cell name="zava_risklevel" width="100" />
+          <cell name="zava_site" width="100" />
+          <cell name="zava_area" width="100" />
+          <cell name="zava_status" width="100" />
+          <cell name="zava_severity" width="100" />
+          <cell name="zava_likelihood" width="100" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="zava_observation">
+          <attribute name="zava_name" />
+          <attribute name="zava_risklevel" />
+          <attribute name="zava_site" />
+          <attribute name="zava_area" />
+          <attribute name="zava_status" />
+          <attribute name="zava_severity" />
+          <attribute name="zava_likelihood" />
+          <order attribute="zava_risklevel" descending="true" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+            <filter type="or">
+              <condition attribute="zava_risklevel" operator="eq" value="100000002" />
+              <condition attribute="zava_risklevel" operator="eq" value="100000003" />
+            </filter>
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="High and critical risk" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="Observations triaged at High or Critical risk: the ones that trigger alerts and short due dates." languagecode="1033" />
+    </Descriptions>
+  </savedquery>
+</savedqueries>

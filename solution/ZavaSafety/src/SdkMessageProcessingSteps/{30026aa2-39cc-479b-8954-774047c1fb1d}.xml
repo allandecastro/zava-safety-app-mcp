@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SdkMessageProcessingStep Name="Zava.Safety.Plugins.zava_correctiveaction.Plugins.CorrectiveActionRulesPlugin - PreOpSync: dv-c77423dd442b" SdkMessageProcessingStepId="{30026aa2-39cc-479b-8954-774047c1fb1d}" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <SdkMessageId>9ebdbb1b-ea3e-db11-86a7-000a3a5473e8</SdkMessageId>
+  <PluginTypeExportKey>5BD4EAA2410C62758AD0386FAC8949734D52C96A2AB0E18B1C92F312E87D7D1E</PluginTypeExportKey>
+  <PrimaryEntity>zava_correctiveaction</PrimaryEntity>
+  <AsyncAutoDelete>0</AsyncAutoDelete>
+  <Description>CA-001, CA-002, CA-007: recompute the risk level and check the due date of a corrective action on create.
+[vela:stepkey=dv-c77423dd442b]</Description>
+  <FilteringAttributes>zava_duedate,zava_name,zava_observation,zava_risklevel</FilteringAttributes>
+  <ImpersonatingUserIdName></ImpersonatingUserIdName>
+  <InvocationSource>1</InvocationSource>
+  <Mode>0</Mode>
+  <Rank>1</Rank>
+  <EventHandlerTypeCode>4602</EventHandlerTypeCode>
+  <Stage>20</Stage>
+  <IsCustomizable>1</IsCustomizable>
+  <IsHidden>0</IsHidden>
+  <SupportedDeployment>0</SupportedDeployment>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <SdkMessageProcessingStepImages />
+</SdkMessageProcessingStep>

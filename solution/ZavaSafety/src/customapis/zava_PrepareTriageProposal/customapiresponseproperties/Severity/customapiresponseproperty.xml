@@ -1,0 +1,11 @@
+<customapiresponseproperty uniquename="Severity">
+  <description default="Severity">
+    <label description="Severity" languagecode="1033" />
+  </description>
+  <displayname default="Severity">
+    <label description="Severity" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <name>Severity</name>
+  <type>7</type>
+</customapiresponseproperty>

@@ -1,0 +1,18 @@
+{
+ "toolInput": {},
+ "toolResult": {
+  "structuredContent": {
+   "OpenCount": 0,
+   "OverdueCount": 0,
+   "NextDueDate": "",
+   "Message": "You do not have access to corrective actions."
+  },
+  "content": [
+   {
+    "type": "text",
+    "text": "{\"OpenCount\":0,\"OverdueCount\":0,\"NextDueDate\":\"\",\"Message\":\"You do not have access to corrective actions.\"}"
+   }
+  ]
+ },
+ "tools": {}
+}

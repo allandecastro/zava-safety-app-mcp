@@ -1,0 +1,12 @@
+<customapirequestparameter uniquename="ObservationType">
+  <description default="ObservationType">
+    <label description="ObservationType" languagecode="1033" />
+  </description>
+  <displayname default="ObservationType">
+    <label description="ObservationType" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <isoptional>0</isoptional>
+  <name>ObservationType</name>
+  <type>10</type>
+</customapirequestparameter>

@@ -1,0 +1,34 @@
+{
+  "RequiredEntityAttributeMap": {
+    "zava_observation": [
+      "zava_area",
+      "zava_site",
+      "zava_observationid",
+      "zava_eventdatetime",
+      "zava_equipment",
+      "zava_type",
+      "zava_description",
+      "zava_name"
+    ],
+    "zava_area": [
+      "zava_areaid",
+      "zava_site",
+      "statecode"
+    ],
+    "zava_site": [
+      "zava_siteid",
+      "zava_hselead"
+    ],
+    "zava_riskmatrix": [
+      "zava_severity",
+      "zava_likelihood",
+      "zava_risklevel",
+      "zava_duedays"
+    ],
+    "systemuser": [
+      "fullname"
+    ]
+  },
+  "RequiredEntityReferences": null,
+  "RequiredEntityReferenceUniqueNames": null
+}

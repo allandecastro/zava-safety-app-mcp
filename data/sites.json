@@ -1,0 +1,15 @@
+{
+  "_comment": "hse_lead and site_manager: 'current_user' resolves to the signed-in user (WhoAmI) at load time; 'env:NAME' reads a systemuserid or user principal name from that environment variable (falls back to the signed-in user).",
+  "sites": [
+    {"name": "Zava Lyon", "country": "France", "hse_lead": "current_user", "site_manager": "current_user"},
+    {"name": "Zava Rotterdam", "country": "Netherlands", "hse_lead": "env:ZAVA_ROTTERDAM_HSE_LEAD", "site_manager": "current_user"}
+  ],
+  "areas": [
+    {"name": "Loading dock", "site": "Zava Lyon"},
+    {"name": "Assembly line", "site": "Zava Lyon"},
+    {"name": "Paint shop", "site": "Zava Lyon"},
+    {"name": "Warehouse", "site": "Zava Rotterdam"},
+    {"name": "Press shop", "site": "Zava Rotterdam"},
+    {"name": "Chemical store", "site": "Zava Rotterdam"}
+  ]
+}

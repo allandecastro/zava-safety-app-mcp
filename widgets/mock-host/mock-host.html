@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Zava Safety widget mock host</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 16px; background: #f5f5f5; }
+  #frame { width: var(--w, 720px); height: 900px; border: 1px solid #ccc; background: #fff; display: block; }
+  #log { font: 12px/1.4 monospace; white-space: pre-wrap; margin-top: 12px; max-height: 300px; overflow: auto; }
+</style>
+</head>
+<body>
+<!--
+  Local mock of an MCP Apps host (Microsoft 365 Copilot capabilities) for the Zava Safety widgets.
+  Serve the widgets folder over HTTP (python3 -m http.server) and open
+  mock-host/mock-host.html?widget=../triage-widget.html&fixture=fixtures/triage.json[&width=720][&theme=dark][&locale=fr-FR][&tz=America/New_York] (locale= empty: no locale in the context)
+  The fixture gives the host context, the tool input and result, and the answers of the server tools the widget
+  calls (keyed by tool name; a list is answered in order, the last entry repeats). Every message both ways is kept
+  in window.__mock.log, for a test to read.
+-->
+<iframe id="frame" title="widget"></iframe>
+<div id="log"></div>
+<script type="module">
+const q = new URLSearchParams(location.search);
+const fixture = await (await fetch(q.get('fixture'))).json();
+const width = parseInt(q.get('width') || '720', 10);
+document.documentElement.style.setProperty('--w', width + 'px');
+const frame = document.getElementById('frame');
+const mock = (window.__mock = { log: [], calls: {}, context: null });
+const logEl = document.getElementById('log');
+function log(dir, msg) {
+  mock.log.push({ dir, msg, at: Date.now() });
+  logEl.textContent += dir + ' ' + JSON.stringify(msg).slice(0, 300) + '\n';
+}
+const hostContext = {
+  theme: q.get('theme') || 'light',
+  displayMode: 'inline',
+  availableDisplayModes: ['inline', 'fullscreen'],
+  containerDimensions: { width, maxHeight: 742 },
+  locale: 'en-GB',
+  platform: 'web',
+  ...(fixture.hostContext || {}),
+};
+if (q.has('locale')) { if (q.get('locale')) hostContext.locale = q.get('locale'); else delete hostContext.locale; }
+if (q.get('tz')) hostContext.timeZone = q.get('tz');
+mock.context = hostContext;
+const capabilities = fixture.capabilities || {
+  openLinks: {}, serverTools: {}, serverResources: {}, logging: {}, updateModelContext: { text: {} }, message: { text: {} },
+};
+function send(msg) { log('host->view', msg); frame.contentWindow.postMessage(msg, '*'); }
+// A test can change the host context: __mock.changeContext({ locale: 'de-DE' }).
+mock.changeContext = (c) => { Object.assign(hostContext, c); send({ jsonrpc: '2.0', method: 'ui/notifications/host-context-changed', params: c }); };
+function reply(id, result) { send({ jsonrpc: '2.0', id, result }); }
+function toolAnswer(name) {
+  const a = (fixture.tools || {})[name];
+  if (a === undefined) return { isError: true, content: [{ type: 'text', text: 'Mock host: no fixture for tool ' + name }] };
+  const n = (mock.calls[name] = (mock.calls[name] || 0) + 1);
+  return Array.isArray(a) ? a[Math.min(n, a.length) - 1] : a;
+}
+window.addEventListener('message', (ev) => {
+  if (ev.source !== frame.contentWindow) return;
+  const m = ev.data; if (!m || m.jsonrpc !== '2.0') return;
+  log('view->host', m);
+  switch (m.method) {
+    case 'ui/initialize':
+      reply(m.id, { protocolVersion: m.params?.protocolVersion || '2026-01-26', hostInfo: { name: 'MockHost', version: '1.0.0' }, hostCapabilities: capabilities, hostContext });
+      break;
+    case 'ui/notifications/initialized':
+      setTimeout(() => {
+        if (fixture.toolInput) send({ jsonrpc: '2.0', method: 'ui/notifications/tool-input', params: { arguments: fixture.toolInput } });
+        if (fixture.toolResult) setTimeout(() => send({ jsonrpc: '2.0', method: 'ui/notifications/tool-result', params: fixture.toolResult }), 50);
+      }, 50);
+      break;
+    case 'tools/call':
+      setTimeout(() => reply(m.id, toolAnswer(m.params?.name)), fixture.delayMs ?? 300);
+      break;
+    case 'ui/request-display-mode': {
+      const mode = hostContext.availableDisplayModes.includes(m.params?.mode) ? m.params.mode : hostContext.displayMode;
+      hostContext.displayMode = mode;
+      frame.style.width = mode === 'fullscreen' ? '420px' : width + 'px';
+      reply(m.id, { mode });
+      break;
+    }
+    case 'ui/open-link':
+    case 'ui/message':
+    case 'ui/update-model-context':
+      reply(m.id, {});
+      break;
+    default:
+      if (m.id !== undefined) reply(m.id, {});
+  }
+});
+frame.src = q.get('widget');
+</script>
+</body>
+</html>

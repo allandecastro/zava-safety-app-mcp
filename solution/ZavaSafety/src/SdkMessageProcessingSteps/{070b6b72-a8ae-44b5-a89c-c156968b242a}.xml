@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SdkMessageProcessingStep Name="Zava.Safety.Plugins.zava_observation.Plugins.AnonymousObservationPlugin - PreOpSync: dv-3d449e5f6877" SdkMessageProcessingStepId="{070b6b72-a8ae-44b5-a89c-c156968b242a}" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <SdkMessageId>9ebdbb1b-ea3e-db11-86a7-000a3a5473e8</SdkMessageId>
+  <PluginTypeExportKey>FE4DE0D959F295ABE3C675FE1DB0A9E99893EFA0295F4C8BC6E4B3392AD6B10D</PluginTypeExportKey>
+  <PrimaryEntity>zava_observation</PrimaryEntity>
+  <AsyncAutoDelete>0</AsyncAutoDelete>
+  <Description>OBS-003: recompute the risk level of an observation from its severity and likelihood on create.
+[vela:stepkey=dv-3d449e5f6877]</Description>
+  <FilteringAttributes>zava_likelihood,zava_risklevel,zava_severity</FilteringAttributes>
+  <ImpersonatingUserIdName></ImpersonatingUserIdName>
+  <InvocationSource>1</InvocationSource>
+  <Mode>0</Mode>
+  <Rank>1</Rank>
+  <EventHandlerTypeCode>4602</EventHandlerTypeCode>
+  <Stage>20</Stage>
+  <IsCustomizable>1</IsCustomizable>
+  <IsHidden>0</IsHidden>
+  <SupportedDeployment>0</SupportedDeployment>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <SdkMessageProcessingStepImages />
+</SdkMessageProcessingStep>

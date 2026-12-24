@@ -1,0 +1,17 @@
+<mcptool name="zava_safety_zava_prepareobservationreport_1v8zef">
+  <annotations>{"readOnlyHint":false,"destructiveHint":false,"idempotentHint":true,"openWorldHint":false}</annotations>
+  <backendtooltype>0</backendtooltype>
+  <customapiid>
+    <uniquename>zava_Prepareobservationreport</uniquename>
+  </customapiid>
+  <description>Read only. Prepares a Zava safety observation report from the user's words and shows the Report observation card, where the user checks, completes and submits it. Pass what the user said; empty string for anything unknown. Returns the draft matched to the site and area, MissingFields and Ready.</description>
+  <httpmethod>1</httpmethod>
+  <inputschema>{"type": "object", "properties": {"Title": {"type": "string", "description": "Short title of the observation, from the user's words. Empty string if unknown."}, "Description": {"type": "string", "description": "What the user saw, in their words. Empty string if unknown."}, "SiteName": {"type": "string", "description": "Site name as the user said it (for example Lyon or Rotterdam). Empty string if unknown; never guess."}, "AreaName": {"type": "string", "description": "Area of the site as the user said it (for example Loading dock). Empty string if unknown."}, "ObservationType": {"type": "string", "description": "One of: Unsafe act, Unsafe condition, Near miss, Good practice. Empty string if unclear."}, "Equipment": {"type": "string", "description": "One of: Forklift, Conveyor, Press, Crane, Ladder, Chemical storage, Other. Empty string if none."}, "EventDateTime": {"type": "string", "description": "When it happened, ISO 8601 in UTC (for example 2026-12-23T07:30:00Z). Empty string if unknown."}}, "required": ["Title", "Description", "SiteName", "AreaName", "ObservationType", "Equipment", "EventDateTime"]}</inputschema>
+  <iscustom>0</iscustom>
+  <iscustomizable>1</iscustomizable>
+  <Meta>{"customapi/uniquename":"zava_Prepareobservationreport","customapi/id":"d2841101-fffe-f111-a2cd-000d3a470827","powerfx/fxexpressionid":"d1841101-fffe-f111-a2cd-000d3a470827","ui":{"resourceUri":"ui://zava_safety_zava_prepareobservationreport_1v8zef/customux","prefersBorder":true}}</Meta>
+  <outputschema>{"type":"object","properties":{"Title":{"type":"string","description":"Title"},"Description":{"type":"string","description":"Description"},"SiteId":{"type":"string","description":"SiteId"},"SiteName":{"type":"string","description":"SiteName"},"AreaId":{"type":"string","description":"AreaId"},"AreaName":{"type":"string","description":"AreaName"},"ObservationType":{"type":"string","description":"ObservationType"},"Equipment":{"type":"string","description":"Equipment"},"EventDateTime":{"type":"string","description":"EventDateTime"},"MissingFields":{"type":"string","description":"MissingFields"},"Ready":{"type":"boolean","description":"Ready"}}}</outputschema>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+  <title>Prepare observation report</title>
+</mcptool>

@@ -1,0 +1,11 @@
+<customapiresponseproperty uniquename="SitesJson">
+  <description default="SitesJson">
+    <label description="SitesJson" languagecode="1033" />
+  </description>
+  <displayname default="SitesJson">
+    <label description="SitesJson" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <name>SitesJson</name>
+  <type>10</type>
+</customapiresponseproperty>

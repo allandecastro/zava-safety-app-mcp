@@ -1,0 +1,17 @@
+<mcptool name="zava_safety_zava_getmycorrectiveactions_ci11in">
+  <annotations>{"readOnlyHint":false,"destructiveHint":false,"idempotentHint":true,"openWorldHint":false}</annotations>
+  <backendtooltype>0</backendtooltype>
+  <customapiid>
+    <uniquename>zava_GetMyCorrectiveActions</uniquename>
+  </customapiid>
+  <description>Counts the calling user's Open corrective actions (a site supervisor: those of their sites; anyone else: those they own): how many are open, how many are overdue (due date before today, UTC), and the next due date. Without access to corrective actions: zero counts and a Message.</description>
+  <httpmethod>1</httpmethod>
+  <inputschema>{"type":"object","properties":{}}</inputschema>
+  <iscustom>0</iscustom>
+  <iscustomizable>1</iscustomizable>
+  <Meta>{"customapi/uniquename":"zava_GetMyCorrectiveActions","customapi/id":"5a282694-b7f4-42ba-9d27-32815474b66b","ui":{"resourceUri":"ui://zava_safety_zava_getmycorrectiveactions_ci11in/customux","prefersBorder":true}}</Meta>
+  <outputschema>{"type":"object","properties":{"NextDueDate":{"type":"string","description":"Earliest due date of those Open actions, as yyyy-MM-dd, or empty when none has a due date."},"OverdueCount":{"type":"integer","description":"Number of those Open corrective actions whose due date is before today (UTC)."},"OpenCount":{"type":"integer","description":"Number of Open corrective actions of the calling user."},"Message":{"type":"string","description":"Empty, or why the counts are zero: the user has no access to corrective actions."}}}</outputschema>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+  <title>Get my corrective actions</title>
+</mcptool>

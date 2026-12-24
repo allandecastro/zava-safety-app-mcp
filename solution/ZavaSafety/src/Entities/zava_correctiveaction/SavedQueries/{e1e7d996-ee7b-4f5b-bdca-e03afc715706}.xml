@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>0</isdefault>
+    <savedqueryid>{e1e7d996-ee7b-4f5b-bdca-e03afc715706}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="zava_name" select="1" icon="1" preview="1">
+        <row name="result" id="zava_correctiveactionid">
+          <cell name="zava_name" width="300" />
+          <cell name="zava_risklevel" width="150" />
+          <cell name="zava_duedate" width="150" />
+          <cell name="zava_status" width="150" />
+          <cell name="zava_observation" width="150" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="zava_correctiveaction">
+          <attribute name="zava_correctiveactionid" />
+          <attribute name="zava_name" />
+          <attribute name="zava_risklevel" />
+          <attribute name="zava_duedate" />
+          <attribute name="zava_status" />
+          <attribute name="zava_observation" />
+          <order attribute="zava_name" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="1" />
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Inactive Corrective actions" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

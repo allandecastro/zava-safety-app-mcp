@@ -1,0 +1,11 @@
+<customapiresponseproperty uniquename="OpenCount">
+  <description default="Number of Open corrective actions of the calling user (all, not only those listed).">
+    <label description="Number of Open corrective actions of the calling user (all, not only those listed)." languagecode="1033" />
+  </description>
+  <displayname default="OpenCount">
+    <label description="OpenCount" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <name>OpenCount</name>
+  <type>7</type>
+</customapiresponseproperty>

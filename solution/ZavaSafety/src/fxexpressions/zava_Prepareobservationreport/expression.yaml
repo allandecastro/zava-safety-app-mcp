@@ -1,0 +1,54 @@
+With(
+    {
+        site: If(IsBlank(Trim(SiteName)), Blank(),
+            Coalesce(
+                LookUp(zava_site, Lower(zava_name) = Lower(Trim(SiteName))),
+                First(Filter(zava_site, Lower(Trim(SiteName)) in Lower(zava_name)))
+            )),
+        types: ["Unsafe act", "Unsafe condition", "Near miss", "Good practice"],
+        equipment: ["Forklift", "Conveyor", "Press", "Crane", "Ladder", "Chemical storage", "Other"],
+        when: If(IsBlank(Trim(EventDateTime)), Blank(), IfError(DateTimeValue(Trim(EventDateTime)), Blank()))
+    },
+    With(
+        {
+            area: If(IsBlank(site) || IsBlank(Trim(AreaName)), Blank(),
+                Coalesce(
+                    LookUp(zava_area, zava_site.zava_siteid = site.zava_siteid && Lower(zava_name) = Lower(Trim(AreaName))),
+                    First(Filter(zava_area, zava_site.zava_siteid = site.zava_siteid && Lower(Trim(AreaName)) in Lower(zava_name)))
+                )),
+            type: LookUp(types, Lower(Value) = Lower(Trim(ObservationType))).Value,
+            equip: LookUp(equipment, Lower(Value) = Lower(Trim(Equipment))).Value
+        },
+        With(
+            {
+                missing: Concat(
+                    Filter(
+                        Table(
+                            {n: "Title", m: IsBlank(Trim(Title))},
+                            {n: "Description", m: IsBlank(Trim(Description))},
+                            {n: "Site", m: IsBlank(site)},
+                            {n: "Type", m: IsBlank(type)},
+                            {n: "When", m: IsBlank(when)}
+                        ),
+                        m
+                    ),
+                    n,
+                    ", "
+                )
+            },
+            {
+                Title: Trim(Title),
+                Description: Trim(Description),
+                SiteId: If(IsBlank(site), "", Text(site.zava_siteid)),
+                SiteName: If(IsBlank(site), "", site.zava_name),
+                AreaId: If(IsBlank(area), "", Text(area.zava_areaid)),
+                AreaName: If(IsBlank(area), "", area.zava_name),
+                ObservationType: If(IsBlank(type), "", type),
+                Equipment: If(IsBlank(equip), "", equip),
+                EventDateTime: If(IsBlank(when), "", Text(DateAdd(when, TimeZoneOffset(when), TimeUnit.Minutes), "yyyy-mm-ddThh:mm:ssZ")),
+                MissingFields: missing,
+                Ready: IsBlank(missing)
+            }
+        )
+    )
+)

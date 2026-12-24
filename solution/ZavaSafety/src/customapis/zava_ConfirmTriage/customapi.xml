@@ -1,0 +1,18 @@
+<customapi uniquename="zava_ConfirmTriage">
+  <allowedcustomprocessingsteptype>0</allowedcustomprocessingsteptype>
+  <bindingtype>0</bindingtype>
+  <description default="Confirms the triage of a New observation: marks it as a duplicate, or (with an area, an equipment, a type, an event date and a description) computes its risk from the matrix, marks it Triaged and creates its corrective action, shared with the site team.">
+    <label description="Confirms the triage of a New observation: marks it as a duplicate, or (with an area, an equipment, a type, an event date and a description) computes its risk from the matrix, marks it Triaged and creates its corrective action, shared with the site team." languagecode="1033" />
+  </description>
+  <displayname default="Confirm triage">
+    <label description="Confirm triage" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <isfunction>0</isfunction>
+  <isprivate>0</isprivate>
+  <name>zava_ConfirmTriage</name>
+  <plugintypeid>
+    <plugintypeexportkey>1AFD9D33D28C5E51EBAC6A3338467191A681CF0F8A439CDE6702301E4BE0BBA4</plugintypeexportkey>
+  </plugintypeid>
+  <workflowsdkstepenabled>0</workflowsdkstepenabled>
+</customapi>

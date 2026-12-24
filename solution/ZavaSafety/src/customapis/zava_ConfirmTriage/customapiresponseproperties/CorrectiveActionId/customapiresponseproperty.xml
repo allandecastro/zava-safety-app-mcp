@@ -1,0 +1,11 @@
+<customapiresponseproperty uniquename="CorrectiveActionId">
+  <description default="Id (GUID) of the corrective action created. Unset for a duplicate.">
+    <label description="Id (GUID) of the corrective action created. Unset for a duplicate." languagecode="1033" />
+  </description>
+  <displayname default="CorrectiveActionId">
+    <label description="CorrectiveActionId" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <name>CorrectiveActionId</name>
+  <type>10</type>
+</customapiresponseproperty>

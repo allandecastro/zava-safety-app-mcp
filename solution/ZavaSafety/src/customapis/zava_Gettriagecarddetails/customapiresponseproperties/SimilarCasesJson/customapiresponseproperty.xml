@@ -1,0 +1,11 @@
+<customapiresponseproperty uniquename="SimilarCasesJson">
+  <description default="SimilarCasesJson">
+    <label description="SimilarCasesJson" languagecode="1033" />
+  </description>
+  <displayname default="SimilarCasesJson">
+    <label description="SimilarCasesJson" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <name>SimilarCasesJson</name>
+  <type>10</type>
+</customapiresponseproperty>

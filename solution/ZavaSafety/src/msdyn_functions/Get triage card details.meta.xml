@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<msdyn_function msdyn_functionid="a48ca644-fffe-f111-a2cd-000d3a470827" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <customapi>
+    <uniquename>zava_Gettriagecarddetails</uniquename>
+  </customapi>
+  <iscustomizable>1</iscustomizable>
+  <language>100000000</language>
+  <name>Get triage card details</name>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</msdyn_function>

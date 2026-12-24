@@ -1,0 +1,12 @@
+<controlconfiguration uniquename="msdyn_zava_riskmatrix_zava_likelihood_customrenderers">
+  <attribute>
+    <entityid.logicalname>zava_riskmatrix</entityid.logicalname>
+    <logicalname>zava_likelihood</logicalname>
+  </attribute>
+  <entitylogicalname>zava_riskmatrix</entitylogicalname>
+  <iscustomizable>1</iscustomizable>
+  <metadatajson>{"type":"b5e4c3d2-f1a0-4e2b-8a7c-9d3f5c1e6b04"}</metadatajson>
+  <name>CustomRenderersConfiguration</name>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</controlconfiguration>

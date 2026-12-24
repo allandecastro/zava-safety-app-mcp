@@ -1,0 +1,24 @@
+{
+  "RequiredEntityAttributeMap": {
+    "zava_site": [
+      "zava_siteid",
+      "zava_name"
+    ],
+    "zava_area": [
+      "zava_site"
+    ],
+    "zava_observation": [
+      "zava_observationid",
+      "zava_name",
+      "zava_description",
+      "zava_site",
+      "zava_area",
+      "zava_type",
+      "zava_equipment",
+      "zava_eventdatetime",
+      "zava_anonymous"
+    ]
+  },
+  "RequiredEntityReferences": null,
+  "RequiredEntityReferenceUniqueNames": null
+}

@@ -1,0 +1,11 @@
+<customapiresponseproperty uniquename="DuplicateOfTitle">
+  <description default="DuplicateOfTitle">
+    <label description="DuplicateOfTitle" languagecode="1033" />
+  </description>
+  <displayname default="DuplicateOfTitle">
+    <label description="DuplicateOfTitle" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <name>DuplicateOfTitle</name>
+  <type>10</type>
+</customapiresponseproperty>

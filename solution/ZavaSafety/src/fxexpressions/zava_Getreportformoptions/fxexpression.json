@@ -1,0 +1,12 @@
+{
+  "fxexpression": {
+    "@uniquename": "zava_Getreportformoptions",
+    "category": "0",
+    "context": "{\"Tables\":[\"zava_site\",\"zava_area\",\"environmentvariablevalue\",\"environmentvariabledefinition\"],\"CustomApis\":[],\"ConnectionReferences\":[],\"TabularConnectionReferences\":[],\"ActionConnectorConnectionReferences\":[]}",
+    "iscustomizable": "1",
+    "name": "Get report form options",
+    "parameters": "{\"InputParameter\": [], \"OutputParameter\": [{\"name\": \"SitesJson\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"TypesJson\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"EquipmentJson\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"AppRecordBaseUrl\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}]}",
+    "statecode": "0",
+    "statuscode": "1"
+  }
+}

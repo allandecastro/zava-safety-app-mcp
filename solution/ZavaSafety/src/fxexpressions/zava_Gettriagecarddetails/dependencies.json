@@ -1,0 +1,40 @@
+{
+  "RequiredEntityAttributeMap": {
+    "zava_observation": [
+      "zava_area",
+      "zava_site",
+      "zava_observationid",
+      "zava_eventdatetime",
+      "zava_equipment",
+      "zava_type",
+      "zava_name",
+      "zava_risklevel",
+      "zava_status",
+      "zava_duplicateof"
+    ],
+    "zava_area": [
+      "zava_areaid",
+      "zava_site",
+      "statecode",
+      "zava_name"
+    ],
+    "zava_site": [
+      "zava_siteid",
+      "zava_name"
+    ],
+    "zava_correctiveaction": [
+      "zava_observation",
+      "zava_duedate"
+    ],
+    "environmentvariablevalue": [
+      "environmentvariabledefinitionid",
+      "value"
+    ],
+    "environmentvariabledefinition": [
+      "schemaname",
+      "defaultvalue"
+    ]
+  },
+  "RequiredEntityReferences": null,
+  "RequiredEntityReferenceUniqueNames": null
+}

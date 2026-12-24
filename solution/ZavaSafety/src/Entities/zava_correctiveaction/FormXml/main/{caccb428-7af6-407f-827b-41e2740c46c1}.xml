@@ -1,0 +1,204 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{caccb428-7af6-407f-827b-41e2740c46c1}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>0</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form headerdensity="HighWithControls">
+      <tabs>
+        <tab id="bbed6a07-f824-42ba-9a0a-afea75fa3a53" name="tab_general" expanded="true" visible="true">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section id="9edbd2e8-4a8d-48f9-aaaa-99fc45bbcb25" name="sec_action" showlabel="true" visible="true" columns="11">
+                  <labels>
+                    <label description="Action" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="fa0be853-b042-48f1-9e5f-2b80b51f7b22" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Name" languagecode="1033" />
+                        </labels>
+                        <control id="b7c110d6-5252-4aae-b533-28c2615a3f10" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="zava_name" disabled="false" isrequired="true" />
+                      </cell>
+                      <cell id="5bbee82f-9f9c-4202-98a8-90aa93280ab9" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Observation" languagecode="1033" />
+                        </labels>
+                        <control id="fa201250-7970-4048-86cf-906c879dea64" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="zava_observation" disabled="false" isrequired="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="76a85763-1da0-4883-9e4e-60b8f624029b" showlabel="true" visible="true" colspan="2" rowspan="1">
+                        <labels>
+                          <label description="Description" languagecode="1033" />
+                        </labels>
+                        <control id="a16cdc80-c3f4-42cc-ad96-8b969dd6ff6e" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="zava_description" disabled="false" isrequired="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="fcaab6a8-504e-4ec2-b8e5-e61dfeefff16" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Risk level" languagecode="1033" />
+                        </labels>
+                        <control id="3e0dce37-a93c-491e-a9e0-406a22162101" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="zava_risklevel" disabled="false" isrequired="false" />
+                      </cell>
+                      <cell id="e36186e5-455f-49f8-82d1-b2b112fab7e2" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Due date" languagecode="1033" />
+                        </labels>
+                        <control id="8ac39e27-4146-4c7f-bfd3-b09a17fb48e6" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="zava_duedate" disabled="false" isrequired="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="cf2d0c9e-f45b-40a3-91f1-f48123bccb09" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Completed on" languagecode="1033" />
+                        </labels>
+                        <control id="zava_completedon" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="zava_completedon" disabled="true" isrequired="false" />
+                      </cell>
+                      <cell id="50001461-18b1-4827-aa00-f686a12b3b3a" showlabel="false" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="" languagecode="1033" />
+                        </labels>
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="a9b6f3fe-046b-4cf8-8f5f-bc83196d267f" showlabel="true" visible="true" colspan="2" rowspan="2">
+                        <labels>
+                          <label description="Completion note" languagecode="1033" />
+                        </labels>
+                        <control id="zava_completionnote" classid="{E0DECE4B-6FC8-4a8f-A065-082708572369}" datafieldname="zava_completionnote" disabled="false" isrequired="false" />
+                      </cell>
+                    </row>
+                    <row />
+                    <row>
+                      <cell id="c9321f43-e54c-42b1-8d81-7f0da3ae39d1" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Status" languagecode="1033" />
+                        </labels>
+                        <control id="7af8b368-3552-460c-b4ca-2ea2fd0a5ae5" classid="{F9A8A302-114E-466A-B582-6771B2AE0D92}" datafieldname="zava_status" disabled="false" isrequired="false" uniqueid="{87914488-e83b-4a68-a6ad-3c66c1cfa69c}" />
+                      </cell>
+                      <cell id="fc40255f-96df-456a-aeae-37e3be95a355" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Owner" languagecode="1033" />
+                        </labels>
+                        <control id="299ff890-c3f5-4eae-a8c9-f5449b5759f9" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" disabled="false" isrequired="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{299c5090-2f04-47c4-8cfc-4b2c8085c2fc}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{f5a84c99-2e81-4efe-8843-17a3fcf714a6}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{79af3e62-caa2-4a16-b046-b9044cba26e9}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{6128f19b-1e0c-46d3-80ef-633aea04adb3}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{bd00b905-e176-4bc6-97d3-03dcd2029ff7}" locklevel="0" colspan="1" rowspan="1">
+              <labels>
+                <label description="Status" languagecode="1033" />
+              </labels>
+              <control id="header_zava_status" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="zava_status" disabled="false" />
+            </cell>
+            <cell id="{01a44dbc-d820-4db1-adfe-b37c8414dded}" locklevel="0" colspan="1" rowspan="1">
+              <labels>
+                <label description="Risk level" languagecode="1033" />
+              </labels>
+              <control id="header_zava_risklevel" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="zava_risklevel" disabled="false" />
+            </cell>
+            <cell id="{877c483d-fcd3-46d1-9a69-ba87483bdca6}" locklevel="0" colspan="1" rowspan="1">
+              <labels>
+                <label description="Due date" languagecode="1033" />
+              </labels>
+              <control id="header_zava_duedate" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="zava_duedate" disabled="false" />
+            </cell>
+            <cell id="{1a1691f7-7336-4b42-9d3c-ee22388b98fb}" locklevel="0" colspan="1" rowspan="1">
+              <labels>
+                <label description="Owner" languagecode="1033" />
+              </labels>
+              <control id="header_ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" disabled="false" />
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{ad438c68-3d45-4c2e-a165-5478eba341d1}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{53f74114-0f1a-4779-8f7b-8e784f5bca96}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{366200a1-6e96-4baf-8a19-c8740df30bb8}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{ec0aee4b-d598-48dd-bd23-68b5aefb9bd2}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions FallbackForm="true" Order="0">
+        <Everyone />
+      </DisplayConditions>
+      <controlDescriptions>
+        <controlDescription forControl="{87914488-e83b-4a68-a6ad-3c66c1cfa69c}">
+          <customControl id="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}">
+            <parameters>
+              <datafieldname>zava_status</datafieldname>
+            </parameters>
+          </customControl>
+          <customControl formFactor="0" name="MscrmControls.OptionSet.OptionSetControl">
+            <parameters>
+              <value type="OptionSet">zava_status</value>
+            </parameters>
+          </customControl>
+          <customControl formFactor="2" name="MscrmControls.OptionSet.OptionSetControl">
+            <parameters>
+              <value type="OptionSet">zava_status</value>
+            </parameters>
+          </customControl>
+          <customControl formFactor="1" name="MscrmControls.OptionSet.OptionSetControl">
+            <parameters>
+              <value type="OptionSet">zava_status</value>
+            </parameters>
+          </customControl>
+        </controlDescription>
+      </controlDescriptions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Corrective action" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="The corrective action, its risk level, due date and owner." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

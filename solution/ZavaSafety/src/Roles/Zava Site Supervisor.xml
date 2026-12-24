@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Role id="{21fa9519-9dfd-f111-a2cf-7ced8d0d65e3}" name="Zava Site Supervisor" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <IsCustomizable>1</IsCustomizable>
+  <IsAutoAssigned>0</IsAutoAssigned>
+  <Description>Creates, reads and updates observations and corrective actions of the business unit; reads reference tables.</Description>
+  <RolePrivileges>
+    <RolePrivilege name="prvAppendTozava_area" level="Global" />
+    <RolePrivilege name="prvAppendTozava_correctiveaction" level="Local" />
+    <RolePrivilege name="prvAppendTozava_observation" level="Local" />
+    <RolePrivilege name="prvAppendTozava_riskmatrix" level="Global" />
+    <RolePrivilege name="prvAppendTozava_riskscale" level="Global" />
+    <RolePrivilege name="prvAppendTozava_site" level="Global" />
+    <RolePrivilege name="prvAppendzava_correctiveaction" level="Local" />
+    <RolePrivilege name="prvAppendzava_observation" level="Local" />
+    <RolePrivilege name="prvCreateSharePointData" level="Global" />
+    <RolePrivilege name="prvCreatezava_correctiveaction" level="Local" />
+    <RolePrivilege name="prvCreatezava_observation" level="Local" />
+    <RolePrivilege name="prvReadCustomAPI" level="Global" />
+    <RolePrivilege name="prvReadSharePointData" level="Global" />
+    <RolePrivilege name="prvReadSharePointDocument" level="Global" />
+    <RolePrivilege name="prvReadzava_area" level="Global" />
+    <RolePrivilege name="prvReadzava_correctiveaction" level="Local" />
+    <RolePrivilege name="prvReadzava_observation" level="Local" />
+    <RolePrivilege name="prvReadzava_riskmatrix" level="Global" />
+    <RolePrivilege name="prvReadzava_riskscale" level="Global" />
+    <RolePrivilege name="prvReadzava_site" level="Global" />
+    <RolePrivilege name="prvWriteSharePointData" level="Global" />
+    <RolePrivilege name="prvWritezava_correctiveaction" level="Local" />
+    <RolePrivilege name="prvWritezava_observation" level="Local" />
+  </RolePrivileges>
+</Role>

@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SdkMessageProcessingStep Name="Zava.Safety.Plugins.zava_correctiveaction.Plugins.CorrectiveActionRulesPlugin - PreOpSync: dv-53313308f3f8" SdkMessageProcessingStepId="{06868c3b-ee33-41a1-8015-d699562bd587}" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <SdkMessageId>20bebb1b-ea3e-db11-86a7-000a3a5473e8</SdkMessageId>
+  <PluginTypeExportKey>5BD4EAA2410C62758AD0386FAC8949734D52C96A2AB0E18B1C92F312E87D7D1E</PluginTypeExportKey>
+  <PrimaryEntity>zava_correctiveaction</PrimaryEntity>
+  <AsyncAutoDelete>0</AsyncAutoDelete>
+  <Description>CA-006: a corrective action set Done needs a completion note; its completion date is stamped.
+[vela:stepkey=dv-53313308f3f8]</Description>
+  <FilteringAttributes>zava_completedon,zava_completionnote,zava_status</FilteringAttributes>
+  <ImpersonatingUserIdName></ImpersonatingUserIdName>
+  <InvocationSource>1</InvocationSource>
+  <Mode>0</Mode>
+  <Rank>2</Rank>
+  <EventHandlerTypeCode>4602</EventHandlerTypeCode>
+  <Stage>20</Stage>
+  <IsCustomizable>1</IsCustomizable>
+  <IsHidden>0</IsHidden>
+  <SupportedDeployment>0</SupportedDeployment>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <SdkMessageProcessingStepImages>
+    <SdkMessageProcessingStepImage Name="PreImage">
+      <SdkMessageProcessingStepImageId>{7844766c-63c8-4368-b6e3-5488115c653c}</SdkMessageProcessingStepImageId>
+      <Attributes>zava_completedon,zava_completionnote,zava_status</Attributes>
+      <EntityAlias>PreImage</EntityAlias>
+      <ImageType>0</ImageType>
+      <MessagePropertyName>Target</MessagePropertyName>
+      <IsCustomizable>1</IsCustomizable>
+    </SdkMessageProcessingStepImage>
+  </SdkMessageProcessingStepImages>
+</SdkMessageProcessingStep>

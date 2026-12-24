@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<WebResource xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <WebResourceId>{c50b158e-a0fd-f111-a2cf-7ced8d0d65e3}</WebResourceId>
+  <Name>zava_/icons/icon-observation.svg</Name>
+  <DisplayName>icon-observation.svg</DisplayName>
+  <WebResourceType>11</WebResourceType>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <IsEnabledForMobileClient>0</IsEnabledForMobileClient>
+  <IsAvailableForMobileOffline>0</IsAvailableForMobileOffline>
+  <IsCustomizable>1</IsCustomizable>
+  <CanBeDeleted>1</CanBeDeleted>
+  <IsHidden>0</IsHidden>
+  <FileName>/WebResources/zava_iconsicon-observationsvgC50B158E-A0FD-F111-A2CF-7CED8D0D65E3</FileName>
+</WebResource>

@@ -1,0 +1,26 @@
+{
+    SitesJson: JSON(
+        ForAll(
+            Sort(zava_site, zava_name, SortOrder.Ascending),
+            {
+                id: ThisRecord.zava_siteid,
+                name: ThisRecord.zava_name,
+                areas: With(
+                    { sid: ThisRecord.zava_siteid },
+                    ForAll(
+                        Sort(Filter(zava_area, zava_site.zava_siteid = sid && Text(statecode) = "Active"), zava_name, SortOrder.Ascending),
+                        { id: ThisRecord.zava_areaid, name: ThisRecord.zava_name }
+                    )
+                )
+            }
+        ),
+        JSONFormat.Compact
+    ),
+    TypesJson: JSON(["Unsafe act", "Unsafe condition", "Near miss", "Good practice"], JSONFormat.Compact),
+    EquipmentJson: JSON(["Forklift", "Conveyor", "Press", "Crane", "Ladder", "Chemical storage", "Other"], JSONFormat.Compact),
+    AppRecordBaseUrl: Coalesce(
+        LookUp(environmentvariablevalue, EnvironmentVariableDefinitionId.schemaname = "zava_AppRecordBaseUrl").value,
+        LookUp(environmentvariabledefinition, schemaname = "zava_AppRecordBaseUrl").defaultvalue,
+        ""
+    )
+}

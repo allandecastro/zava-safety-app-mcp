@@ -1,0 +1,11 @@
+<dvtablesearch dvtablesearchid="affdb582-9ffd-f111-a2cd-00224883cb76">
+  <appmoduleuniquename>zava_safety</appmoduleuniquename>
+  <iscustomizable>1</iscustomizable>
+  <m365appmoduleid>
+    <uniquename>zava_safety</uniquename>
+  </m365appmoduleid>
+  <name>M365_Primary_model_zava_safety</name>
+  <searchtype>0</searchtype>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</dvtablesearch>

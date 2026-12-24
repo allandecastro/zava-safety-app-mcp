@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<WebResource xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <WebResourceId>{334e28d8-33ff-f111-a2cf-70a8a557972a}</WebResourceId>
+  <Name>zava_/icons/icon-triage-copilot.svg</Name>
+  <DisplayName>Triage with Copilot icon</DisplayName>
+  <WebResourceType>11</WebResourceType>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <IsEnabledForMobileClient>0</IsEnabledForMobileClient>
+  <IsAvailableForMobileOffline>0</IsAvailableForMobileOffline>
+  <IsCustomizable>1</IsCustomizable>
+  <CanBeDeleted>1</CanBeDeleted>
+  <IsHidden>0</IsHidden>
+  <FileName>/WebResources/zava_iconsicon-triage-copilotsvg334E28D8-33FF-F111-A2CF-70A8A557972A</FileName>
+</WebResource>

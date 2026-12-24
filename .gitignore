@@ -1,0 +1,24 @@
+# Build output
+bin/
+obj/
+out/
+artifacts/
+node_modules/
+__pycache__/
+*.user
+.vs/
+.DS_Store
+
+# Built widgets (npm run build in widgets/widget-src writes them to widgets/)
+widgets/*.html
+
+# Plugin package, built from plugins/ with dotnet build -c Release
+solution/ZavaSafety/src/pluginpackages/*/package/*.nupkg
+
+# Kept locally, not in the repo
+feedback/
+app/
+teams/
+plugins/**/.vela-runs/
+*.tmp
+*.bak

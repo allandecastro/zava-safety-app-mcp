@@ -1,0 +1,11 @@
+<environmentvariabledefinition schemaname="zava_M365CopilotDefaultAgent_safety">
+  <defaultvalue>&lt;published agent id&gt;</defaultvalue>
+  <displayname default="Default Agent for Zava Safety">
+    <label description="Default Agent for Zava Safety" languagecode="1033" />
+  </displayname>
+  <introducedversion>1.0.0.0</introducedversion>
+  <iscustomizable>1</iscustomizable>
+  <isrequired>0</isrequired>
+  <secretstore>0</secretstore>
+  <type>100000000</type>
+</environmentvariabledefinition>

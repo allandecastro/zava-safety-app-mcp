@@ -1,0 +1,11 @@
+<customapiresponseproperty uniquename="ActionsJson">
+  <description default="JSON array of the actions: dueDate yyyy-MM-dd or empty, overdue boolean, riskLevel label or empty.">
+    <label description="JSON array of the actions: dueDate yyyy-MM-dd or empty, overdue boolean, riskLevel label or empty." languagecode="1033" />
+  </description>
+  <displayname default="ActionsJson">
+    <label description="ActionsJson" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <name>ActionsJson</name>
+  <type>10</type>
+</customapiresponseproperty>

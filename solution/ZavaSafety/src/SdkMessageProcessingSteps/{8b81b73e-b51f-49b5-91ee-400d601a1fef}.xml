@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SdkMessageProcessingStep Name="Zava.Safety.Plugins.zava_observation.Plugins.AnonymousObservationPlugin - PostOpSync: dv-ffd1e7b606c9" SdkMessageProcessingStepId="{8b81b73e-b51f-49b5-91ee-400d601a1fef}" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <SdkMessageId>9ebdbb1b-ea3e-db11-86a7-000a3a5473e8</SdkMessageId>
+  <PluginTypeExportKey>FE4DE0D959F295ABE3C675FE1DB0A9E99893EFA0295F4C8BC6E4B3392AD6B10D</PluginTypeExportKey>
+  <PrimaryEntity>zava_observation</PrimaryEntity>
+  <AsyncAutoDelete>0</AsyncAutoDelete>
+  <Description>OBS-002: assign an anonymous observation to the owner team of its site.
+[vela:stepkey=dv-ffd1e7b606c9]</Description>
+  <FilteringAttributes>zava_anonymous</FilteringAttributes>
+  <ImpersonatingUserIdName></ImpersonatingUserIdName>
+  <InvocationSource>1</InvocationSource>
+  <Mode>0</Mode>
+  <Rank>1</Rank>
+  <EventHandlerTypeCode>4602</EventHandlerTypeCode>
+  <Stage>40</Stage>
+  <IsCustomizable>1</IsCustomizable>
+  <IsHidden>0</IsHidden>
+  <SupportedDeployment>0</SupportedDeployment>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <SdkMessageProcessingStepImages>
+    <SdkMessageProcessingStepImage Name="PostImage">
+      <SdkMessageProcessingStepImageId>{430f0cfe-192a-423e-b17f-e920fd9fedec}</SdkMessageProcessingStepImageId>
+      <Attributes>ownerid</Attributes>
+      <EntityAlias>PostImage</EntityAlias>
+      <ImageType>1</ImageType>
+      <MessagePropertyName>Id</MessagePropertyName>
+      <IsCustomizable>1</IsCustomizable>
+    </SdkMessageProcessingStepImage>
+  </SdkMessageProcessingStepImages>
+</SdkMessageProcessingStep>

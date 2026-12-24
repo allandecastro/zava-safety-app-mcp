@@ -1,0 +1,18 @@
+{
+  "comment": "Written by \u0060vela init\u0060: the files it generated and their content hash. \u0060vela init --force\u0060 only overwrites or removes a listed file whose content still matches; commit this file.",
+  "tool": "0.36.2",
+  "files": {
+    ".editorconfig": "d046178fa505c2dc0b405db6440dcaf9ca11595d43248a95b1653e65407bf6ee",
+    ".gitignore": "b68150f68a07fc105c4df12bd1bef69dda75f7a4e8a0d0d2453334819069211f",
+    "AGENTS.md": "06b6d3e5b0cc9a4bc297faacf705838d95810213400ed716d4190f9faf049110",
+    "Directory.Build.props": "55e0d51bed158e8d00343c2483955ce0c7978188bfdffaf89ec72005fbf7cc23",
+    "Directory.Packages.props": "af799a176bf7be0de5e660924f4bde3444170788e9633399a1f65f0b72c9602f",
+    "PROJECT.md": "b8da542d740994e34975ef25f62e4a0a0fe208052df65e48d9f5399807a654c2",
+    "README.md": "1f2e72f726a1bf892fb9aaad0632b8c9c6330ee78f307f7ce80783d646de2129",
+    "Zava.Safety.Plugins.sln": "41460e9102e2d511e6b07fae9bcd17198cce991fea2ae8c0719f4996c1c1a026",
+    "src/Zava.Safety.Plugins/ProjectServices.cs": "048b9abbca46e7d18f3379ce830b1eb971145e6baac7c65e86a6e725420dedf2",
+    "src/Zava.Safety.Plugins/Zava.Safety.Plugins.csproj": "0f500efaedcf390386f17b769819d17e0fbc7191b35ba1be52f8380699aa475e",
+    "src/Zava.Safety.Shared/Zava.Safety.Shared.csproj": "ad6adacbe0d2d0590b2853f5920042fecd06bc6fa44876b2d5841d0f617879fb",
+    "tests/Zava.Safety.Plugins.Tests/Zava.Safety.Plugins.Tests.csproj": "2b6b56299deb4815e2612f3a786b1325c0d199b1143356119114fbbab94eac64"
+  }
+}

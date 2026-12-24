@@ -1,0 +1,45 @@
+{
+ "toolInput": {
+  "Title": "Pallet left in the walkway near the dock door",
+  "Description": "A pallet was left in the pedestrian walkway next to the dock door this morning.",
+  "SiteName": "Lyon",
+  "AreaName": "dock",
+  "ObservationType": "",
+  "Equipment": "",
+  "EventDateTime": ""
+ },
+ "toolResult": {
+  "structuredContent": {
+   "Title": "Pallet left in the walkway near the dock door",
+   "Description": "",
+   "SiteId": "55555555-0000-4000-8000-000000000001",
+   "SiteName": "Zava Lyon",
+   "AreaId": "66666666-0000-4000-8000-000000000002",
+   "AreaName": "Loading dock",
+   "ObservationType": "",
+   "Equipment": "",
+   "EventDateTime": "",
+   "MissingFields": "Description, Type, When",
+   "Ready": false
+  }
+ },
+ "tools": {
+  "zava_safety_zava_getreportformoptions_xxlu94": {
+   "structuredContent": {
+    "SitesJson": "[{\"id\": \"55555555-0000-4000-8000-000000000001\", \"name\": \"Zava Lyon\", \"areas\": [{\"id\": \"66666666-0000-4000-8000-000000000001\", \"name\": \"Assembly line\"}, {\"id\": \"66666666-0000-4000-8000-000000000002\", \"name\": \"Loading dock\"}]}, {\"id\": \"55555555-0000-4000-8000-000000000002\", \"name\": \"Zava Rotterdam\", \"areas\": [{\"id\": \"66666666-0000-4000-8000-000000000003\", \"name\": \"Chemical store\"}]}]",
+    "TypesJson": "[{\"Value\": \"Unsafe act\"}, {\"Value\": \"Unsafe condition\"}, {\"Value\": \"Near miss\"}, {\"Value\": \"Good practice\"}]",
+    "EquipmentJson": "[{\"Value\": \"Forklift\"}, {\"Value\": \"Conveyor\"}, {\"Value\": \"Press\"}, {\"Value\": \"Crane\"}, {\"Value\": \"Ladder\"}, {\"Value\": \"Chemical storage\"}, {\"Value\": \"Other\"}]",
+    "AppRecordBaseUrl": "https://example.crm4.dynamics.com/main.aspx?appid=00000000-0000-0000-0000-000000000000"
+   }
+  },
+  "zava_safety_zava_reportobservation_vhcz1x": {
+   "isError": true,
+   "content": [
+    {
+     "type": "text",
+     "text": "Plugin Report observation failed with: CustomAPI parameter `$` failed with error Error: A type is required: Unsafe act, Unsafe condition, Near miss or Good practice."
+    }
+   ]
+  }
+ }
+}

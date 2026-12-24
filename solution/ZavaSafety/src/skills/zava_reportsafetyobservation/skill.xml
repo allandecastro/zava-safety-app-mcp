@@ -1,0 +1,39 @@
+<skill uniquename="zava_reportsafetyobservation">
+  <body># Report a safety observation
+
+Tool used (custom tool of the Zava Safety app MCP server):
+- **Prepare observation report**: the Power Fx function. Read only. Turns the user's words into a draft and shows the
+  Report observation card. The card writes the report itself, with the widget-only tool Report observation, when
+  the user presses Submit, so what is saved is always what the user saw in the form.
+
+## Steps
+
+1. Call **Prepare observation report** as soon as the user describes what happened, in the same turn. Pass what the
+   user said: Title (a short title, in the user's words), Description (what happened), SiteName ("Lyon",
+   "Rotterdam" or the full name), AreaName, ObservationType (Near miss, Unsafe act, Unsafe condition, Incident),
+   Equipment and EventDateTime (ISO date and time, UTC, when the user gave one). Use an empty string for anything
+   the user did not say. Do not ask questions first: the card shows what is missing.
+2. The card shows the draft, the missing fields and a Submit button. **When the card is shown, do not write your own
+   card, form, table or code block, and do not repeat the draft.** Add at most one short sentence, for example
+   "Check the report in the card and press Submit."
+3. If the user adds details in the chat, call Prepare observation report again with all the details.
+4. After the user submits, report the reference the card shows. If the user chose to hide their name, say that their
+   name is hidden from the report and that they will not see it in their list, so they should keep the reference.
+
+## Rules
+
+- **Never create, update or delete a safety observation with the generic tools** (Create Record, Edit Record, Save
+  Record or any other built-in tool). Only the card submits a report.
+- Type, event date and description are required: the card does not submit without them.
+- Never invent a site, an area, a type, a date or details the user did not give.
+- Never assess the risk of a new report: severity, likelihood and risk level are set when the site HSE coordinator
+  triages it.
+- Hiding the name hides it from the report; do not call it anonymous.
+- If the card cannot be shown, say so in one sentence and do not submit the report any other way.</body>
+  <description>Use when the user wants to report a hazard, a near miss, an unsafe act or an unsafe condition, says they saw something dangerous, or asks to log, record, declare or report a safety observation or an incident at a Zava site. Call Prepare observation report with what the user said; it shows the Report observation card where the user checks and submits the report. Never create a safety observation with the generic record tools.</description>
+  <iscustomizable>1</iscustomizable>
+  <ishidden>0</ishidden>
+  <ispersonal>1</ispersonal>
+  <name>Report a safety observation</name>
+  <origin>0</origin>
+</skill>

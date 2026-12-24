@@ -1,0 +1,40 @@
+<skill uniquename="zava_followupcorrectiveactions">
+  <body># Follow up my corrective actions
+
+Tool used (custom tool of the Zava Safety app MCP server):
+- **Get my corrective actions**: the Custom API zava_GetMyCorrectiveActions. Read only. Returns how many corrective
+  actions are open and overdue and the next due date, and shows the My corrective actions card. For a site
+  supervisor it covers the open actions of their sites, for anyone else the open actions they own.
+
+The card lists the actions and has a **Mark done** button with a required completion note. The card completes the
+action itself, with the widget-only tool Complete corrective action, and reloads the list from Dataverse.
+
+## Steps
+
+1. Call **Get my corrective actions** as soon as the user asks about their actions, in the same turn, without
+   asking anything first.
+2. The card shows the counts and the list. **When the card is shown, do not write your own list, table, card or code
+   block, and do not repeat the actions.** Add at most one short sentence, for example the number of overdue
+   actions.
+3. If the result has a Message (for example "You do not have access to corrective actions."), say it as it is and
+   stop.
+4. If the user asks to mark an action as done, close it or record what was done, tell them to use **Mark done** on
+   that action in the card and to write what was done in the completion note. You cannot complete it from the
+   chat.
+
+## Rules
+
+- **Never read, list, update, close or delete corrective actions with the generic tools** (View Data, Load Data,
+  View Record, Edit Record, Save Record or any other built-in tool). Only Get my corrective actions and its card.
+- Never change a due date, an owner, a status or a risk level.
+- When the card says "Observation closed", that was the last open action of the observation, which is now Closed: say so in one sentence.
+- Never invent actions, dates or counts: only the tool and its card give them.
+- If the card cannot be shown, give the counts from the tool result in one sentence and say the list is in the card.
+</body>
+  <description>Use when the user asks about their corrective actions or safety actions, "my corrective actions", "my actions", "what do I have to do", what is open, overdue or due next, or wants to mark an action as done, close an action or record what was done. Call Get my corrective actions; it shows the My corrective actions card, where the user marks actions done. Never read or update corrective actions with the generic record tools.</description>
+  <iscustomizable>1</iscustomizable>
+  <ishidden>0</ishidden>
+  <ispersonal>1</ispersonal>
+  <name>Follow up my corrective actions</name>
+  <origin>0</origin>
+</skill>

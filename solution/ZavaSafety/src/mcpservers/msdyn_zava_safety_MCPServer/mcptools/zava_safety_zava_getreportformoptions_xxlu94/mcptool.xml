@@ -1,0 +1,17 @@
+<mcptool name="zava_safety_zava_getreportformoptions_xxlu94">
+  <annotations>{"readOnlyHint":false,"destructiveHint":false,"idempotentHint":true,"openWorldHint":false}</annotations>
+  <backendtooltype>0</backendtooltype>
+  <customapiid>
+    <uniquename>zava_Getreportformoptions</uniquename>
+  </customapiid>
+  <description>Read only. Widget only: the sites the user can report on with their active areas, and the observation types and equipment, for the Report observation form.</description>
+  <httpmethod>1</httpmethod>
+  <inputschema>{"type":"object","properties":{}}</inputschema>
+  <iscustom>0</iscustom>
+  <iscustomizable>1</iscustomizable>
+  <Meta>{"customapi/uniquename":"zava_Getreportformoptions","customapi/id":"71ad8fc4-fefe-f111-a2cf-70a8a557972a","powerfx/fxexpressionid":"70ad8fc4-fefe-f111-a2cf-70a8a557972a","ui":{"visibility":["app"]}}</Meta>
+  <outputschema>{"type":"object","properties":{"SitesJson":{"type":"string","description":"SitesJson"},"TypesJson":{"type":"string","description":"TypesJson"},"EquipmentJson":{"type":"string","description":"EquipmentJson"},"AppRecordBaseUrl":{"type":"string","description":"AppRecordBaseUrl"}}}</outputschema>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+  <title>Get report form options</title>
+</mcptool>

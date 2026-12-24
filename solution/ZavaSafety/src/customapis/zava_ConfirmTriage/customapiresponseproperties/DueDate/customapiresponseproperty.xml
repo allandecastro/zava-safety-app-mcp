@@ -1,0 +1,11 @@
+<customapiresponseproperty uniquename="DueDate">
+  <description default="Due date of the corrective action. Unset for a duplicate.">
+    <label description="Due date of the corrective action. Unset for a duplicate." languagecode="1033" />
+  </description>
+  <displayname default="DueDate">
+    <label description="DueDate" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <name>DueDate</name>
+  <type>1</type>
+</customapiresponseproperty>

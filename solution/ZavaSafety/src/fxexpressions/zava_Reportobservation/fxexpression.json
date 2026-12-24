@@ -1,0 +1,12 @@
+{
+  "fxexpression": {
+    "@uniquename": "zava_Reportobservation",
+    "category": "0",
+    "context": "{\"Tables\":[\"zava_site\",\"zava_area\",\"zava_observation\"],\"CustomApis\":[],\"ConnectionReferences\":[],\"TabularConnectionReferences\":[],\"ActionConnectorConnectionReferences\":[]}",
+    "iscustomizable": "1",
+    "name": "Report observation",
+    "parameters": "{\"InputParameter\": [{\"name\": \"Title\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"Description\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"SiteId\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"AreaId\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"ObservationType\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"Equipment\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"EventDateTime\", \"type\": 1, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"HideName\", \"type\": 0, \"required\": true, \"entityLogicalName\": null}], \"OutputParameter\": [{\"name\": \"ObservationId\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"Reference\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"NameHidden\", \"type\": 0, \"required\": true, \"entityLogicalName\": null}]}",
+    "statecode": "0",
+    "statuscode": "1"
+  }
+}

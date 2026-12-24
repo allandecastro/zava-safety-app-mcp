@@ -1,0 +1,17 @@
+<mcptool name="zava_safety_zava_gettriagecarddetails_6lfhfr">
+  <annotations>{"readOnlyHint":false,"destructiveHint":false,"idempotentHint":true,"openWorldHint":false}</annotations>
+  <backendtooltype>0</backendtooltype>
+  <customapiid>
+    <uniquename>zava_Gettriagecarddetails</uniquename>
+  </customapiid>
+  <description>Read only. Widget only: the details shown by the triage card (observation fields, similar cases on the site, areas of the site, app link). Not for the chat.</description>
+  <httpmethod>1</httpmethod>
+  <inputschema>{"type":"object","properties":{"ObservationId":{"type":"string","description":"ObservationId"},"AreaId":{"type":"string","description":"AreaId"}},"required":["ObservationId","AreaId"]}</inputschema>
+  <iscustom>0</iscustom>
+  <iscustomizable>1</iscustomizable>
+  <Meta>{"customapi/uniquename":"zava_Gettriagecarddetails","customapi/id":"948ca644-fffe-f111-a2cd-000d3a470827","powerfx/fxexpressionid":"928ca644-fffe-f111-a2cd-000d3a470827","ui":{"visibility":["app"]}}</Meta>
+  <outputschema>{"type": "object", "properties": {"ObservationTitle": {"type": "string", "description": "ObservationTitle"}, "ObservationType": {"type": "string", "description": "ObservationType"}, "SiteName": {"type": "string", "description": "SiteName"}, "AreaName": {"type": "string", "description": "AreaName"}, "EquipmentName": {"type": "string", "description": "EquipmentName"}, "SimilarCasesJson": {"type": "string", "description": "SimilarCasesJson"}, "AreasJson": {"type": "string", "description": "AreasJson"}, "AppRecordBaseUrl": {"type": "string", "description": "AppRecordBaseUrl"}, "ObservationStatus": {"type": "string", "description": "ObservationStatus"}, "RiskLevel": {"type": "string", "description": "RiskLevel"}, "ActionDueDate": {"type": "string", "description": "ActionDueDate"}, "DuplicateOfTitle": {"type": "string", "description": "DuplicateOfTitle"}}}</outputschema>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+  <title>Get triage card details</title>
+</mcptool>

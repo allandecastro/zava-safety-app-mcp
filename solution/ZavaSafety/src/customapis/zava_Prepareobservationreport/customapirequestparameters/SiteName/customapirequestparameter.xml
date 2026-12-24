@@ -1,0 +1,12 @@
+<customapirequestparameter uniquename="SiteName">
+  <description default="SiteName">
+    <label description="SiteName" languagecode="1033" />
+  </description>
+  <displayname default="SiteName">
+    <label description="SiteName" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <isoptional>0</isoptional>
+  <name>SiteName</name>
+  <type>10</type>
+</customapirequestparameter>

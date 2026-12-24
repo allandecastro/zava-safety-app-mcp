@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{0b32de35-d29e-470e-895f-b9951cccf33d}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>0</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab id="7afa414a-a4b2-420f-ac38-11bfd97f38fd" name="tab_general" expanded="true" visible="true">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section id="39ee131a-d6f0-4209-a4e2-792e0481cd54" name="sec_entry" showlabel="true" visible="true" columns="11">
+                  <labels>
+                    <label description="Scale entry" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="138294db-6f2c-4565-a21d-2ddcae11d46b" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Name" languagecode="1033" />
+                        </labels>
+                        <control id="4910c821-f550-4839-8e13-6acb2b830a34" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="zava_name" disabled="false" isrequired="true" />
+                      </cell>
+                      <cell id="eb04b2a0-097c-4554-97c4-03271e2f5b9b" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Scale" languagecode="1033" />
+                        </labels>
+                        <control id="adf807b5-fea1-446e-9625-64bd438d6267" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="zava_scale" disabled="false" isrequired="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="f746af56-e4c7-4672-83cf-b30ee51a771f" showlabel="true" visible="true" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Value" languagecode="1033" />
+                        </labels>
+                        <control id="1b859a4e-44a9-49ed-8396-e2b8bebeaba8" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="zava_value" disabled="false" isrequired="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="e3e388c8-14ca-4241-8d38-88ca3425292f" showlabel="true" visible="true" colspan="2" rowspan="1">
+                        <labels>
+                          <label description="Definition" languagecode="1033" />
+                        </labels>
+                        <control id="c8ad29c1-28cc-4827-a870-00a654c8c5ef" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="zava_definition" disabled="false" isrequired="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{3d49364c-8c9f-4808-93b3-4975c80d43d0}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{44e32208-daa7-4faa-b24d-553768818b20}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{efc4b2e1-fb92-418f-82cf-734056fc13a7}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{0f1b8eee-1670-446d-9800-5d39fbfb6b8f}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{40a94c86-e202-4aa3-aef0-587822176765}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{0671374a-9694-4c4c-b190-4aeb6fc55f28}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{1a06b7c5-470b-4d43-9ebd-50782095ac9b}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{fa4fc1e3-4ada-4246-adbc-0fbc853d8154}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions FallbackForm="true" Order="0">
+        <Everyone />
+      </DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Risk scale entry" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="One value of the severity or likelihood scale and what it means." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

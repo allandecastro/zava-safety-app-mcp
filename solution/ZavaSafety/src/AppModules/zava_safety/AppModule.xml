@@ -1,0 +1,150 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<AppModule>
+  <UniqueName>zava_safety</UniqueName>
+  <IntroducedVersion>1.0</IntroducedVersion>
+  <WebResourceId>d924c88e-a0fd-f111-a2cd-000d3a470827</WebResourceId>
+  <OptimizedFor></OptimizedFor>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+  <FormFactor>1</FormFactor>
+  <ClientType>4</ClientType>
+  <NavigationType>0</NavigationType>
+  <AppModuleComponents>
+    <AppModuleComponent type="1" schemaName="environmentvariabledefinition" />
+    <AppModuleComponent type="1" schemaName="skill" />
+    <AppModuleComponent type="1" schemaName="zava_area" />
+    <AppModuleComponent type="1" schemaName="zava_correctiveaction" />
+    <AppModuleComponent type="1" schemaName="zava_observation" />
+    <AppModuleComponent type="1" schemaName="zava_riskmatrix" />
+    <AppModuleComponent type="1" schemaName="zava_riskscale" />
+    <AppModuleComponent type="1" schemaName="zava_site" />
+    <AppModuleComponent type="26" id="{10853d2a-dc08-42cd-9aff-1e0ce61356a0}" />
+    <AppModuleComponent type="26" id="{beddb66c-bdd9-483a-91a8-264b92dd50ad}" />
+    <AppModuleComponent type="26" id="{7c2180ee-ea29-5259-8f1c-2debe642f772}" />
+    <AppModuleComponent type="26" id="{d0ec8762-c4e2-5820-aed9-36f5b933bf96}" />
+    <AppModuleComponent type="26" id="{86ca47d7-5288-4f80-8703-3bb4ca0f57f0}" />
+    <AppModuleComponent type="26" id="{9f33500f-8c83-54e3-ae6e-416f9b02cd04}" />
+    <AppModuleComponent type="26" id="{d7095337-408f-5555-9d55-57096a9d7623}" />
+    <AppModuleComponent type="26" id="{a940009a-092d-5805-86ef-6c84b3e418df}" />
+    <AppModuleComponent type="26" id="{1b4ae394-2382-491d-95d9-803d6efea5a8}" />
+    <AppModuleComponent type="26" id="{a4fc9f3b-22ad-4e07-a402-9329fd33c170}" />
+    <AppModuleComponent type="26" id="{0999dc67-ccea-5f0a-85f5-a3fd92e29295}" />
+    <AppModuleComponent type="26" id="{9020502c-d910-4039-93cb-bea850750680}" />
+    <AppModuleComponent type="26" id="{0765b7e6-0770-4042-96a5-c1b20d934217}" />
+    <AppModuleComponent type="26" id="{edcdb1fc-085b-4425-9ac0-c83998e3e5ab}" />
+    <AppModuleComponent type="26" id="{e742af1d-7251-54ef-a39a-d08474c92b9f}" />
+    <AppModuleComponent type="26" id="{e1e7d996-ee7b-4f5b-bdca-e03afc715706}" />
+    <AppModuleComponent type="26" id="{64f6faf3-d4ef-41bd-ad15-e68c63fd172b}" />
+    <AppModuleComponent type="26" id="{b6863369-a2cc-4ce3-969e-eeb78fab355b}" />
+    <AppModuleComponent type="26" id="{cd27a52c-4598-4e4e-ace5-eef2537256e3}" />
+    <AppModuleComponent type="59" id="{8eb8c738-d4fe-f111-a2cd-000d3a470827}" />
+    <AppModuleComponent type="59" id="{ba0188d1-6dff-f111-a2cd-000d3a470827}" />
+    <AppModuleComponent type="59" id="{cd26023b-d4fe-f111-a2cf-70a8a557972a}" />
+    <AppModuleComponent type="59" id="{d026023b-d4fe-f111-a2cf-70a8a557972a}" />
+    <AppModuleComponent type="59" id="{e4e894d4-6dff-f111-a2cf-70a8a557972a}" />
+    <AppModuleComponent type="59" id="{5a1fae37-d4fe-f111-a2cf-7ced8d0d65e3}" />
+    <AppModuleComponent type="59" id="{aa5832dd-4ef3-530a-b60e-b59e13fa6f34}" />
+    <AppModuleComponent type="60" id="{6d03b84a-b4cc-4e3d-9199-001f413d1193}" />
+    <AppModuleComponent type="60" id="{31d54d08-6ca7-4435-8c38-15a69a6fb5d3}" />
+    <AppModuleComponent type="60" id="{caccb428-7af6-407f-827b-41e2740c46c1}" />
+    <AppModuleComponent type="60" id="{8127090f-0c1c-407f-93da-6142245c229e}" />
+    <AppModuleComponent type="60" id="{d54805f5-6dff-f111-a2cf-70a8a557972a}" />
+    <AppModuleComponent type="60" id="{db1be174-4f20-4d6a-9be7-b722a4ff34f0}" />
+    <AppModuleComponent type="60" id="{0b32de35-d29e-470e-895f-b9951cccf33d}" />
+    <AppModuleComponent type="60" id="{f67a503a-39bd-48a3-9d10-e4c392396b5f}" />
+    <AppModuleComponent type="62" schemaName="zava_safety" />
+  </AppModuleComponents>
+  <AppModuleRoleMaps>
+    <Role id="{627090ff-40a3-4053-8790-584edc5be201}" />
+    <Role id="{119f245c-3cc8-4b62-b31c-d1a046ced15d}" />
+    <Role id="{ed2dd213-9dfd-f111-a2cd-000d3a470827}" />
+    <Role id="{2dfa9519-9dfd-f111-a2cf-7ced8d0d65e3}" />
+    <Role id="{e1867617-9dfd-f111-a2cf-70a8a557972a}" />
+    <Role id="{21fa9519-9dfd-f111-a2cf-7ced8d0d65e3}" />
+  </AppModuleRoleMaps>
+  <LocalizedNames>
+    <LocalizedName description="Zava Safety" languagecode="1033" />
+  </LocalizedNames>
+  <Descriptions>
+    <Description description="Record safety observations and near misses, triage them with the Zava risk matrix and follow corrective actions." languagecode="1033" />
+  </Descriptions>
+  <appelements>
+    <appelement uniquename="zava_zava_safety_canvasappid_zava_safetydefaultcommandlibrary_46638">
+      <canvasappid>
+        <name>zava_safetydefaultcommandlibrary_46638</name>
+      </canvasappid>
+      <iscustomizable>1</iscustomizable>
+      <name>zava_zava_safety_canvasappid_zava_safetydefaultcommandlibrary_46638</name>
+    </appelement>
+    <appelement uniquename="zava_zava_safety_name_msdyn_zava_safety_MCPServer">
+      <iscustomizable>1</iscustomizable>
+      <name>Zava Safety MCP Server</name>
+      <objectid>
+        <name>msdyn_zava_safety_MCPServer</name>
+      </objectid>
+      <objectidtype>mcpserver</objectidtype>
+    </appelement>
+    <appelement uniquename="zava_zava_safety_uniquename_cr752_followupmycorrectiveactions-e38d9924">
+      <iscustomizable>1</iscustomizable>
+      <name>Follow up my corrective actions</name>
+      <objectid>
+        <uniquename>cr752_followupmycorrectiveactions-e38d9924</uniquename>
+      </objectid>
+      <objectidtype>skill</objectidtype>
+    </appelement>
+    <appelement uniquename="zava_zava_safety_uniquename_cr752_reportasafetyobservation-b65423af">
+      <iscustomizable>1</iscustomizable>
+      <name>Report a safety observation</name>
+      <objectid>
+        <uniquename>cr752_reportasafetyobservation-b65423af</uniquename>
+      </objectid>
+      <objectidtype>skill</objectidtype>
+    </appelement>
+    <appelement uniquename="zava_zava_safety_uniquename_cr752_triageasafetyobservation-0915ae3a">
+      <iscustomizable>1</iscustomizable>
+      <name>Triage a safety observation</name>
+      <objectid>
+        <uniquename>cr752_triageasafetyobservation-0915ae3a</uniquename>
+      </objectid>
+      <objectidtype>skill</objectidtype>
+    </appelement>
+  </appelements>
+  <appsettings>
+    <appsetting settingdefinitionid.uniquename="AllowNotificationsEarlyAccess">
+      <iscustomizable>1</iscustomizable>
+      <value>false</value>
+    </appsetting>
+    <appsetting settingdefinitionid.uniquename="AppChannel">
+      <iscustomizable>1</iscustomizable>
+      <value>1</value>
+    </appsetting>
+    <appsetting settingdefinitionid.uniquename="AppLandingPage">
+      <iscustomizable>1</iscustomizable>
+      <value>1</value>
+    </appsetting>
+    <appsetting settingdefinitionid.uniquename="FormFillBarUXEnabled">
+      <iscustomizable>1</iscustomizable>
+      <value>2</value>
+    </appsetting>
+    <appsetting settingdefinitionid.uniquename="HeaderAndNavigationRefresh">
+      <iscustomizable>1</iscustomizable>
+      <value>2</value>
+    </appsetting>
+    <appsetting settingdefinitionid.uniquename="m365copilotmodelappenabled">
+      <iscustomizable>1</iscustomizable>
+      <value>2</value>
+    </appsetting>
+    <appsetting settingdefinitionid.uniquename="msdyn_DefaultAgentEnvVarSchemaName">
+      <iscustomizable>1</iscustomizable>
+      <value>33fae257-5ffe-f111-a2cf-7ced8d0d65e3</value>
+    </appsetting>
+    <appsetting settingdefinitionid.uniquename="msdyn_TimelineModernization">
+      <iscustomizable>1</iscustomizable>
+      <value>true</value>
+    </appsetting>
+    <appsetting settingdefinitionid.uniquename="NewLookAlwaysOn">
+      <iscustomizable>1</iscustomizable>
+      <value>true</value>
+    </appsetting>
+  </appsettings>
+</AppModule>

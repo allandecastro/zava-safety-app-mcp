@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Role id="{e1867617-9dfd-f111-a2cf-70a8a557972a}" name="Zava HSE Coordinator" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <IsCustomizable>1</IsCustomizable>
+  <IsAutoAssigned>0</IsAutoAssigned>
+  <Description>Full access to observations and corrective actions of the business unit; reads reference tables. Users who get the business skill through this role also need the Skill Sharing Role.</Description>
+  <RolePrivileges>
+    <RolePrivilege name="prvAppendTozava_area" level="Global" />
+    <RolePrivilege name="prvAppendTozava_correctiveaction" level="Local" />
+    <RolePrivilege name="prvAppendTozava_observation" level="Local" />
+    <RolePrivilege name="prvAppendTozava_riskmatrix" level="Global" />
+    <RolePrivilege name="prvAppendTozava_riskscale" level="Global" />
+    <RolePrivilege name="prvAppendTozava_site" level="Global" />
+    <RolePrivilege name="prvAppendzava_correctiveaction" level="Local" />
+    <RolePrivilege name="prvAppendzava_observation" level="Local" />
+    <RolePrivilege name="prvAssignzava_correctiveaction" level="Local" />
+    <RolePrivilege name="prvAssignzava_observation" level="Local" />
+    <RolePrivilege name="prvCreateSharePointData" level="Global" />
+    <RolePrivilege name="prvCreatezava_correctiveaction" level="Local" />
+    <RolePrivilege name="prvCreatezava_observation" level="Local" />
+    <RolePrivilege name="prvDeletezava_correctiveaction" level="Local" />
+    <RolePrivilege name="prvDeletezava_observation" level="Local" />
+    <RolePrivilege name="prvReadCustomAPI" level="Global" />
+    <RolePrivilege name="prvReadSharePointData" level="Global" />
+    <RolePrivilege name="prvReadSharePointDocument" level="Global" />
+    <RolePrivilege name="prvReadzava_area" level="Global" />
+    <RolePrivilege name="prvReadzava_correctiveaction" level="Local" />
+    <RolePrivilege name="prvReadzava_observation" level="Local" />
+    <RolePrivilege name="prvReadzava_riskmatrix" level="Global" />
+    <RolePrivilege name="prvReadzava_riskscale" level="Global" />
+    <RolePrivilege name="prvReadzava_site" level="Global" />
+    <RolePrivilege name="prvSharezava_correctiveaction" level="Local" />
+    <RolePrivilege name="prvSharezava_observation" level="Local" />
+    <RolePrivilege name="prvWriteSharePointData" level="Global" />
+    <RolePrivilege name="prvWritezava_correctiveaction" level="Local" />
+    <RolePrivilege name="prvWritezava_observation" level="Local" />
+  </RolePrivileges>
+</Role>

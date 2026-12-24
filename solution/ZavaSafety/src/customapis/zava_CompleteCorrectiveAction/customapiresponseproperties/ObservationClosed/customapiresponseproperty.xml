@@ -1,0 +1,11 @@
+<customapiresponseproperty uniquename="ObservationClosed">
+  <description default="True when this completion closed the observation (its last Open action), else false.">
+    <label description="True when this completion closed the observation (its last Open action), else false." languagecode="1033" />
+  </description>
+  <displayname default="ObservationClosed">
+    <label description="ObservationClosed" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <name>ObservationClosed</name>
+  <type>0</type>
+</customapiresponseproperty>

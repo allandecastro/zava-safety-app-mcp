@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<visualization xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedqueryvisualizationid>{5A1FAE37-D4FE-F111-A2CF-7CED8D0D65E3}</savedqueryvisualizationid>
+  <datadescription>
+    <datadefinition>
+      <fetchcollection>
+        <fetch mapping="logical" aggregate="true">
+          <entity name="zava_correctiveaction">
+            <attribute alias="agg_open" name="zava_correctiveactionid" aggregate="count" />
+            <filter type="and">
+              <condition attribute="statecode" operator="eq" value="0" />
+              <condition attribute="zava_status" operator="eq" value="100000000" />
+            </filter>
+            <link-entity name="zava_observation" from="zava_observationid" to="zava_observation" link-type="inner" alias="obs">
+              <attribute alias="grp_site" name="zava_site" groupby="true" />
+            </link-entity>
+            <link-entity name="zava_correctiveaction" from="zava_correctiveactionid" to="zava_correctiveactionid" link-type="outer" alias="od">
+              <attribute alias="agg_overdue" name="zava_correctiveactionid" aggregate="countcolumn" />
+              <filter type="or">
+                <condition attribute="zava_duedate" operator="olderthan-x-days" value="1" />
+                <condition attribute="zava_duedate" operator="yesterday" />
+              </filter>
+            </link-entity>
+          </entity>
+        </fetch>
+      </fetchcollection>
+      <categorycollection>
+        <category alias="grp_site">
+          <measurecollection>
+            <measure alias="agg_open" />
+          </measurecollection>
+          <measurecollection>
+            <measure alias="agg_overdue" />
+          </measurecollection>
+        </category>
+      </categorycollection>
+    </datadefinition>
+  </datadescription>
+  <presentationdescription>
+    <Chart Palette="None" PaletteCustomColors="#0E6B5C; #C50F1F" CustomColorOverride="true">
+      <Series>
+        <Series ChartType="Column" IsValueShownAsLabel="True" LabelFormat="#,0" LabelForeColor="#424242" Color="#0E6B5C" LegendText="Open" IsVisibleInLegend="True" />
+        <Series ChartType="Column" IsValueShownAsLabel="True" LabelFormat="#,0" LabelForeColor="#424242" Color="#C50F1F" LegendText="Overdue" IsVisibleInLegend="True" />
+      </Series>
+      <ChartAreas>
+        <ChartArea BackColor="White">
+          <AxisY LineColor="#E0E0E0" Title="Corrective actions" TitleForeColor="#424242">
+            <MajorGrid Enabled="True" LineColor="#E0E0E0" />
+            <MajorTickMark Enabled="False" />
+            <LabelStyle ForeColor="#424242" Format="#,0" />
+          </AxisY>
+          <AxisX LineColor="#E0E0E0" Title="Site" TitleForeColor="#424242">
+            <MajorGrid Enabled="False" />
+            <MajorTickMark Enabled="False" />
+            <LabelStyle ForeColor="#424242" />
+          </AxisX>
+        </ChartArea>
+      </ChartAreas>
+      <Legends>
+        <Legend Enabled="True" />
+      </Legends>
+    </Chart>
+  </presentationdescription>
+  <isdefault>0</isdefault>
+  <LocalizedNames>
+    <LocalizedName description="Open corrective actions by site" languagecode="1033" />
+  </LocalizedNames>
+  <Descriptions>
+    <Description description="Open corrective actions per site (site of the observation), with the overdue ones beside them." languagecode="1033" />
+  </Descriptions>
+  <IsCustomizable>1</IsCustomizable>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <CanBeDeleted>1</CanBeDeleted>
+</visualization>

@@ -1,0 +1,11 @@
+<customapiresponseproperty uniquename="CompletedOn">
+  <description default="Date and time (UTC) the action was completed, as written on it.">
+    <label description="Date and time (UTC) the action was completed, as written on it." languagecode="1033" />
+  </description>
+  <displayname default="CompletedOn">
+    <label description="CompletedOn" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <name>CompletedOn</name>
+  <type>1</type>
+</customapiresponseproperty>

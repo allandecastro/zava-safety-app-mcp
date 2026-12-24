@@ -1,0 +1,21 @@
+<customapi uniquename="zava_Prepareobservationreport">
+  <allowedcustomprocessingsteptype>1</allowedcustomprocessingsteptype>
+  <bindingtype>0</bindingtype>
+  <description default="Read only. Prepares a Zava safety observation report from the user's words and shows the Report observation card, where the user checks, completes and submits it. Pass what the user said; empty string for anything unknown. Returns the draft matched to the site and area, MissingFields and Ready.">
+    <label description="Read only. Prepares a Zava safety observation report from the user's words and shows the Report observation card, where the user checks, completes and submits it. Pass what the user said; empty string for anything unknown. Returns the draft matched to the site and area, MissingFields and Ready." languagecode="1033" />
+  </description>
+  <displayname default="Prepare observation report">
+    <label description="Prepare observation report" languagecode="1033" />
+  </displayname>
+  <fxexpressionid>
+    <uniquename>zava_Prepareobservationreport</uniquename>
+  </fxexpressionid>
+  <iscustomizable>1</iscustomizable>
+  <isfunction>0</isfunction>
+  <isprivate>0</isprivate>
+  <name>Prepare observation report</name>
+  <plugintypeid>
+    <plugintypeexportkey>462b3e8f-beb4-4981-9b87-a60c2162a9f7</plugintypeexportkey>
+  </plugintypeid>
+  <workflowsdkstepenabled>0</workflowsdkstepenabled>
+</customapi>

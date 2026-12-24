@@ -1,0 +1,361 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ImportExportXml version="9.2.26122.131" SolutionPackageVersion="9.2" languagecode="1033" generatedBy="CrmLive" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" OrganizationVersion="9.2.26122.131" OrganizationSchemaType="Standard" CRMServerServiceabilityVersion="9.2.26122.00131">
+  <SolutionManifest>
+    <UniqueName>ZavaSafety</UniqueName>
+    <LocalizedNames>
+      <LocalizedName description="Zava Safety" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="Zava Safety PoC: model-driven safety app in Microsoft 365 Copilot." languagecode="1033" />
+    </Descriptions>
+    <Version>1.0.0.0</Version>
+    <Managed>0</Managed>
+    <Publisher>
+      <UniqueName>Zava</UniqueName>
+      <LocalizedNames>
+        <LocalizedName description="Zava" languagecode="1033" />
+      </LocalizedNames>
+      <Descriptions>
+        <Description description="Publisher of the Zava Safety PoC (fictitious company)." languagecode="1033" />
+      </Descriptions>
+      <EMailAddress xsi:nil="true"></EMailAddress>
+      <SupportingWebsiteUrl xsi:nil="true"></SupportingWebsiteUrl>
+      <CustomizationPrefix>zava</CustomizationPrefix>
+      <CustomizationOptionValuePrefix>10000</CustomizationOptionValuePrefix>
+      <Addresses>
+        <Address>
+          <AddressNumber>1</AddressNumber>
+          <AddressTypeCode>1</AddressTypeCode>
+          <City xsi:nil="true"></City>
+          <County xsi:nil="true"></County>
+          <Country xsi:nil="true"></Country>
+          <Fax xsi:nil="true"></Fax>
+          <FreightTermsCode xsi:nil="true"></FreightTermsCode>
+          <ImportSequenceNumber xsi:nil="true"></ImportSequenceNumber>
+          <Latitude xsi:nil="true"></Latitude>
+          <Line1 xsi:nil="true"></Line1>
+          <Line2 xsi:nil="true"></Line2>
+          <Line3 xsi:nil="true"></Line3>
+          <Longitude xsi:nil="true"></Longitude>
+          <Name xsi:nil="true"></Name>
+          <PostalCode xsi:nil="true"></PostalCode>
+          <PostOfficeBox xsi:nil="true"></PostOfficeBox>
+          <PrimaryContactName xsi:nil="true"></PrimaryContactName>
+          <ShippingMethodCode>1</ShippingMethodCode>
+          <StateOrProvince xsi:nil="true"></StateOrProvince>
+          <Telephone1 xsi:nil="true"></Telephone1>
+          <Telephone2 xsi:nil="true"></Telephone2>
+          <Telephone3 xsi:nil="true"></Telephone3>
+          <TimeZoneRuleVersionNumber xsi:nil="true"></TimeZoneRuleVersionNumber>
+          <UPSZone xsi:nil="true"></UPSZone>
+          <UTCOffset xsi:nil="true"></UTCOffset>
+          <UTCConversionTimeZoneCode xsi:nil="true"></UTCConversionTimeZoneCode>
+        </Address>
+        <Address>
+          <AddressNumber>2</AddressNumber>
+          <AddressTypeCode>1</AddressTypeCode>
+          <City xsi:nil="true"></City>
+          <County xsi:nil="true"></County>
+          <Country xsi:nil="true"></Country>
+          <Fax xsi:nil="true"></Fax>
+          <FreightTermsCode xsi:nil="true"></FreightTermsCode>
+          <ImportSequenceNumber xsi:nil="true"></ImportSequenceNumber>
+          <Latitude xsi:nil="true"></Latitude>
+          <Line1 xsi:nil="true"></Line1>
+          <Line2 xsi:nil="true"></Line2>
+          <Line3 xsi:nil="true"></Line3>
+          <Longitude xsi:nil="true"></Longitude>
+          <Name xsi:nil="true"></Name>
+          <PostalCode xsi:nil="true"></PostalCode>
+          <PostOfficeBox xsi:nil="true"></PostOfficeBox>
+          <PrimaryContactName xsi:nil="true"></PrimaryContactName>
+          <ShippingMethodCode>1</ShippingMethodCode>
+          <StateOrProvince xsi:nil="true"></StateOrProvince>
+          <Telephone1 xsi:nil="true"></Telephone1>
+          <Telephone2 xsi:nil="true"></Telephone2>
+          <Telephone3 xsi:nil="true"></Telephone3>
+          <TimeZoneRuleVersionNumber xsi:nil="true"></TimeZoneRuleVersionNumber>
+          <UPSZone xsi:nil="true"></UPSZone>
+          <UTCOffset xsi:nil="true"></UTCOffset>
+          <UTCConversionTimeZoneCode xsi:nil="true"></UTCConversionTimeZoneCode>
+        </Address>
+      </Addresses>
+    </Publisher>
+    <RootComponents>
+      <RootComponent type="1" schemaName="systemuser" behavior="1" />
+      <RootComponent type="1" schemaName="zava_area" behavior="0" />
+      <RootComponent type="1" schemaName="zava_correctiveaction" behavior="0" />
+      <RootComponent type="1" schemaName="zava_observation" behavior="0" />
+      <RootComponent type="1" schemaName="zava_riskmatrix" behavior="0" />
+      <RootComponent type="1" schemaName="zava_riskscale" behavior="0" />
+      <RootComponent type="1" schemaName="zava_site" behavior="0" />
+      <RootComponent type="20" id="{21fa9519-9dfd-f111-a2cf-7ced8d0d65e3}" behavior="0" />
+      <RootComponent type="20" id="{2dfa9519-9dfd-f111-a2cf-7ced8d0d65e3}" behavior="0" />
+      <RootComponent type="20" id="{e1867617-9dfd-f111-a2cf-70a8a557972a}" behavior="0" />
+      <RootComponent type="20" id="{ed2dd213-9dfd-f111-a2cd-000d3a470827}" behavior="0" />
+      <RootComponent type="29" id="{117020ae-36fe-f111-a2cf-70a8a557972a}" behavior="0" />
+      <RootComponent type="29" id="{380a15b3-36fe-f111-a2cd-000d3a470827}" behavior="0" />
+      <RootComponent type="29" id="{f3b87bd0-82ff-f111-a2cf-70a8a557972a}" behavior="0" />
+      <RootComponent type="300" schemaName="zava_safetydefaultcommandlibrary_46638" behavior="0" />
+      <RootComponent type="401" id="{5c4ba48e-bd77-495a-a655-cf745715f618}" behavior="0" />
+      <RootComponent type="401" id="{915c5468-efe5-483d-b655-af68387715f7}" behavior="0" />
+      <RootComponent type="60" id="{d54805f5-6dff-f111-a2cf-70a8a557972a}" behavior="0" />
+      <RootComponent type="60" id="{db1be174-4f20-4d6a-9be7-b722a4ff34f0}" behavior="0" />
+      <RootComponent type="61" schemaName="zava_/icons/icon-area.svg" behavior="0" />
+      <RootComponent type="61" schemaName="zava_/icons/icon-corrective-action.svg" behavior="0" />
+      <RootComponent type="61" schemaName="zava_/icons/icon-observation.svg" behavior="0" />
+      <RootComponent type="61" schemaName="zava_/icons/icon-risk-matrix.svg" behavior="0" />
+      <RootComponent type="61" schemaName="zava_/icons/icon-risk-scale.svg" behavior="0" />
+      <RootComponent type="61" schemaName="zava_/icons/icon-site.svg" behavior="0" />
+      <RootComponent type="61" schemaName="zava_/icons/icon-triage-copilot.svg" behavior="0" />
+      <RootComponent type="61" schemaName="zava_/icons/zava-safety-header-logo.svg" behavior="0" />
+      <RootComponent type="61" schemaName="zava_/icons/zava-safety-logo.svg" behavior="0" />
+      <RootComponent type="61" schemaName="zava_/js/copilot.js" behavior="0" />
+      <RootComponent type="61" schemaName="zava_/theme/zava-theme.xml" behavior="0" />
+      <RootComponent type="62" schemaName="zava_safety" behavior="0" />
+      <RootComponent type="80" schemaName="zava_safety" behavior="0" />
+      <RootComponent type="9" schemaName="zava_risklevel" behavior="0" />
+      <RootComponent type="91" id="{78986358-27fe-f111-a2cd-000d3a470827}" schemaName="Zava.Safety.Plugins, Version=1.0.9854.22179, Culture=neutral, PublicKeyToken=null" behavior="0" />
+      <RootComponent type="92" id="{06868c3b-ee33-41a1-8015-d699562bd587}" behavior="0" />
+      <RootComponent type="92" id="{070b6b72-a8ae-44b5-a89c-c156968b242a}" behavior="0" />
+      <RootComponent type="92" id="{30026aa2-39cc-479b-8954-774047c1fb1d}" behavior="0" />
+      <RootComponent type="92" id="{590a7d2b-474c-432f-917b-ad4d539adc02}" behavior="0" />
+      <RootComponent type="92" id="{8b81b73e-b51f-49b5-91ee-400d601a1fef}" behavior="0" />
+      <RootComponent type="92" id="{9c49a63e-30b7-4a0b-b586-8838cfa0b84a}" behavior="0" />
+      <RootComponent type="92" id="{b2630b01-081c-44af-a295-6f2532f33fe6}" behavior="0" />
+      <RootComponent type="92" id="{d32fd362-6943-460a-b882-0802f250d94f}" behavior="0" />
+      <RootComponent type="92" id="{ef3bafd0-ae65-42ef-8fa2-4c976babc6c0}" behavior="0" />
+      <RootComponent type="92" id="{f59a5fff-5b49-4660-9f92-3cde61f782cd}" behavior="0" />
+      <RootComponent type="92" id="{fc3ca726-23a3-4f1b-94f9-0227eaf905fc}" behavior="0" />
+      <RootComponent type="92" id="{ff7fd420-5ec7-40fe-8650-dc049a10f5fa}" behavior="0" />
+    </RootComponents>
+    <MissingDependencies>
+      <MissingDependency>
+        <Required type="1" schemaName="environmentvariabledefinition" displayName="Environment Variable Definition" solution="EnvironmentVariables (1.0.2406.4)">
+          <package appName="EnvironmentVariables" version="1.0.2406.4">EnvironmentVariablesSolutionAnchor (1.0.2406.4)</package>
+        </Required>
+        <Dependent type="80" schemaName="zava_safety" displayName="Zava Safety" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="environmentvariabledefinition" displayName="Environment Variable Definition" solution="EnvironmentVariables (1.0.2406.4)">
+          <package appName="EnvironmentVariables" version="1.0.2406.4">EnvironmentVariablesSolutionAnchor (1.0.2406.4)</package>
+        </Required>
+        <Dependent type="fxexpression" displayName="zava_Getreportformoptions" id.uniquename="zava_Getreportformoptions" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="environmentvariabledefinition" displayName="Environment Variable Definition" solution="EnvironmentVariables (1.0.2406.4)">
+          <package appName="EnvironmentVariables" version="1.0.2406.4">EnvironmentVariablesSolutionAnchor (1.0.2406.4)</package>
+        </Required>
+        <Dependent type="fxexpression" displayName="zava_Gettriagecarddetails" id.uniquename="zava_Gettriagecarddetails" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="environmentvariablevalue" displayName="Environment Variable Value" solution="EnvironmentVariables (1.0.2406.4)">
+          <package appName="EnvironmentVariables" version="1.0.2406.4">EnvironmentVariablesSolutionAnchor (1.0.2406.4)</package>
+        </Required>
+        <Dependent type="fxexpression" displayName="zava_Getreportformoptions" id.uniquename="zava_Getreportformoptions" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="environmentvariablevalue" displayName="Environment Variable Value" solution="EnvironmentVariables (1.0.2406.4)">
+          <package appName="EnvironmentVariables" version="1.0.2406.4">EnvironmentVariablesSolutionAnchor (1.0.2406.4)</package>
+        </Required>
+        <Dependent type="fxexpression" displayName="zava_Gettriagecarddetails" id.uniquename="zava_Gettriagecarddetails" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="skill" displayName="Business Skill" solution="msdyn_PowerAIExtensionsBase (1.1.3639.1)">
+          <package appName="PowerAIExtensions Package" version="1.1.3639.1">PowerAIExtensions_Anchor (1.1.3639.1)</package>
+        </Required>
+        <Dependent type="80" schemaName="zava_safety" displayName="Zava Safety" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="systemuser" displayName="SystemUser" parentSchemaName="" solution="msdyn_PowerAdminSettingsEmail (2.2.3587.1)" />
+        <Dependent type="1" schemaName="systemuser" displayName="SystemUser" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="defaultvalue" displayName="Default Value" parentSchemaName="environmentvariabledefinition" parentDisplayName="Environment Variable Definition" solution="EnvironmentVariables (1.0.2406.4)">
+          <package appName="EnvironmentVariables" version="1.0.2406.4">EnvironmentVariablesSolutionAnchor (1.0.2406.4)</package>
+        </Required>
+        <Dependent type="fxexpression" displayName="zava_Getreportformoptions" id.uniquename="zava_Getreportformoptions" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="defaultvalue" displayName="Default Value" parentSchemaName="environmentvariabledefinition" parentDisplayName="Environment Variable Definition" solution="EnvironmentVariables (1.0.2406.4)">
+          <package appName="EnvironmentVariables" version="1.0.2406.4">EnvironmentVariablesSolutionAnchor (1.0.2406.4)</package>
+        </Required>
+        <Dependent type="fxexpression" displayName="zava_Gettriagecarddetails" id.uniquename="zava_Gettriagecarddetails" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="environmentvariabledefinitionid" displayName="Environment Variable Definition" parentSchemaName="environmentvariablevalue" parentDisplayName="Environment Variable Value" solution="EnvironmentVariables (1.0.2406.4)">
+          <package appName="EnvironmentVariables" version="1.0.2406.4">EnvironmentVariablesSolutionAnchor (1.0.2406.4)</package>
+        </Required>
+        <Dependent type="fxexpression" displayName="zava_Getreportformoptions" id.uniquename="zava_Getreportformoptions" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="environmentvariabledefinitionid" displayName="Environment Variable Definition" parentSchemaName="environmentvariablevalue" parentDisplayName="Environment Variable Value" solution="EnvironmentVariables (1.0.2406.4)">
+          <package appName="EnvironmentVariables" version="1.0.2406.4">EnvironmentVariablesSolutionAnchor (1.0.2406.4)</package>
+        </Required>
+        <Dependent type="fxexpression" displayName="zava_Gettriagecarddetails" id.uniquename="zava_Gettriagecarddetails" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="schemaname" displayName="Schema Name" parentSchemaName="environmentvariabledefinition" parentDisplayName="Environment Variable Definition" solution="EnvironmentVariables (1.0.2406.4)">
+          <package appName="EnvironmentVariables" version="1.0.2406.4">EnvironmentVariablesSolutionAnchor (1.0.2406.4)</package>
+        </Required>
+        <Dependent type="fxexpression" displayName="zava_Getreportformoptions" id.uniquename="zava_Getreportformoptions" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="schemaname" displayName="Schema Name" parentSchemaName="environmentvariabledefinition" parentDisplayName="Environment Variable Definition" solution="EnvironmentVariables (1.0.2406.4)">
+          <package appName="EnvironmentVariables" version="1.0.2406.4">EnvironmentVariablesSolutionAnchor (1.0.2406.4)</package>
+        </Required>
+        <Dependent type="fxexpression" displayName="zava_Gettriagecarddetails" id.uniquename="zava_Gettriagecarddetails" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="value" displayName="Value" parentSchemaName="environmentvariablevalue" parentDisplayName="Environment Variable Value" solution="EnvironmentVariables (1.0.2406.4)">
+          <package appName="EnvironmentVariables" version="1.0.2406.4">EnvironmentVariablesSolutionAnchor (1.0.2406.4)</package>
+        </Required>
+        <Dependent type="fxexpression" displayName="zava_Getreportformoptions" id.uniquename="zava_Getreportformoptions" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="2" schemaName="value" displayName="Value" parentSchemaName="environmentvariablevalue" parentDisplayName="Environment Variable Value" solution="EnvironmentVariables (1.0.2406.4)">
+          <package appName="EnvironmentVariables" version="1.0.2406.4">EnvironmentVariablesSolutionAnchor (1.0.2406.4)</package>
+        </Required>
+        <Dependent type="fxexpression" displayName="zava_Gettriagecarddetails" id.uniquename="zava_Gettriagecarddetails" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="66" schemaName="Microsoft.PowerApps.PowerAppsOneGrid" displayName="Microsoft.PowerApps.PowerAppsOneGrid" solution="BaseCustomControlsCore (9.0.2612.2003)" />
+        <Dependent type="60" displayName="Observation" parentDisplayName="Safety observation" id="{8127090f-0c1c-407f-93da-6142245c229e}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="66" schemaName="Microsoft.PowerApps.PowerAppsOneGrid" displayName="Microsoft.PowerApps.PowerAppsOneGrid" solution="BaseCustomControlsCore (9.0.2612.2003)" />
+        <Dependent type="68" id="{0d84132b-0b8b-465f-8b02-5b05b84fcc97}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="66" schemaName="Microsoft.PowerApps.PowerAppsOneGrid" displayName="Microsoft.PowerApps.PowerAppsOneGrid" solution="BaseCustomControlsCore (9.0.2612.2003)" />
+        <Dependent type="68" id="{147f3315-6f56-4448-88e5-cc32fd56ac85}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="66" schemaName="Microsoft.PowerApps.PowerAppsOneGrid" displayName="Microsoft.PowerApps.PowerAppsOneGrid" solution="BaseCustomControlsCore (9.0.2612.2003)" />
+        <Dependent type="68" id="{3ad48d84-817f-4ad0-a70d-c56d6e061408}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="66" schemaName="Microsoft.PowerApps.PowerAppsOneGrid" displayName="Microsoft.PowerApps.PowerAppsOneGrid" solution="BaseCustomControlsCore (9.0.2612.2003)" />
+        <Dependent type="68" id="{80dc35ac-5b0f-4a28-b915-5096c36f98b7}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="66" schemaName="Microsoft.PowerApps.PowerAppsOneGrid" displayName="Microsoft.PowerApps.PowerAppsOneGrid" solution="BaseCustomControlsCore (9.0.2612.2003)" />
+        <Dependent type="68" id="{93deb377-6cfa-431f-a0b4-87453bd673ad}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="66" schemaName="Microsoft.PowerApps.PowerAppsOneGrid" displayName="Microsoft.PowerApps.PowerAppsOneGrid" solution="BaseCustomControlsCore (9.0.2612.2003)" />
+        <Dependent type="68" id="{d0c1e65f-1d79-421e-9dc5-c8cf5232bb12}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="66" schemaName="MscrmControls.FieldControls.ToggleControl" displayName="MscrmControls.FieldControls.ToggleControl" solution="BaseCustomControlsCore (9.0.2612.2003)" />
+        <Dependent type="60" displayName="Observation" parentDisplayName="Safety observation" id="{8127090f-0c1c-407f-93da-6142245c229e}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="66" schemaName="MscrmControls.OptionSet.OptionSetControl" displayName="MscrmControls.OptionSet.OptionSetControl" solution="CustomControlsCore (9.2.26122.00131)" />
+        <Dependent type="60" displayName="Corrective action" parentDisplayName="Corrective action" id="{caccb428-7af6-407f-827b-41e2740c46c1}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="90" schemaName="Microsoft.PowerFx.Evaluator, Microsoft.PowerFx.PlexPlugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35" displayName="Microsoft.PowerFx.Evaluator" solution="msft_PowerfxRuleSolution (1.0.3464.116)" id="{462b3e8f-beb4-4981-9b87-a60c2162a9f7}">
+          <package appName="PowerfxRuleApp Package" version="1.0.3464.116">PowerfxRuleApp_Anchor (1.0.3464.116)</package>
+        </Required>
+        <Dependent type="CustomAPI" displayName="zava_Getreportformoptions" id.uniquename="zava_Getreportformoptions" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="90" schemaName="Microsoft.PowerFx.Evaluator, Microsoft.PowerFx.PlexPlugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35" displayName="Microsoft.PowerFx.Evaluator" solution="msft_PowerfxRuleSolution (1.0.3464.116)" id="{462b3e8f-beb4-4981-9b87-a60c2162a9f7}">
+          <package appName="PowerfxRuleApp Package" version="1.0.3464.116">PowerfxRuleApp_Anchor (1.0.3464.116)</package>
+        </Required>
+        <Dependent type="CustomAPI" displayName="zava_Gettriagecarddetails" id.uniquename="zava_Gettriagecarddetails" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="90" schemaName="Microsoft.PowerFx.Evaluator, Microsoft.PowerFx.PlexPlugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35" displayName="Microsoft.PowerFx.Evaluator" solution="msft_PowerfxRuleSolution (1.0.3464.116)" id="{462b3e8f-beb4-4981-9b87-a60c2162a9f7}">
+          <package appName="PowerfxRuleApp Package" version="1.0.3464.116">PowerfxRuleApp_Anchor (1.0.3464.116)</package>
+        </Required>
+        <Dependent type="CustomAPI" displayName="zava_Prepareobservationreport" id.uniquename="zava_Prepareobservationreport" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="90" schemaName="Microsoft.PowerFx.Evaluator, Microsoft.PowerFx.PlexPlugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35" displayName="Microsoft.PowerFx.Evaluator" solution="msft_PowerfxRuleSolution (1.0.3464.116)" id="{462b3e8f-beb4-4981-9b87-a60c2162a9f7}">
+          <package appName="PowerfxRuleApp Package" version="1.0.3464.116">PowerfxRuleApp_Anchor (1.0.3464.116)</package>
+        </Required>
+        <Dependent type="CustomAPI" displayName="zava_PrepareTriageProposal" id.uniquename="zava_PrepareTriageProposal" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="90" schemaName="Microsoft.PowerFx.Evaluator, Microsoft.PowerFx.PlexPlugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35" displayName="Microsoft.PowerFx.Evaluator" solution="msft_PowerfxRuleSolution (1.0.3464.116)" id="{462b3e8f-beb4-4981-9b87-a60c2162a9f7}">
+          <package appName="PowerfxRuleApp Package" version="1.0.3464.116">PowerfxRuleApp_Anchor (1.0.3464.116)</package>
+        </Required>
+        <Dependent type="CustomAPI" displayName="zava_Reportobservation" id.uniquename="zava_Reportobservation" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="CustomAPI" displayName="msdyn_PrettyPredict" solution="msdyn_AISolution (202608.1.4.1)" id.uniquename="msdyn_PrettyPredict">
+          <package appName="PowerAI" version="202608.1.4.1">msdyn_AISolutionAnchor (202608.1.4.1)</package>
+        </Required>
+        <Dependent type="MCPTool" displayName="mcpserverid.name=msdyn_zava_safety_MCPServer,name=zava_safety_propose_severity_and_likelihood" id.mcpserverid.name="msdyn_zava_safety_MCPServer" id.name="zava_safety_propose_severity_and_likelihood" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="SettingDefinition" displayName="AllowNotificationsEarlyAccess" solution="AppNotifications (10.0.0.17)" id.uniquename="AllowNotificationsEarlyAccess">
+          <package appName="PowerAppsUnifiedClientExtensionApp Package" version="1.0.0.103">PowerAppsUnifiedClientExtensionApp_Anchor (1.0.0.103)</package>
+        </Required>
+        <Dependent type="AppSetting" displayName="parentappmoduleid.uniquename=zava_safety,settingdefinitionid.uniquename=AllowNotificationsEarlyAccess" id.parentappmoduleid.uniquename="zava_safety" id.settingdefinitionid.uniquename="AllowNotificationsEarlyAccess" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="SettingDefinition" displayName="AppChannel" solution="msdyn_AppFrameworkInfraExtensions (1.0.0.28)" id.uniquename="AppChannel">
+          <package appName="PowerAppsAppFramework Package" version="1.0.0.30">PowerAppsAppFramework_Anchor (1.0.0.30)</package>
+        </Required>
+        <Dependent type="AppSetting" displayName="parentappmoduleid.uniquename=zava_safety,settingdefinitionid.uniquename=AppChannel" id.parentappmoduleid.uniquename="zava_safety" id.settingdefinitionid.uniquename="AppChannel" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="SettingDefinition" displayName="AppLandingPage" solution="msdyn_M365CopilotAppInfraSettings (9.2.0.9)" id.uniquename="AppLandingPage">
+          <package appName="PowerAppsAppCopilotApp Package" version="9.2.0.9">msdyn_M365CopilotAppInfraSettings (9.2.0.9)</package>
+        </Required>
+        <Dependent type="AppSetting" displayName="parentappmoduleid.uniquename=zava_safety,settingdefinitionid.uniquename=AppLandingPage" id.parentappmoduleid.uniquename="zava_safety" id.settingdefinitionid.uniquename="AppLandingPage" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="SettingDefinition" displayName="CustomThemeDefinition" solution="msdyn_PowerAppsThemingSettings (1.0.0.13)" id.uniquename="CustomThemeDefinition">
+          <package appName="PowerAppsThemingApp Package" version="1.0.0.12">PowerAppsThemingApp_Anchor (1.0.0.12)</package>
+        </Required>
+        <Dependent type="OrganizationSetting" displayName="CustomThemeDefinition" id.settingdefinitionid.uniquename="CustomThemeDefinition" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="SettingDefinition" displayName="CustomThemeDefinition" solution="msdyn_PowerAppsThemingSettings (1.0.0.13)" id.uniquename="CustomThemeDefinition">
+          <package appName="PowerAppsThemingApp Package" version="1.0.0.12">PowerAppsThemingApp_Anchor (1.0.0.12)</package>
+        </Required>
+        <Dependent type="SettingDefinition" displayName="CustomThemeDefinition" id.uniquename="CustomThemeDefinition" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="SettingDefinition" displayName="FormFillBarUXEnabled" solution="msdyn_FormsInfraSettings (1.0.0.9)" id.uniquename="FormFillBarUXEnabled">
+          <package appName="PowerAppsFormsApp Package" version="1.0.0.5">msdyn_FormsInsightSettings (1.0.0.5)</package>
+        </Required>
+        <Dependent type="AppSetting" displayName="parentappmoduleid.uniquename=zava_safety,settingdefinitionid.uniquename=FormFillBarUXEnabled" id.parentappmoduleid.uniquename="zava_safety" id.settingdefinitionid.uniquename="FormFillBarUXEnabled" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="SettingDefinition" displayName="HeaderAndNavigationRefresh" solution="msdyn_AppFrameworkInfraExtensions (1.0.0.28)" id.uniquename="HeaderAndNavigationRefresh">
+          <package appName="PowerAppsAppFramework Package" version="1.0.0.30">PowerAppsAppFramework_Anchor (1.0.0.30)</package>
+        </Required>
+        <Dependent type="AppSetting" displayName="parentappmoduleid.uniquename=zava_safety,settingdefinitionid.uniquename=HeaderAndNavigationRefresh" id.parentappmoduleid.uniquename="zava_safety" id.settingdefinitionid.uniquename="HeaderAndNavigationRefresh" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="SettingDefinition" displayName="m365copilotmodelappenabled" solution="msdyn_M365CopilotAppInfraSettings (9.2.0.9)" id.uniquename="m365copilotmodelappenabled">
+          <package appName="PowerAppsAppCopilotApp Package" version="9.2.0.9">msdyn_M365CopilotAppInfraSettings (9.2.0.9)</package>
+        </Required>
+        <Dependent type="AppSetting" displayName="parentappmoduleid.uniquename=zava_safety,settingdefinitionid.uniquename=m365copilotmodelappenabled" id.parentappmoduleid.uniquename="zava_safety" id.settingdefinitionid.uniquename="m365copilotmodelappenabled" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="SettingDefinition" displayName="msdyn_DefaultAgentEnvVarSchemaName" solution="msdyn_M365CopilotAppInfraSettings (9.2.0.9)" id.uniquename="msdyn_DefaultAgentEnvVarSchemaName">
+          <package appName="PowerAppsAppCopilotApp Package" version="9.2.0.9">msdyn_M365CopilotAppInfraSettings (9.2.0.9)</package>
+        </Required>
+        <Dependent type="AppSetting" displayName="parentappmoduleid.uniquename=zava_safety,settingdefinitionid.uniquename=msdyn_DefaultAgentEnvVarSchemaName" id.parentappmoduleid.uniquename="zava_safety" id.settingdefinitionid.uniquename="msdyn_DefaultAgentEnvVarSchemaName" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="SettingDefinition" displayName="msdyn_TimelineModernization" solution="msdyn_TimelineExtended (9.0.26122.1002)" id.uniquename="msdyn_TimelineModernization">
+          <package appName="msdyn_CustomControlsExtended" version="9.0.26122.1002">msdyn_TimelineExtended (9.0.26122.1002)</package>
+        </Required>
+        <Dependent type="AppSetting" displayName="parentappmoduleid.uniquename=zava_safety,settingdefinitionid.uniquename=msdyn_TimelineModernization" id.parentappmoduleid.uniquename="zava_safety" id.settingdefinitionid.uniquename="msdyn_TimelineModernization" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="SettingDefinition" displayName="NewLookAlwaysOn" solution="msdyn_AppFrameworkInfraExtensions (1.0.0.28)" id.uniquename="NewLookAlwaysOn">
+          <package appName="PowerAppsAppFramework Package" version="1.0.0.30">PowerAppsAppFramework_Anchor (1.0.0.30)</package>
+        </Required>
+        <Dependent type="AppSetting" displayName="parentappmoduleid.uniquename=zava_safety,settingdefinitionid.uniquename=NewLookAlwaysOn" id.parentappmoduleid.uniquename="zava_safety" id.settingdefinitionid.uniquename="NewLookAlwaysOn" />
+      </MissingDependency>
+    </MissingDependencies>
+  </SolutionManifest>
+</ImportExportXml>

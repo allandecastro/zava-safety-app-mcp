@@ -1,0 +1,12 @@
+{
+  "fxexpression": {
+    "@uniquename": "zava_Prepareobservationreport",
+    "category": "0",
+    "context": "{\"Tables\":[\"zava_site\",\"zava_area\"],\"CustomApis\":[],\"ConnectionReferences\":[],\"TabularConnectionReferences\":[],\"ActionConnectorConnectionReferences\":[]}",
+    "iscustomizable": "1",
+    "name": "Prepare observation report",
+    "parameters": "{\"InputParameter\": [{\"name\": \"Title\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"Description\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"SiteName\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"AreaName\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"ObservationType\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"Equipment\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"EventDateTime\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}], \"OutputParameter\": [{\"name\": \"Title\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"Description\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"SiteId\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"SiteName\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"AreaId\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"AreaName\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"ObservationType\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"Equipment\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"EventDateTime\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"MissingFields\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"Ready\", \"type\": 0, \"required\": true, \"entityLogicalName\": null}]}",
+    "statecode": "0",
+    "statuscode": "1"
+  }
+}

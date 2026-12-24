@@ -1,0 +1,11 @@
+<customapiresponseproperty uniquename="SimilarCasesCount">
+  <description default="SimilarCasesCount">
+    <label description="SimilarCasesCount" languagecode="1033" />
+  </description>
+  <displayname default="SimilarCasesCount">
+    <label description="SimilarCasesCount" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <name>SimilarCasesCount</name>
+  <type>7</type>
+</customapiresponseproperty>

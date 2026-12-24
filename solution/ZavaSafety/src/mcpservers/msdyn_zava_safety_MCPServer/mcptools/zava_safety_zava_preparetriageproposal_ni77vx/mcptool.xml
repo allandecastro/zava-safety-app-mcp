@@ -1,0 +1,17 @@
+<mcptool name="zava_safety_zava_preparetriageproposal_ni77vx">
+  <annotations>{"readOnlyHint":false,"destructiveHint":false,"idempotentHint":true,"openWorldHint":false}</annotations>
+  <backendtooltype>0</backendtooltype>
+  <customapiid>
+    <uniquename>zava_PrepareTriageProposal</uniquename>
+  </customapiid>
+  <description>Read only. Writes nothing. For one Zava safety observation and a severity and likelihood (1-5), returns the risk level from the Zava risk matrix, the due date of the corrective action (UTC date), the site HSE lead who will own it, the number of similar cases from the same site in the last 12 months (sharing the area or the equipment, equipment "Other" excluded; the card lists them), the id of a likely duplicate (empty when none), MissingFields (Area or Equipment when empty) and InstructionIgnored, and shows the triage card, which displays these warnings. AreaId: empty string when the observation already has an area, or when the user has not named one yet (the card then asks for it; Confirm triage refuses a triage without area). Set PromptInstructionIgnored to true when Propose severity and likelihood returned the missing entry "instruction in text ignored". Call it as soon as severity and likelihood are both known, without waiting to be asked: it is the only source of the risk level and due date. When the card is shown, do not write your own card, HTML or code block. Call it before Confirm triage.</description>
+  <httpmethod>1</httpmethod>
+  <inputschema>{"type":"object","properties":{"ObservationId":{"type":"string","description":"ObservationId"},"Severity":{"type":"integer","description":"Severity"},"Likelihood":{"type":"integer","description":"Likelihood"},"Justification":{"type":"string","description":"Justification"},"ActionTitle":{"type":"string","description":"ActionTitle"},"PromptInstructionIgnored":{"type":"boolean","description":"PromptInstructionIgnored"},"AreaId":{"type":"string","description":"AreaId"}},"required":["ObservationId","Severity","Likelihood","Justification","ActionTitle","PromptInstructionIgnored","AreaId"]}</inputschema>
+  <iscustom>0</iscustom>
+  <iscustomizable>1</iscustomizable>
+  <Meta>{"customapi/uniquename":"zava_PrepareTriageProposal","customapi/id":"45b01377-2afe-f111-a2cf-70a8a557972a","powerfx/fxexpressionid":"3fb01377-2afe-f111-a2cf-70a8a557972a","ui":{"resourceUri":"ui://zava_safety_zava_preparetriageproposal_ni77vx/customux","prefersBorder":true}}</Meta>
+  <outputschema>{"type":"object","properties":{"RiskLevel":{"type":"string","description":"RiskLevel"},"DueDate":{"type":"string","format":"date-time","description":"DueDate"},"OwnerName":{"type":"string","description":"OwnerName"},"Severity":{"type":"integer","description":"Severity"},"Likelihood":{"type":"integer","description":"Likelihood"},"LikelyDuplicateId":{"type":"string","description":"LikelyDuplicateId"},"MissingFields":{"type":"string","description":"MissingFields"},"InstructionIgnored":{"type":"boolean","description":"InstructionIgnored"},"SimilarCasesCount":{"type":"integer","description":"SimilarCasesCount"}}}</outputschema>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+  <title>Prepare triage proposal</title>
+</mcptool>

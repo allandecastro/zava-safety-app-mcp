@@ -1,0 +1,21 @@
+<customapi uniquename="zava_Getreportformoptions">
+  <allowedcustomprocessingsteptype>1</allowedcustomprocessingsteptype>
+  <bindingtype>0</bindingtype>
+  <description default="Read only. Widget only: the sites the user can report on with their active areas, and the observation types and equipment, for the Report observation form.">
+    <label description="Read only. Widget only: the sites the user can report on with their active areas, and the observation types and equipment, for the Report observation form." languagecode="1033" />
+  </description>
+  <displayname default="Get report form options">
+    <label description="Get report form options" languagecode="1033" />
+  </displayname>
+  <fxexpressionid>
+    <uniquename>zava_Getreportformoptions</uniquename>
+  </fxexpressionid>
+  <iscustomizable>1</iscustomizable>
+  <isfunction>0</isfunction>
+  <isprivate>0</isprivate>
+  <name>Get report form options</name>
+  <plugintypeid>
+    <plugintypeexportkey>462b3e8f-beb4-4981-9b87-a60c2162a9f7</plugintypeexportkey>
+  </plugintypeid>
+  <workflowsdkstepenabled>0</workflowsdkstepenabled>
+</customapi>

@@ -1,0 +1,65 @@
+{
+ "toolInput": {
+  "ObservationId": "11111111-0000-4000-8000-000000000001",
+  "Severity": 3,
+  "Likelihood": 4,
+  "Justification": "A pallet in a walkway used by forklifts can cause a trip or a collision.",
+  "ActionTitle": "Clear the walkway and mark a pallet drop zone",
+  "PromptInstructionIgnored": false,
+  "AreaId": ""
+ },
+ "toolResult": {
+  "structuredContent": {
+   "RiskLevel": "High",
+   "DueDate": "2027-01-06T00:00:00Z",
+   "OwnerName": "Site HSE lead",
+   "Severity": 3,
+   "Likelihood": 4,
+   "LikelyDuplicateId": "",
+   "MissingFields": "",
+   "InstructionIgnored": false,
+   "SimilarCasesCount": 0
+  }
+ },
+ "tools": {
+  "zava_safety_zava_gettriagecarddetails_6lfhfr": [
+   {
+    "structuredContent": {
+     "ObservationTitle": "Pallet left in the walkway near the dock door",
+     "ObservationType": "Unsafe condition",
+     "SiteName": "Zava Lyon",
+     "AreaName": "Loading dock",
+     "EquipmentName": "Forklift",
+     "SimilarCasesJson": "[{\"id\": \"33333333-0000-4000-8000-000000000001\", \"title\": \"Forklift reversing without a spotter\", \"eventDate\": \"2026-12-22\", \"area\": \"Loading dock\", \"equipment\": \"Forklift\", \"riskLevel\": \"High\"}, {\"id\": \"33333333-0000-4000-8000-000000000002\", \"title\": \"Boxes stacked against the fire exit\", \"eventDate\": \"2026-11-30\", \"area\": \"Loading dock\", \"equipment\": \"Other\", \"riskLevel\": \"Medium\"}]",
+     "AreasJson": "[{\"id\": \"22222222-0000-4000-8000-000000000001\", \"name\": \"Assembly line\"}, {\"id\": \"22222222-0000-4000-8000-000000000002\", \"name\": \"Loading dock\"}]",
+     "AppRecordBaseUrl": "https://example.crm4.dynamics.com/main.aspx?appid=00000000-0000-0000-0000-000000000000",
+     "ObservationStatus": "Triaged",
+     "RiskLevel": "High",
+     "ActionDueDate": "2027-01-06",
+     "DuplicateOfTitle": ""
+    }
+   }
+  ],
+  "zava_safety_zava_preparetriageproposal_ni77vx": {
+   "structuredContent": {
+    "RiskLevel": "High",
+    "DueDate": "2027-01-06T00:00:00Z",
+    "OwnerName": "Site HSE lead",
+    "Severity": 3,
+    "Likelihood": 4,
+    "LikelyDuplicateId": "33333333-0000-4000-8000-000000000001",
+    "MissingFields": "",
+    "InstructionIgnored": false,
+    "SimilarCasesCount": 2
+   }
+  },
+  "zava_safety_zava_confirmtriage_b6hppj": {
+   "structuredContent": {
+    "CorrectiveActionId": "44444444-0000-4000-8000-000000000001",
+    "RiskLevel": "High",
+    "DueDate": "2027-01-06T00:00:00Z",
+    "Status": "Triaged"
+   }
+  }
+ }
+}

@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Role id="{2dfa9519-9dfd-f111-a2cf-7ced8d0d65e3}" name="Zava HSE Administrator" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <IsCustomizable>1</IsCustomizable>
+  <IsAutoAssigned>0</IsAutoAssigned>
+  <Description>Organization access to all Zava tables, including the risk matrix and risk scales.</Description>
+  <RolePrivileges>
+    <RolePrivilege name="prvAppendTozava_area" level="Global" />
+    <RolePrivilege name="prvAppendTozava_correctiveaction" level="Global" />
+    <RolePrivilege name="prvAppendTozava_observation" level="Global" />
+    <RolePrivilege name="prvAppendTozava_riskmatrix" level="Global" />
+    <RolePrivilege name="prvAppendTozava_riskscale" level="Global" />
+    <RolePrivilege name="prvAppendTozava_site" level="Global" />
+    <RolePrivilege name="prvAppendzava_area" level="Global" />
+    <RolePrivilege name="prvAppendzava_correctiveaction" level="Global" />
+    <RolePrivilege name="prvAppendzava_observation" level="Global" />
+    <RolePrivilege name="prvAppendzava_riskmatrix" level="Global" />
+    <RolePrivilege name="prvAppendzava_riskscale" level="Global" />
+    <RolePrivilege name="prvAppendzava_site" level="Global" />
+    <RolePrivilege name="prvAssignzava_correctiveaction" level="Global" />
+    <RolePrivilege name="prvAssignzava_observation" level="Global" />
+    <RolePrivilege name="prvCreateSharePointData" level="Global" />
+    <RolePrivilege name="prvCreatezava_area" level="Global" />
+    <RolePrivilege name="prvCreatezava_correctiveaction" level="Global" />
+    <RolePrivilege name="prvCreatezava_observation" level="Global" />
+    <RolePrivilege name="prvCreatezava_riskmatrix" level="Global" />
+    <RolePrivilege name="prvCreatezava_riskscale" level="Global" />
+    <RolePrivilege name="prvCreatezava_site" level="Global" />
+    <RolePrivilege name="prvDeletezava_area" level="Global" />
+    <RolePrivilege name="prvDeletezava_correctiveaction" level="Global" />
+    <RolePrivilege name="prvDeletezava_observation" level="Global" />
+    <RolePrivilege name="prvDeletezava_riskmatrix" level="Global" />
+    <RolePrivilege name="prvDeletezava_riskscale" level="Global" />
+    <RolePrivilege name="prvDeletezava_site" level="Global" />
+    <RolePrivilege name="prvReadSharePointData" level="Global" />
+    <RolePrivilege name="prvReadSharePointDocument" level="Global" />
+    <RolePrivilege name="prvReadzava_area" level="Global" />
+    <RolePrivilege name="prvReadzava_correctiveaction" level="Global" />
+    <RolePrivilege name="prvReadzava_observation" level="Global" />
+    <RolePrivilege name="prvReadzava_riskmatrix" level="Global" />
+    <RolePrivilege name="prvReadzava_riskscale" level="Global" />
+    <RolePrivilege name="prvReadzava_site" level="Global" />
+    <RolePrivilege name="prvSharezava_correctiveaction" level="Global" />
+    <RolePrivilege name="prvSharezava_observation" level="Global" />
+    <RolePrivilege name="prvWriteSharePointData" level="Global" />
+    <RolePrivilege name="prvWritezava_area" level="Global" />
+    <RolePrivilege name="prvWritezava_correctiveaction" level="Global" />
+    <RolePrivilege name="prvWritezava_observation" level="Global" />
+    <RolePrivilege name="prvWritezava_riskmatrix" level="Global" />
+    <RolePrivilege name="prvWritezava_riskscale" level="Global" />
+    <RolePrivilege name="prvWritezava_site" level="Global" />
+  </RolePrivileges>
+</Role>

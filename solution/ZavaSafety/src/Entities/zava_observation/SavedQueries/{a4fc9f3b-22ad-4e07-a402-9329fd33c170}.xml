@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{a4fc9f3b-22ad-4e07-a402-9329fd33c170}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="zava_name" select="1" icon="1" preview="1">
+        <row name="result" id="zava_observationid">
+          <cell name="zava_name" width="260" />
+          <cell name="zava_risklevel" width="110" />
+          <cell name="zava_status" width="110" />
+          <cell name="zava_type" width="140" />
+          <cell name="zava_site" width="140" />
+          <cell name="zava_area" width="140" />
+          <cell name="zava_eventdatetime" width="150" />
+          <cell name="zava_equipment" width="120" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="zava_observation">
+          <attribute name="zava_observationid" />
+          <attribute name="zava_name" />
+          <attribute name="zava_risklevel" />
+          <attribute name="zava_status" />
+          <attribute name="zava_type" />
+          <attribute name="zava_site" />
+          <attribute name="zava_area" />
+          <attribute name="zava_eventdatetime" />
+          <attribute name="zava_equipment" />
+          <order attribute="zava_name" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Active Safety observations" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

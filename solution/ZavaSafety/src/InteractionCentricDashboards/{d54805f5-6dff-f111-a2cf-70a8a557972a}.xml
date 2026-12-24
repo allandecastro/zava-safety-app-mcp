@@ -1,0 +1,303 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<InteractionCentricDashboard xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <LocalizedNames>
+    <LocalizedName description="HSE coordinator" languagecode="1033" />
+  </LocalizedNames>
+  <Descriptions>
+    <Description description="Interactive dashboard for the site HSE coordinator: New observations stream, visual filters by site, risk level and type, overdue corrective actions tile." languagecode="1033" />
+  </Descriptions>
+  <FormId>{d54805f5-6dff-f111-a2cf-70a8a557972a}</FormId>
+  <IsCustomizable>1</IsCustomizable>
+  <IsDefault>0</IsDefault>
+  <FormXml>
+    <forms type="interactioncentricdashboard">
+      <form>
+        <tabs filterby="zava_eventdatetime" timeframe="7" primaryentitylogicalname="zava_observation" entityview="{A4FC9F3B-22AD-4E07-A402-9329FD33C170}" dashboardCategory="2_0" tilespresent="true">
+          <tab name="StreamsContainer" showlabel="true" verticallayout="true" collapsible="false" id="{d00d6906-ac2e-451e-9693-0ae8fcc99ebd}">
+            <labels>
+              <label description="Streams and Visual Filters" languagecode="1033" />
+            </labels>
+            <columns>
+              <column width="25%">
+                <sections>
+                  <section name="Streams" showlabel="true" showbar="false" columns="11" id="{4526481d-43c2-4769-a30c-c21d95d8352c}">
+                    <labels>
+                      <label description="Streams" languagecode="1033" />
+                    </labels>
+                    <rows>
+                      <row>
+                        <cell colspan="2" rowspan="24" showlabel="false" isstreamcell="true" id="{d62c0342-26f5-4ff0-b89c-87edd79bb651}">
+                          <labels>
+                            <label description="" languagecode="1033" />
+                          </labels>
+                          <control id="Component{6bb77f73-3a4e-44b2-8099-2e5821a2fe6a}" classid="{EE9078C8-6946-4E2C-B8F8-35E65F4BE6A8}">
+                            <parameters>
+                              <StreamObjects>
+                                <ShowAsTiles>false</ShowAsTiles>
+                                <StreamObject type="1" id="{a8bdde7c-8a96-4193-b95c-67e77d31f4f3}">
+                                  <LogicalEntityName>zava_observation</LogicalEntityName>
+                                  <EntityViewId>{a940009a-092d-5805-86ef-6c84b3e418df}</EntityViewId>
+                                </StreamObject>
+                              </StreamObjects>
+                            </parameters>
+                          </control>
+                        </cell>
+                      </row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                    </rows>
+                  </section>
+                </sections>
+              </column>
+              <column width="50%">
+                <sections>
+                  <section name="VisualFilters" showlabel="true" showbar="false" columns="1111" id="{9559679f-5fcf-4e61-86a7-c66591b3a52d}">
+                    <labels>
+                      <label description="Charts" languagecode="1033" />
+                    </labels>
+                    <rows>
+                      <row>
+                        <cell colspan="2" rowspan="12" showlabel="false" id="{36ca9c95-3be5-49d9-85e0-28fb48f1f5bf}" auto="false" ischartcell="true">
+                          <labels>
+                            <label description="Safety observations" languagecode="1033" />
+                          </labels>
+                          <control id="Componentbeab828" classid="{E7A81278-8635-4d9e-8D4D-59480B391C5B}">
+                            <parameters>
+                              <TargetEntityType>zava_observation</TargetEntityType>
+                              <ChartGridMode>Chart</ChartGridMode>
+                              <EnableQuickFind>false</EnableQuickFind>
+                              <EnableViewPicker>false</EnableViewPicker>
+                              <EnableJumpBar>false</EnableJumpBar>
+                              <RecordsPerPage>10</RecordsPerPage>
+                              <ViewId>{A4FC9F3B-22AD-4E07-A402-9329FD33C170}</ViewId>
+                              <IsUserView>false</IsUserView>
+                              <ViewIds />
+                              <AutoExpand>Fixed</AutoExpand>
+                              <VisualizationId>{CD26023B-D4FE-F111-A2CF-70A8A557972A}</VisualizationId>
+                              <IsUserChart>false</IsUserChart>
+                              <EnableChartPicker>false</EnableChartPicker>
+                              <RelationshipName />
+                            </parameters>
+                          </control>
+                        </cell>
+                        <cell colspan="2" rowspan="12" showlabel="false" id="{12b47525-0e58-466c-9b63-6d82c0a891f0}" auto="false" ischartcell="true">
+                          <labels>
+                            <label description="Safety observations" languagecode="1033" />
+                          </labels>
+                          <control id="Component5ece1fc" classid="{E7A81278-8635-4d9e-8D4D-59480B391C5B}">
+                            <parameters>
+                              <TargetEntityType>zava_observation</TargetEntityType>
+                              <ChartGridMode>Chart</ChartGridMode>
+                              <EnableQuickFind>false</EnableQuickFind>
+                              <EnableViewPicker>false</EnableViewPicker>
+                              <EnableJumpBar>false</EnableJumpBar>
+                              <RecordsPerPage>10</RecordsPerPage>
+                              <ViewId>{A4FC9F3B-22AD-4E07-A402-9329FD33C170}</ViewId>
+                              <IsUserView>false</IsUserView>
+                              <ViewIds />
+                              <AutoExpand>Fixed</AutoExpand>
+                              <VisualizationId>{E4E894D4-6DFF-F111-A2CF-70A8A557972A}</VisualizationId>
+                              <IsUserChart>false</IsUserChart>
+                              <EnableChartPicker>false</EnableChartPicker>
+                              <RelationshipName />
+                            </parameters>
+                          </control>
+                        </cell>
+                      </row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row>
+                        <cell colspan="2" rowspan="12" showlabel="false" id="{58eb793d-fa40-4864-9a2a-664eaa42dc85}" auto="false" ischartcell="true">
+                          <labels>
+                            <label description="Safety observations" languagecode="1033" />
+                          </labels>
+                          <control id="Component89ba95d" classid="{E7A81278-8635-4d9e-8D4D-59480B391C5B}">
+                            <parameters>
+                              <TargetEntityType>zava_observation</TargetEntityType>
+                              <ChartGridMode>Chart</ChartGridMode>
+                              <EnableQuickFind>false</EnableQuickFind>
+                              <EnableViewPicker>false</EnableViewPicker>
+                              <EnableJumpBar>false</EnableJumpBar>
+                              <RecordsPerPage>10</RecordsPerPage>
+                              <ViewId>{A4FC9F3B-22AD-4E07-A402-9329FD33C170}</ViewId>
+                              <IsUserView>false</IsUserView>
+                              <ViewIds />
+                              <AutoExpand>Fixed</AutoExpand>
+                              <VisualizationId>{BA0188D1-6DFF-F111-A2CD-000D3A470827}</VisualizationId>
+                              <IsUserChart>false</IsUserChart>
+                              <EnableChartPicker>false</EnableChartPicker>
+                              <RelationshipName />
+                            </parameters>
+                          </control>
+                        </cell>
+                        <cell colspan="2" rowspan="12" showlabel="false" id="{0208890b-20f6-4bcb-a3ae-c09c84bf0658}" auto="false" ischartcell="true">
+                          <labels>
+                            <label description="Safety observations" languagecode="1033" />
+                          </labels>
+                          <control id="Componenta492c95" classid="{E7A81278-8635-4d9e-8D4D-59480B391C5B}">
+                            <parameters>
+                              <TargetEntityType>zava_observation</TargetEntityType>
+                              <ChartGridMode>Chart</ChartGridMode>
+                              <EnableQuickFind>false</EnableQuickFind>
+                              <EnableViewPicker>false</EnableViewPicker>
+                              <EnableJumpBar>false</EnableJumpBar>
+                              <RecordsPerPage>10</RecordsPerPage>
+                              <ViewId>{A4FC9F3B-22AD-4E07-A402-9329FD33C170}</ViewId>
+                              <IsUserView>false</IsUserView>
+                              <ViewIds />
+                              <AutoExpand>Fixed</AutoExpand>
+                              <VisualizationId>{D026023B-D4FE-F111-A2CF-70A8A557972A}</VisualizationId>
+                              <IsUserChart>false</IsUserChart>
+                              <EnableChartPicker>false</EnableChartPicker>
+                              <RelationshipName />
+                            </parameters>
+                          </control>
+                        </cell>
+                      </row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                    </rows>
+                  </section>
+                </sections>
+              </column>
+              <column width="25%">
+                <sections>
+                  <section name="Tiles" showlabel="true" showbar="false" columns="11" id="{eebe4e96-37b4-4bdc-9f2b-47ddaf2c4aac}">
+                    <labels>
+                      <label description="Tiles" languagecode="1033" />
+                    </labels>
+                    <rows>
+                      <row>
+                        <cell colspan="1" rowspan="8" showlabel="false" istilecell="true" id="{fefa7048-c50a-48b4-8b73-e648ec292176}">
+                          <labels>
+                            <label description="" languagecode="1033" />
+                          </labels>
+                          <control id="Component{8b3ae95a-f261-40b0-a0ae-b031f2100cbe}" classid="{EE9078C8-6946-4E2C-B8F8-35E65F4BE6A8}">
+                            <parameters>
+                              <StreamObjects>
+                                <ShowAsTiles>true</ShowAsTiles>
+                                <StreamObject type="1" id="{fbe0f1ec-726b-4bb3-a94a-f5fec53ad19b}">
+                                  <LogicalEntityName>zava_correctiveaction</LogicalEntityName>
+                                  <EntityViewId>{9f33500f-8c83-54e3-ae6e-416f9b02cd04}</EntityViewId>
+                                </StreamObject>
+                              </StreamObjects>
+                            </parameters>
+                          </control>
+                        </cell>
+                        <cell colspan="1" rowspan="8" showlabel="false" istilecell="true" id="{4117e0d7-6cd0-4643-967e-6a86483deed6}">
+                          <labels>
+                            <label description="" languagecode="1033" />
+                          </labels>
+                          <control id="Component{9e79159b-7265-44a0-a10b-ca6298c0be9c}" classid="{EE9078C8-6946-4E2C-B8F8-35E65F4BE6A8}">
+                            <parameters>
+                              <StreamObjects>
+                                <ShowAsTiles>true</ShowAsTiles>
+                                <StreamObject type="1" id="{af39c76f-c5dc-45ee-8810-2379447afb8a}">
+                                  <LogicalEntityName>zava_observation</LogicalEntityName>
+                                  <EntityViewId>{d0ec8762-c4e2-5820-aed9-36f5b933bf96}</EntityViewId>
+                                </StreamObject>
+                              </StreamObjects>
+                            </parameters>
+                          </control>
+                        </cell>
+                      </row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row>
+                        <cell colspan="1" rowspan="8" showlabel="false" istilecell="true" id="{c522b933-896f-4317-b6ad-665de9ccf080}">
+                          <labels>
+                            <label description="" languagecode="1033" />
+                          </labels>
+                          <control id="Component{fdd3ebc0-3f2a-4f5e-9da7-8cfb62a220a2}" classid="{EE9078C8-6946-4E2C-B8F8-35E65F4BE6A8}">
+                            <parameters>
+                              <StreamObjects>
+                                <ShowAsTiles>true</ShowAsTiles>
+                                <StreamObject type="1" id="{89645765-acc4-4dc2-b808-494b638f696e}">
+                                  <LogicalEntityName>zava_correctiveaction</LogicalEntityName>
+                                  <EntityViewId>{d7095337-408f-5555-9d55-57096a9d7623}</EntityViewId>
+                                </StreamObject>
+                              </StreamObjects>
+                            </parameters>
+                          </control>
+                        </cell>
+                        <cell colspan="1" rowspan="8" showlabel="false" istilecell="true" id="{a3244732-5bde-477c-884c-34ccac619ba6}">
+                          <labels>
+                            <label description="" languagecode="1033" />
+                          </labels>
+                          <control id="Component{fd967b0f-7ff1-4152-a1c1-aa172fbfca49}" classid="{EE9078C8-6946-4E2C-B8F8-35E65F4BE6A8}">
+                            <parameters>
+                              <StreamObjects>
+                                <ShowAsTiles>true</ShowAsTiles>
+                                <StreamObject type="1" id="{b6aaf4f9-db2b-4234-8ac6-730c5ba770ee}">
+                                  <LogicalEntityName>zava_correctiveaction</LogicalEntityName>
+                                  <EntityViewId>{0999dc67-ccea-5f0a-85f5-a3fd92e29295}</EntityViewId>
+                                </StreamObject>
+                              </StreamObjects>
+                            </parameters>
+                          </control>
+                        </cell>
+                      </row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                      <row></row>
+                    </rows>
+                  </section>
+                </sections>
+              </column>
+            </columns>
+          </tab>
+        </tabs>
+      </form>
+    </forms>
+  </FormXml>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <IsTabletEnabled>0</IsTabletEnabled>
+</InteractionCentricDashboard>

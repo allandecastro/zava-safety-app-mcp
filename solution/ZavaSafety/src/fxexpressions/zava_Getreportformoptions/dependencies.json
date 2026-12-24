@@ -1,0 +1,23 @@
+{
+  "RequiredEntityAttributeMap": {
+    "zava_site": [
+      "zava_siteid",
+      "zava_name"
+    ],
+    "zava_area": [
+      "statecode",
+      "zava_name",
+      "zava_areaid"
+    ],
+    "environmentvariablevalue": [
+      "environmentvariabledefinitionid",
+      "value"
+    ],
+    "environmentvariabledefinition": [
+      "schemaname",
+      "defaultvalue"
+    ]
+  },
+  "RequiredEntityReferences": null,
+  "RequiredEntityReferenceUniqueNames": null
+}

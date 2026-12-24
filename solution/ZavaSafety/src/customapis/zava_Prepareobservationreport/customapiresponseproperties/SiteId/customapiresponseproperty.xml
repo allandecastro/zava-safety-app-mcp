@@ -1,0 +1,11 @@
+<customapiresponseproperty uniquename="SiteId">
+  <description default="SiteId">
+    <label description="SiteId" languagecode="1033" />
+  </description>
+  <displayname default="SiteId">
+    <label description="SiteId" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <name>SiteId</name>
+  <type>10</type>
+</customapiresponseproperty>

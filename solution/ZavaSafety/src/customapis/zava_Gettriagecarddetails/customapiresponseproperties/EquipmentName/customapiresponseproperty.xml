@@ -1,0 +1,11 @@
+<customapiresponseproperty uniquename="EquipmentName">
+  <description default="EquipmentName">
+    <label description="EquipmentName" languagecode="1033" />
+  </description>
+  <displayname default="EquipmentName">
+    <label description="EquipmentName" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <name>EquipmentName</name>
+  <type>10</type>
+</customapiresponseproperty>

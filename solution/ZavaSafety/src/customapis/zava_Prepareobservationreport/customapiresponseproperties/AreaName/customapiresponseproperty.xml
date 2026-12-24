@@ -1,0 +1,11 @@
+<customapiresponseproperty uniquename="AreaName">
+  <description default="AreaName">
+    <label description="AreaName" languagecode="1033" />
+  </description>
+  <displayname default="AreaName">
+    <label description="AreaName" languagecode="1033" />
+  </displayname>
+  <iscustomizable>1</iscustomizable>
+  <name>AreaName</name>
+  <type>10</type>
+</customapiresponseproperty>

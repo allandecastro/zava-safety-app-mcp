@@ -1,0 +1,12 @@
+{
+  "fxexpression": {
+    "@uniquename": "zava_PrepareTriageProposal",
+    "category": "0",
+    "context": "{\"Tables\":[\"zava_observation\",\"zava_area\",\"zava_site\",\"zava_riskmatrix\",\"systemuser\"],\"CustomApis\":[],\"ConnectionReferences\":[],\"TabularConnectionReferences\":[],\"ActionConnectorConnectionReferences\":[]}",
+    "iscustomizable": "1",
+    "name": "PrepareTriageProposal",
+    "parameters": "{\"InputParameter\": [{\"name\": \"ObservationId\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"Severity\", \"type\": 7, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"Likelihood\", \"type\": 7, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"Justification\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"ActionTitle\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"PromptInstructionIgnored\", \"type\": 0, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"AreaId\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}], \"OutputParameter\": [{\"name\": \"RiskLevel\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"DueDate\", \"type\": 1, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"OwnerName\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"Severity\", \"type\": 7, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"Likelihood\", \"type\": 7, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"LikelyDuplicateId\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"MissingFields\", \"type\": 10, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"InstructionIgnored\", \"type\": 0, \"required\": true, \"entityLogicalName\": null}, {\"name\": \"SimilarCasesCount\", \"type\": 7, \"required\": true, \"entityLogicalName\": null}]}",
+    "statecode": "0",
+    "statuscode": "1"
+  }
+}

@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>0</isdefault>
+    <savedqueryid>{1b4ae394-2382-491d-95d9-803d6efea5a8}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="zava_name" select="1" icon="1" preview="1">
+        <row name="result" id="zava_siteid">
+          <cell name="zava_name" width="300" />
+          <cell name="zava_country" width="150" />
+          <cell name="zava_hselead" width="150" />
+          <cell name="zava_sitemanager" width="150" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="zava_site">
+          <attribute name="zava_siteid" />
+          <attribute name="zava_name" />
+          <attribute name="zava_country" />
+          <attribute name="zava_hselead" />
+          <attribute name="zava_sitemanager" />
+          <order attribute="zava_name" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="1" />
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Inactive Sites" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

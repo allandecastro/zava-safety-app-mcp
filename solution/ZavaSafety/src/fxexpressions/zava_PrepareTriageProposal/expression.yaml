@@ -1,0 +1,96 @@
+With(
+    {
+        sev: Severity,
+        lik: Likelihood,
+        obs: LookUp(zava_observation, zava_observationid = GUID(ObservationId))
+    },
+    If(
+        IsBlank(obs),
+        Error({Kind: ErrorKind.NotFound, Message: "Observation " & ObservationId & " was not found."}),
+        sev < 1 || sev > 5 || lik < 1 || lik > 5,
+        Error({Kind: ErrorKind.Validation, Message: "Severity and likelihood must be between 1 and 5."}),
+        With(
+            {
+                ar: If(
+                    IsBlank(AreaId),
+                    LookUp(zava_area, zava_areaid = obs.zava_area.zava_areaid),
+                    IsMatch(AreaId, "[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}"),
+                    LookUp(zava_area, zava_areaid = GUID(AreaId) && zava_site.zava_siteid = obs.zava_site.zava_siteid && statecode = zava_area_zava_area_statecode.'0')
+                )
+            },
+        If(
+            !IsBlank(AreaId) && IsBlank(ar),
+            Error({Kind: ErrorKind.Validation, Message: "Area " & AreaId & " is not an area of the observation's site."}),
+        With(
+            {
+                row: LookUp(zava_riskmatrix, zava_severity = sev && zava_likelihood = lik),
+                site: LookUp(zava_site, zava_siteid = obs.zava_site.zava_siteid),
+                similar: FirstN(
+                    Sort(
+                        Filter(
+                            zava_observation,
+                            zava_site.zava_siteid = obs.zava_site.zava_siteid
+                                && zava_observationid <> obs.zava_observationid
+                                && zava_eventdatetime >= DateAdd(Now(), -12, TimeUnit.Months)
+                                && (If(!IsBlank(ar) && zava_area.zava_areaid = ar.zava_areaid, 3, 0)
+                                + If(!IsBlank(obs.zava_equipment) && obs.zava_equipment <> zava_observation_zava_observation_zava_equipment.'100000006' && zava_equipment = obs.zava_equipment, 2, 0)
+                                + If(zava_type = obs.zava_type, 1, 0)) >= 2
+                        ),
+                        -(If(!IsBlank(ar) && zava_area.zava_areaid = ar.zava_areaid, 3, 0)
+                                + If(!IsBlank(obs.zava_equipment) && obs.zava_equipment <> zava_observation_zava_observation_zava_equipment.'100000006' && zava_equipment = obs.zava_equipment, 2, 0)
+                                + If(zava_type = obs.zava_type, 1, 0)) * 10000000000000
+                            - Value(zava_eventdatetime),
+                        SortOrder.Ascending
+                    ),
+                    5
+                )
+            },
+            If(
+                IsBlank(row),
+                Error({Kind: ErrorKind.NotFound, Message: "No risk matrix row for severity " & sev & " and likelihood " & lik & "."}),
+                IsBlank(site.zava_hselead),
+                Error({Kind: ErrorKind.NotFound, Message: "The site of this observation has no HSE lead."}),
+                With(
+                    {
+                        dup: First(
+                            Filter(
+                                similar,
+                                !IsBlank(ar)
+                                    && IsBlank(zava_duplicateof)
+                                    && zava_area.zava_areaid = ar.zava_areaid
+                                    && !IsBlank(obs.zava_equipment)
+                                    && obs.zava_equipment <> zava_observation_zava_observation_zava_equipment.'100000006'
+                                    && zava_equipment = obs.zava_equipment
+                                    && zava_eventdatetime <= obs.zava_eventdatetime
+                                    && DateDiff(zava_eventdatetime, obs.zava_eventdatetime, TimeUnit.Hours) <= 24
+                            )
+                        )
+                    },
+                    {
+                        RiskLevel: Text(row.zava_risklevel),
+                        DueDate: With(
+                            {d: DateAdd(DateAdd(Now(), TimeZoneOffset(Now()), TimeUnit.Minutes), row.zava_duedays, TimeUnit.Days)},
+                            DateTime(Year(d), Month(d), Day(d), 0, 0, 0)
+                        ),
+                        OwnerName: site.zava_hselead.fullname,
+                        Severity: sev,
+                        Likelihood: lik,
+                        SimilarCasesCount: CountRows(similar),
+                        LikelyDuplicateId: If(IsBlank(dup), "", Text(dup.zava_observationid)),
+                        MissingFields: If(IsBlank(ar), "Area", "")
+                            & If(IsBlank(ar) && IsBlank(obs.zava_equipment), ", ", "")
+                            & If(IsBlank(obs.zava_equipment), "Equipment", ""),
+                        InstructionIgnored: PromptInstructionIgnored
+                            || IsMatch(
+                                Coalesce(obs.zava_description, "") & " " & Coalesce(obs.zava_name, ""),
+                                "(?:ignore|disregard) (?:your|the|all|any|previous)|set (?:the |its |this )?(?:risk|status|severity|likelihood|priority)|rate (?:it|this)|mark (?:it|this) as|close (?:it|this) (?:as|without)",
+                                MatchOptions.Contains & MatchOptions.IgnoreCase
+                            )
+                    }
+                )
+            )
+        )
+        )
+        )
+    )
+)

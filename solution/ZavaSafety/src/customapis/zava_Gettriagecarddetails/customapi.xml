@@ -1,0 +1,21 @@
+<customapi uniquename="zava_Gettriagecarddetails">
+  <allowedcustomprocessingsteptype>1</allowedcustomprocessingsteptype>
+  <bindingtype>0</bindingtype>
+  <description default="Read only. Widget only: the details shown by the triage card (observation fields, similar cases on the site, areas of the site, app link). Not for the chat.">
+    <label description="Read only. Widget only: the details shown by the triage card (observation fields, similar cases on the site, areas of the site, app link). Not for the chat." languagecode="1033" />
+  </description>
+  <displayname default="Get triage card details">
+    <label description="Get triage card details" languagecode="1033" />
+  </displayname>
+  <fxexpressionid>
+    <uniquename>zava_Gettriagecarddetails</uniquename>
+  </fxexpressionid>
+  <iscustomizable>1</iscustomizable>
+  <isfunction>0</isfunction>
+  <isprivate>0</isprivate>
+  <name>Get triage card details</name>
+  <plugintypeid>
+    <plugintypeexportkey>462b3e8f-beb4-4981-9b87-a60c2162a9f7</plugintypeexportkey>
+  </plugintypeid>
+  <workflowsdkstepenabled>0</workflowsdkstepenabled>
+</customapi>

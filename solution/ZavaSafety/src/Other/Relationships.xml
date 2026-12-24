@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EntityRelationships xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <EntityRelationship Name="business_unit_zava_correctiveaction" />
+  <EntityRelationship Name="business_unit_zava_observation" />
+  <EntityRelationship Name="lk_zava_area_createdby" />
+  <EntityRelationship Name="lk_zava_area_modifiedby" />
+  <EntityRelationship Name="lk_zava_correctiveaction_createdby" />
+  <EntityRelationship Name="lk_zava_correctiveaction_modifiedby" />
+  <EntityRelationship Name="lk_zava_observation_createdby" />
+  <EntityRelationship Name="lk_zava_observation_modifiedby" />
+  <EntityRelationship Name="lk_zava_riskmatrix_createdby" />
+  <EntityRelationship Name="lk_zava_riskmatrix_modifiedby" />
+  <EntityRelationship Name="lk_zava_riskscale_createdby" />
+  <EntityRelationship Name="lk_zava_riskscale_modifiedby" />
+  <EntityRelationship Name="lk_zava_site_createdby" />
+  <EntityRelationship Name="lk_zava_site_modifiedby" />
+  <EntityRelationship Name="organization_zava_area" />
+  <EntityRelationship Name="organization_zava_riskmatrix" />
+  <EntityRelationship Name="organization_zava_riskscale" />
+  <EntityRelationship Name="organization_zava_site" />
+  <EntityRelationship Name="owner_zava_correctiveaction" />
+  <EntityRelationship Name="owner_zava_observation" />
+  <EntityRelationship Name="team_zava_correctiveaction" />
+  <EntityRelationship Name="team_zava_observation" />
+  <EntityRelationship Name="user_zava_correctiveaction" />
+  <EntityRelationship Name="user_zava_observation" />
+  <EntityRelationship Name="zava_area_observation" />
+  <EntityRelationship Name="zava_observation_correctiveaction" />
+  <EntityRelationship Name="zava_observation_duplicateof" />
+  <EntityRelationship Name="zava_site_area" />
+  <EntityRelationship Name="zava_site_observation" />
+  <EntityRelationship Name="zava_systemuser_site_hselead" />
+  <EntityRelationship Name="zava_systemuser_site_sitemanager" />
+</EntityRelationships>
